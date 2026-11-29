@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-11-28T06:58:39.993Z",
+  "updatedAt": "2026-11-29T06:56:51.644Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -137,6 +137,14 @@
       "priceEur": 11.99,
       "normalEur": 59.99,
       "url": "https://store.steampowered.com/app/236850/"
+    },
+    "p1_14": {
+      "title": "Stronghold Crusader",
+      "appId": 40970,
+      "discountPct": 80,
+      "priceEur": 1.59,
+      "normalEur": 7.99,
+      "url": "https://store.steampowered.com/app/40970/"
     },
     "p1_23": {
       "title": "Deus Ex",
@@ -993,6 +1001,14 @@
       "priceEur": 16.49,
       "normalEur": 54.99,
       "url": "https://store.steampowered.com/app/703080/"
+    },
+    "e_str34": {
+      "title": "Stronghold HD",
+      "appId": 40950,
+      "discountPct": 80,
+      "priceEur": 0.79,
+      "normalEur": 3.99,
+      "url": "https://store.steampowered.com/app/40950/"
     },
     "e_str36": {
       "title": "Total War: Warhammer III",
@@ -2048,6 +2064,16 @@
         "priceEur": 11.99,
         "normalEur": 59.99,
         "url": "https://store.steampowered.com/app/236850/"
+      }
+    },
+    "stronghold crusader": {
+      "steam": {
+        "title": "Stronghold Crusader",
+        "appId": 40970,
+        "discountPct": 80,
+        "priceEur": 1.59,
+        "normalEur": 7.99,
+        "url": "https://store.steampowered.com/app/40970/"
       }
     },
     "deus ex": {
@@ -3173,6 +3199,16 @@
         "priceEur": 16.49,
         "normalEur": 54.99,
         "url": "https://store.steampowered.com/app/703080/"
+      }
+    },
+    "stronghold hd": {
+      "steam": {
+        "title": "Stronghold HD",
+        "appId": 40950,
+        "discountPct": 80,
+        "priceEur": 0.79,
+        "normalEur": 3.99,
+        "url": "https://store.steampowered.com/app/40950/"
       }
     },
     "total war warhammer 3": {
