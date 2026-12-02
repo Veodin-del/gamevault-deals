@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-01T08:16:47.469Z",
+  "updatedAt": "2026-12-02T08:11:16.448Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -33,30 +33,6 @@
       "priceEur": 17.99,
       "normalEur": 59.99,
       "url": "https://store.steampowered.com/app/1091500/"
-    },
-    "g10": {
-      "title": "The Last of Us Part I",
-      "appId": 1888930,
-      "discountPct": 50,
-      "priceEur": 29.99,
-      "normalEur": 59.99,
-      "url": "https://store.steampowered.com/app/1888930/"
-    },
-    "g11": {
-      "title": "God of War Ragnarök",
-      "appId": 2322010,
-      "discountPct": 33,
-      "priceEur": 40.19,
-      "normalEur": 59.99,
-      "url": "https://store.steampowered.com/app/2322010/"
-    },
-    "g12": {
-      "title": "God of War (2018)",
-      "appId": 1593500,
-      "discountPct": 60,
-      "priceEur": 19.99,
-      "normalEur": 49.99,
-      "url": "https://store.steampowered.com/app/1593500/"
     },
     "g22": {
       "title": "Age of Empires II: The Age of Kings",
@@ -186,14 +162,6 @@
       "normalEur": 20.99,
       "url": "https://store.steampowered.com/app/377840/"
     },
-    "p2_12": {
-      "title": "Crash Bandicoot 3: Warped",
-      "appId": 731490,
-      "discountPct": 60,
-      "priceEur": 15.99,
-      "normalEur": 39.99,
-      "url": "https://store.steampowered.com/app/731490/"
-    },
     "p2_26": {
       "title": "Devil May Cry 3: Dante's Awakening",
       "appId": 631510,
@@ -218,46 +186,6 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/1172380/"
     },
-    "p3_3": {
-      "title": "Horizon Forbidden West",
-      "appId": 2420110,
-      "discountPct": 50,
-      "priceEur": 29.99,
-      "normalEur": 59.99,
-      "url": "https://store.steampowered.com/app/2420110/"
-    },
-    "p3_6": {
-      "title": "Ghost of Tsushima: Director's Cut",
-      "appId": 2215430,
-      "discountPct": 50,
-      "priceEur": 29.99,
-      "normalEur": 59.99,
-      "url": "https://store.steampowered.com/app/2215430/"
-    },
-    "p3_10": {
-      "title": "Uncharted 4: A Thief's End",
-      "appId": 1659420,
-      "discountPct": 67,
-      "priceEur": 16.49,
-      "normalEur": 49.99,
-      "url": "https://store.steampowered.com/app/1659420/"
-    },
-    "p3_11": {
-      "title": "The Last of Us Part II",
-      "appId": 2531310,
-      "discountPct": 33,
-      "priceEur": 33.49,
-      "normalEur": 49.99,
-      "url": "https://store.steampowered.com/app/2531310/"
-    },
-    "p3_12": {
-      "title": "Marvel's Spider-Man 2",
-      "appId": 2651280,
-      "discountPct": 33,
-      "priceEur": 40.19,
-      "normalEur": 59.99,
-      "url": "https://store.steampowered.com/app/2651280/"
-    },
     "p3_17": {
       "title": "Final Fantasy VII Rebirth",
       "appId": 2909400,
@@ -265,14 +193,6 @@
       "priceEur": 7.49,
       "normalEur": 49.99,
       "url": "https://store.steampowered.com/app/2909400/"
-    },
-    "p3_18": {
-      "title": "Returnal",
-      "appId": 1649240,
-      "discountPct": 67,
-      "priceEur": 19.79,
-      "normalEur": 59.99,
-      "url": "https://store.steampowered.com/app/1649240/"
     },
     "p3_19": {
       "title": "Death Stranding",
@@ -346,22 +266,6 @@
       "normalEur": 37.99,
       "url": "https://store.steampowered.com/app/632470/"
     },
-    "p5_5": {
-      "title": "Hades",
-      "appId": 1145360,
-      "discountPct": 75,
-      "priceEur": 6.12,
-      "normalEur": 24.5,
-      "url": "https://store.steampowered.com/app/1145360/"
-    },
-    "p5_6": {
-      "title": "Hades II",
-      "appId": 1145350,
-      "discountPct": 30,
-      "priceEur": 20.29,
-      "normalEur": 28.99,
-      "url": "https://store.steampowered.com/app/1145350/"
-    },
     "p5_11": {
       "title": "RimWorld",
       "appId": 294100,
@@ -377,14 +281,6 @@
       "priceEur": 7.49,
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/1057090/"
-    },
-    "p6_3": {
-      "title": "Helldivers 2",
-      "appId": 553850,
-      "discountPct": 25,
-      "priceEur": 29.99,
-      "normalEur": 39.99,
-      "url": "https://store.steampowered.com/app/553850/"
     },
     "p6_4": {
       "title": "Warhammer 40,000: Space Marine 2",
@@ -441,14 +337,6 @@
       "priceEur": 5.99,
       "normalEur": 59.99,
       "url": "https://store.steampowered.com/app/990080/"
-    },
-    "p6_24": {
-      "title": "Marvel's Spider-Man Remastered",
-      "appId": 1817070,
-      "discountPct": 60,
-      "priceEur": 23.99,
-      "normalEur": 59.99,
-      "url": "https://store.steampowered.com/app/1817070/"
     },
     "p6_26": {
       "title": "Mafia: The Old Country",
@@ -601,22 +489,6 @@
       "priceEur": 19.99,
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/335300/"
-    },
-    "e_rpg47": {
-      "title": "Lies of P",
-      "appId": 1627720,
-      "discountPct": 50,
-      "priceEur": 29.99,
-      "normalEur": 59.99,
-      "url": "https://store.steampowered.com/app/1627720/"
-    },
-    "e_rpg49": {
-      "title": "Nioh 2 – The Complete Edition",
-      "appId": 1325200,
-      "discountPct": 60,
-      "priceEur": 23.99,
-      "normalEur": 59.99,
-      "url": "https://store.steampowered.com/app/1325200/"
     },
     "e_rpg55": {
       "title": "Kenshi",
@@ -834,14 +706,6 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/1030840/"
     },
-    "e_act9": {
-      "title": "Days Gone",
-      "appId": 1259420,
-      "discountPct": 67,
-      "priceEur": 13.19,
-      "normalEur": 39.99,
-      "url": "https://store.steampowered.com/app/1259420/"
-    },
     "e_act12": {
       "title": "Far Cry 3",
       "appId": 220240,
@@ -890,14 +754,6 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/356190/"
     },
-    "e_act26": {
-      "title": "Marvel's Spider-Man: Miles Morales",
-      "appId": 1817190,
-      "discountPct": 60,
-      "priceEur": 19.99,
-      "normalEur": 49.99,
-      "url": "https://store.steampowered.com/app/1817190/"
-    },
     "e_act27": {
       "title": "Marvel's Guardians of the Galaxy",
       "appId": 1088850,
@@ -925,9 +781,9 @@
     "e_act35": {
       "title": "Hitman: World of Assassination (Hitman 3)",
       "appId": 1659040,
-      "discountPct": 60,
-      "priceEur": 27.99,
-      "normalEur": 69.99,
+      "discountPct": 90,
+      "priceEur": 2.99,
+      "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/1659040/"
     },
     "e_act37": {
@@ -961,22 +817,6 @@
       "priceEur": 7.49,
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/601150/"
-    },
-    "e_act45": {
-      "title": "Stellar Blade",
-      "appId": 3489700,
-      "discountPct": 33,
-      "priceEur": 46.89,
-      "normalEur": 69.99,
-      "url": "https://store.steampowered.com/app/3489700/"
-    },
-    "e_act46": {
-      "title": "Rise of the Ronin",
-      "appId": 1340990,
-      "discountPct": 50,
-      "priceEur": 24.99,
-      "normalEur": 49.99,
-      "url": "https://store.steampowered.com/app/1340990/"
     },
     "e_act52": {
       "title": "Grounded",
@@ -1034,46 +874,6 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/1238840/"
     },
-    "e_fps32": {
-      "title": "Call of Duty 4: Modern Warfare (2007)",
-      "appId": 7940,
-      "discountPct": 50,
-      "priceEur": 9.99,
-      "normalEur": 19.99,
-      "url": "https://store.steampowered.com/app/7940/"
-    },
-    "e_fps33": {
-      "title": "Call of Duty: Modern Warfare 2 (2009)",
-      "appId": 10180,
-      "discountPct": 25,
-      "priceEur": 14.99,
-      "normalEur": 19.99,
-      "url": "https://store.steampowered.com/app/10180/"
-    },
-    "e_fps34": {
-      "title": "Call of Duty: Black Ops",
-      "appId": 42700,
-      "discountPct": 50,
-      "priceEur": 19.99,
-      "normalEur": 39.99,
-      "url": "https://store.steampowered.com/app/42700/"
-    },
-    "e_fps35": {
-      "title": "Call of Duty 2",
-      "appId": 2630,
-      "discountPct": 50,
-      "priceEur": 9.99,
-      "normalEur": 19.99,
-      "url": "https://store.steampowered.com/app/2630/"
-    },
-    "e_fps37": {
-      "title": "Hunt: Showdown 1896",
-      "appId": 594650,
-      "discountPct": 65,
-      "priceEur": 13.99,
-      "normalEur": 39.99,
-      "url": "https://store.steampowered.com/app/594650/"
-    },
     "e_fps38": {
       "title": "Hell Let Loose",
       "appId": 686810,
@@ -1097,14 +897,6 @@
       "priceEur": 3.99,
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/47780/"
-    },
-    "e_hor13": {
-      "title": "Until Dawn",
-      "appId": 2172010,
-      "discountPct": 50,
-      "priceEur": 34.99,
-      "normalEur": 69.99,
-      "url": "https://store.steampowered.com/app/2172010/"
     },
     "e_adv5": {
       "title": "Deponia",
@@ -1161,14 +953,6 @@
       "priceEur": 5.99,
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/1222700/"
-    },
-    "e_plt1": {
-      "title": "Cuphead",
-      "appId": 268910,
-      "discountPct": 30,
-      "priceEur": 13.99,
-      "normalEur": 19.99,
-      "url": "https://store.steampowered.com/app/268910/"
     },
     "e_plt2": {
       "title": "Celeste",
@@ -1241,14 +1025,6 @@
       "priceEur": 11.99,
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/1465360/"
-    },
-    "e_fig3": {
-      "title": "Tekken 8",
-      "appId": 1778820,
-      "discountPct": 45,
-      "priceEur": 27.49,
-      "normalEur": 49.99,
-      "url": "https://store.steampowered.com/app/1778820/"
     },
     "e_fig5": {
       "title": "Mortal Kombat 11",
@@ -1479,51 +1255,6 @@
         "url": "https://store.steampowered.com/app/1091500/"
       }
     },
-    "the last of us part i": {
-      "steam": {
-        "title": "The Last of Us Part I",
-        "appId": 1888930,
-        "discountPct": 50,
-        "priceEur": 29.99,
-        "normalEur": 59.99,
-        "url": "https://store.steampowered.com/app/1888930/"
-      },
-      "psPlus": {
-        "title": "The Last of Us Part I",
-        "tier": "Extra",
-        "note": "The Last of Us Part I im PS Plus Extra Spielekatalog"
-      }
-    },
-    "god of war ragnarok": {
-      "steam": {
-        "title": "God of War Ragnarök",
-        "appId": 2322010,
-        "discountPct": 33,
-        "priceEur": 40.19,
-        "normalEur": 59.99,
-        "url": "https://store.steampowered.com/app/2322010/"
-      },
-      "psPlus": {
-        "title": "God of War Ragnarök",
-        "tier": "Extra",
-        "note": "God of War Ragnarök im PS Plus Extra Spielekatalog"
-      }
-    },
-    "god of war 2018": {
-      "steam": {
-        "title": "God of War (2018)",
-        "appId": 1593500,
-        "discountPct": 60,
-        "priceEur": 19.99,
-        "normalEur": 49.99,
-        "url": "https://store.steampowered.com/app/1593500/"
-      },
-      "psPlus": {
-        "title": "God of War (2018)",
-        "tier": "Extra",
-        "note": "God of War (2018) im PS Plus Extra Spielekatalog"
-      }
-    },
     "age of empires 2 the age of kings": {
       "steam": {
         "title": "Age of Empires II: The Age of Kings",
@@ -1689,16 +1420,6 @@
         "url": "https://store.steampowered.com/app/377840/"
       }
     },
-    "crash bandicoot 3 warped": {
-      "steam": {
-        "title": "Crash Bandicoot 3: Warped",
-        "appId": 731490,
-        "discountPct": 60,
-        "priceEur": 15.99,
-        "normalEur": 39.99,
-        "url": "https://store.steampowered.com/app/731490/"
-      }
-    },
     "devil may cry 3 dante s awakening": {
       "steam": {
         "title": "Devil May Cry 3: Dante's Awakening",
@@ -1734,71 +1455,6 @@
         "url": "https://store.steampowered.com/app/1172380/"
       }
     },
-    "horizon forbidden west": {
-      "steam": {
-        "title": "Horizon Forbidden West",
-        "appId": 2420110,
-        "discountPct": 50,
-        "priceEur": 29.99,
-        "normalEur": 59.99,
-        "url": "https://store.steampowered.com/app/2420110/"
-      }
-    },
-    "ghost of tsushima": {
-      "steam": {
-        "title": "Ghost of Tsushima: Director's Cut",
-        "appId": 2215430,
-        "discountPct": 50,
-        "priceEur": 29.99,
-        "normalEur": 59.99,
-        "url": "https://store.steampowered.com/app/2215430/"
-      },
-      "psPlus": {
-        "title": "Ghost of Tsushima: Director's Cut",
-        "tier": "Extra",
-        "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
-      }
-    },
-    "uncharted 4 a thief s end": {
-      "steam": {
-        "title": "Uncharted 4: A Thief's End",
-        "appId": 1659420,
-        "discountPct": 67,
-        "priceEur": 16.49,
-        "normalEur": 49.99,
-        "url": "https://store.steampowered.com/app/1659420/"
-      },
-      "psPlus": {
-        "title": "Uncharted 4: A Thief's End",
-        "tier": "Extra",
-        "note": "Uncharted: Legacy of Thieves im PS Plus Extra Katalog"
-      }
-    },
-    "the last of us part 2": {
-      "steam": {
-        "title": "The Last of Us Part II",
-        "appId": 2531310,
-        "discountPct": 33,
-        "priceEur": 33.49,
-        "normalEur": 49.99,
-        "url": "https://store.steampowered.com/app/2531310/"
-      },
-      "psPlus": {
-        "title": "The Last of Us Part II",
-        "tier": "Extra",
-        "note": "The Last of Us Part II Remastered im PS Plus Extra Katalog"
-      }
-    },
-    "marvel s spider man 2": {
-      "steam": {
-        "title": "Marvel's Spider-Man 2",
-        "appId": 2651280,
-        "discountPct": 33,
-        "priceEur": 40.19,
-        "normalEur": 59.99,
-        "url": "https://store.steampowered.com/app/2651280/"
-      }
-    },
     "final fantasy 7 rebirth": {
       "steam": {
         "title": "Final Fantasy VII Rebirth",
@@ -1807,21 +1463,6 @@
         "priceEur": 7.49,
         "normalEur": 49.99,
         "url": "https://store.steampowered.com/app/2909400/"
-      }
-    },
-    "returnal": {
-      "steam": {
-        "title": "Returnal",
-        "appId": 1649240,
-        "discountPct": 67,
-        "priceEur": 19.79,
-        "normalEur": 59.99,
-        "url": "https://store.steampowered.com/app/1649240/"
-      },
-      "psPlus": {
-        "title": "Returnal",
-        "tier": "Extra",
-        "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
       }
     },
     "death stranding": {
@@ -1924,26 +1565,6 @@
         "url": "https://store.steampowered.com/app/632470/"
       }
     },
-    "hades": {
-      "steam": {
-        "title": "Hades",
-        "appId": 1145360,
-        "discountPct": 75,
-        "priceEur": 6.12,
-        "normalEur": 24.5,
-        "url": "https://store.steampowered.com/app/1145360/"
-      }
-    },
-    "hades 2": {
-      "steam": {
-        "title": "Hades II",
-        "appId": 1145350,
-        "discountPct": 30,
-        "priceEur": 20.29,
-        "normalEur": 28.99,
-        "url": "https://store.steampowered.com/app/1145350/"
-      }
-    },
     "rimworld": {
       "steam": {
         "title": "RimWorld",
@@ -1962,16 +1583,6 @@
         "priceEur": 7.49,
         "normalEur": 29.99,
         "url": "https://store.steampowered.com/app/1057090/"
-      }
-    },
-    "helldivers 2": {
-      "steam": {
-        "title": "Helldivers 2",
-        "appId": 553850,
-        "discountPct": 25,
-        "priceEur": 29.99,
-        "normalEur": 39.99,
-        "url": "https://store.steampowered.com/app/553850/"
       }
     },
     "warhammer 40 000 space marine 2": {
@@ -2042,21 +1653,6 @@
         "priceEur": 5.99,
         "normalEur": 59.99,
         "url": "https://store.steampowered.com/app/990080/"
-      }
-    },
-    "marvel s spider man remastered": {
-      "steam": {
-        "title": "Marvel's Spider-Man Remastered",
-        "appId": 1817070,
-        "discountPct": 60,
-        "priceEur": 23.99,
-        "normalEur": 59.99,
-        "url": "https://store.steampowered.com/app/1817070/"
-      },
-      "psPlus": {
-        "title": "Marvel's Spider-Man Remastered",
-        "tier": "Extra",
-        "note": "Marvel's Spider-Man im PS Plus Extra Spielekatalog"
       }
     },
     "mafia the old country": {
@@ -2247,26 +1843,6 @@
         "priceEur": 19.99,
         "normalEur": 39.99,
         "url": "https://store.steampowered.com/app/335300/"
-      }
-    },
-    "lies of p": {
-      "steam": {
-        "title": "Lies of P",
-        "appId": 1627720,
-        "discountPct": 50,
-        "priceEur": 29.99,
-        "normalEur": 59.99,
-        "url": "https://store.steampowered.com/app/1627720/"
-      }
-    },
-    "nioh 2 the": {
-      "steam": {
-        "title": "Nioh 2 – The Complete Edition",
-        "appId": 1325200,
-        "discountPct": 60,
-        "priceEur": 23.99,
-        "normalEur": 59.99,
-        "url": "https://store.steampowered.com/app/1325200/"
       }
     },
     "kenshi": {
@@ -2539,21 +2115,6 @@
         "url": "https://store.steampowered.com/app/1030840/"
       }
     },
-    "days gone": {
-      "steam": {
-        "title": "Days Gone",
-        "appId": 1259420,
-        "discountPct": 67,
-        "priceEur": 13.19,
-        "normalEur": 39.99,
-        "url": "https://store.steampowered.com/app/1259420/"
-      },
-      "psPlus": {
-        "title": "Days Gone",
-        "tier": "Extra",
-        "note": "Days Gone im PS Plus Extra Spielekatalog"
-      }
-    },
     "far cry 3": {
       "steam": {
         "title": "Far Cry 3",
@@ -2614,21 +2175,6 @@
         "url": "https://store.steampowered.com/app/356190/"
       }
     },
-    "marvel s spider man miles morales": {
-      "steam": {
-        "title": "Marvel's Spider-Man: Miles Morales",
-        "appId": 1817190,
-        "discountPct": 60,
-        "priceEur": 19.99,
-        "normalEur": 49.99,
-        "url": "https://store.steampowered.com/app/1817190/"
-      },
-      "psPlus": {
-        "title": "Marvel's Spider-Man: Miles Morales",
-        "tier": "Extra",
-        "note": "Marvel's Spider-Man: Miles Morales im PS Plus Extra Katalog"
-      }
-    },
     "marvel s guardians of the galaxy": {
       "steam": {
         "title": "Marvel's Guardians of the Galaxy",
@@ -2668,9 +2214,9 @@
       "steam": {
         "title": "Hitman: World of Assassination (Hitman 3)",
         "appId": 1659040,
-        "discountPct": 60,
-        "priceEur": 27.99,
-        "normalEur": 69.99,
+        "discountPct": 90,
+        "priceEur": 2.99,
+        "normalEur": 29.99,
         "url": "https://store.steampowered.com/app/1659040/"
       }
     },
@@ -2712,26 +2258,6 @@
         "priceEur": 7.49,
         "normalEur": 29.99,
         "url": "https://store.steampowered.com/app/601150/"
-      }
-    },
-    "stellar blade": {
-      "steam": {
-        "title": "Stellar Blade",
-        "appId": 3489700,
-        "discountPct": 33,
-        "priceEur": 46.89,
-        "normalEur": 69.99,
-        "url": "https://store.steampowered.com/app/3489700/"
-      }
-    },
-    "rise of the ronin": {
-      "steam": {
-        "title": "Rise of the Ronin",
-        "appId": 1340990,
-        "discountPct": 50,
-        "priceEur": 24.99,
-        "normalEur": 49.99,
-        "url": "https://store.steampowered.com/app/1340990/"
       }
     },
     "grounded": {
@@ -2804,56 +2330,6 @@
         "url": "https://store.steampowered.com/app/1238840/"
       }
     },
-    "call of duty 4 modern warfare 2007": {
-      "steam": {
-        "title": "Call of Duty 4: Modern Warfare (2007)",
-        "appId": 7940,
-        "discountPct": 50,
-        "priceEur": 9.99,
-        "normalEur": 19.99,
-        "url": "https://store.steampowered.com/app/7940/"
-      }
-    },
-    "call of duty modern warfare 2 2009": {
-      "steam": {
-        "title": "Call of Duty: Modern Warfare 2 (2009)",
-        "appId": 10180,
-        "discountPct": 25,
-        "priceEur": 14.99,
-        "normalEur": 19.99,
-        "url": "https://store.steampowered.com/app/10180/"
-      }
-    },
-    "call of duty black ops": {
-      "steam": {
-        "title": "Call of Duty: Black Ops",
-        "appId": 42700,
-        "discountPct": 50,
-        "priceEur": 19.99,
-        "normalEur": 39.99,
-        "url": "https://store.steampowered.com/app/42700/"
-      }
-    },
-    "call of duty 2": {
-      "steam": {
-        "title": "Call of Duty 2",
-        "appId": 2630,
-        "discountPct": 50,
-        "priceEur": 9.99,
-        "normalEur": 19.99,
-        "url": "https://store.steampowered.com/app/2630/"
-      }
-    },
-    "hunt showdown 1896": {
-      "steam": {
-        "title": "Hunt: Showdown 1896",
-        "appId": 594650,
-        "discountPct": 65,
-        "priceEur": 13.99,
-        "normalEur": 39.99,
-        "url": "https://store.steampowered.com/app/594650/"
-      }
-    },
     "hell let loose": {
       "steam": {
         "title": "Hell Let Loose",
@@ -2887,16 +2363,6 @@
         "priceEur": 3.99,
         "normalEur": 19.99,
         "url": "https://store.steampowered.com/app/47780/"
-      }
-    },
-    "until dawn": {
-      "steam": {
-        "title": "Until Dawn",
-        "appId": 2172010,
-        "discountPct": 50,
-        "priceEur": 34.99,
-        "normalEur": 69.99,
-        "url": "https://store.steampowered.com/app/2172010/"
       }
     },
     "deponia": {
@@ -2967,16 +2433,6 @@
         "priceEur": 5.99,
         "normalEur": 29.99,
         "url": "https://store.steampowered.com/app/1222700/"
-      }
-    },
-    "cuphead": {
-      "steam": {
-        "title": "Cuphead",
-        "appId": 268910,
-        "discountPct": 30,
-        "priceEur": 13.99,
-        "normalEur": 19.99,
-        "url": "https://store.steampowered.com/app/268910/"
       }
     },
     "celeste": {
@@ -3074,16 +2530,6 @@
         "url": "https://store.steampowered.com/app/1465360/"
       }
     },
-    "tekken 8": {
-      "steam": {
-        "title": "Tekken 8",
-        "appId": 1778820,
-        "discountPct": 45,
-        "priceEur": 27.49,
-        "normalEur": 49.99,
-        "url": "https://store.steampowered.com/app/1778820/"
-      }
-    },
     "mortal kombat 11": {
       "steam": {
         "title": "Mortal Kombat 11",
@@ -3114,6 +2560,20 @@
         "url": "https://store.steampowered.com/app/2947440/"
       }
     },
+    "ghost of tsushima": {
+      "psPlus": {
+        "title": "Ghost of Tsushima: Director's Cut",
+        "tier": "Extra",
+        "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
+      }
+    },
+    "returnal": {
+      "psPlus": {
+        "title": "Returnal",
+        "tier": "Extra",
+        "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
+      }
+    },
     "bloodborne": {
       "psPlus": {
         "title": "Bloodborne",
@@ -3133,6 +2593,62 @@
         "title": "Detroit: Become Human",
         "tier": "Extra",
         "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
+      }
+    },
+    "uncharted 4 a thief s end": {
+      "psPlus": {
+        "title": "Uncharted 4: A Thief's End",
+        "tier": "Extra",
+        "note": "Uncharted: Legacy of Thieves im PS Plus Extra Katalog"
+      }
+    },
+    "god of war 2018": {
+      "psPlus": {
+        "title": "God of War (2018)",
+        "tier": "Extra",
+        "note": "God of War (2018) im PS Plus Extra Spielekatalog"
+      }
+    },
+    "god of war ragnarok": {
+      "psPlus": {
+        "title": "God of War Ragnarök",
+        "tier": "Extra",
+        "note": "God of War Ragnarök im PS Plus Extra Spielekatalog"
+      }
+    },
+    "the last of us part i": {
+      "psPlus": {
+        "title": "The Last of Us Part I",
+        "tier": "Extra",
+        "note": "The Last of Us Part I im PS Plus Extra Spielekatalog"
+      }
+    },
+    "the last of us part 2": {
+      "psPlus": {
+        "title": "The Last of Us Part II",
+        "tier": "Extra",
+        "note": "The Last of Us Part II Remastered im PS Plus Extra Katalog"
+      }
+    },
+    "marvel s spider man remastered": {
+      "psPlus": {
+        "title": "Marvel's Spider-Man Remastered",
+        "tier": "Extra",
+        "note": "Marvel's Spider-Man im PS Plus Extra Spielekatalog"
+      }
+    },
+    "marvel s spider man miles morales": {
+      "psPlus": {
+        "title": "Marvel's Spider-Man: Miles Morales",
+        "tier": "Extra",
+        "note": "Marvel's Spider-Man: Miles Morales im PS Plus Extra Katalog"
+      }
+    },
+    "days gone": {
+      "psPlus": {
+        "title": "Days Gone",
+        "tier": "Extra",
+        "note": "Days Gone im PS Plus Extra Spielekatalog"
       }
     },
     "control": {
