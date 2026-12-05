@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-04T07:06:10.061Z",
+  "updatedAt": "2026-12-05T06:58:59.194Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -90,14 +90,6 @@
       "normalEur": 9.99,
       "url": "https://store.steampowered.com/app/13520/"
     },
-    "p1_39": {
-      "title": "Mafia: The City of Lost Heaven",
-      "appId": 40990,
-      "discountPct": 67,
-      "priceEur": 3.29,
-      "normalEur": 9.99,
-      "url": "https://store.steampowered.com/app/40990/"
-    },
     "p1_44": {
       "title": "Manor Lords",
       "appId": 1363080,
@@ -146,13 +138,13 @@
       "normalEur": 37.99,
       "url": "https://store.steampowered.com/app/632470/"
     },
-    "p5_11": {
-      "title": "RimWorld",
-      "appId": 294100,
-      "discountPct": 20,
-      "priceEur": 25.59,
-      "normalEur": 31.99,
-      "url": "https://store.steampowered.com/app/294100/"
+    "p5_12": {
+      "title": "Dead Cells",
+      "appId": 588650,
+      "discountPct": 50,
+      "priceEur": 12.49,
+      "normalEur": 24.99,
+      "url": "https://store.steampowered.com/app/588650/"
     },
     "p5_15": {
       "title": "Slay the Spire",
@@ -161,14 +153,6 @@
       "priceEur": 5.74,
       "normalEur": 22.99,
       "url": "https://store.steampowered.com/app/646570/"
-    },
-    "p6_4": {
-      "title": "Warhammer 40,000: Space Marine 2",
-      "appId": 2183900,
-      "discountPct": 75,
-      "priceEur": 14.99,
-      "normalEur": 59.99,
-      "url": "https://store.steampowered.com/app/2183900/"
     },
     "p6_5": {
       "title": "Dragon's Dogma 2",
@@ -185,6 +169,14 @@
       "priceEur": 35.99,
       "normalEur": 59.99,
       "url": "https://store.steampowered.com/app/1643320/"
+    },
+    "p6_12": {
+      "title": "Deep Rock Galactic",
+      "appId": 548430,
+      "discountPct": 70,
+      "priceEur": 8.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/548430/"
     },
     "p6_18": {
       "title": "Clair Obscur: Expedition 33",
@@ -222,8 +214,8 @@
       "title": "Mafia: The Old Country",
       "appId": 1941540,
       "discountPct": 40,
-      "priceEur": 29.99,
-      "normalEur": 49.99,
+      "priceEur": 38.99,
+      "normalEur": 64.99,
       "url": "https://store.steampowered.com/app/1941540/"
     },
     "p6_27": {
@@ -241,14 +233,6 @@
       "priceEur": 2.99,
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/20920/"
-    },
-    "e_rpg14": {
-      "title": "Pathfinder: Wrath of the Righteous",
-      "appId": 1184370,
-      "discountPct": 80,
-      "priceEur": 9.99,
-      "normalEur": 49.99,
-      "url": "https://store.steampowered.com/app/1184370/"
     },
     "e_rpg45": {
       "title": "Dark Souls: Remastered",
@@ -314,14 +298,6 @@
       "normalEur": 44.99,
       "url": "https://store.steampowered.com/app/15620/"
     },
-    "e_str15": {
-      "title": "Homeworld Remastered Collection",
-      "appId": 244160,
-      "discountPct": 85,
-      "priceEur": 4.79,
-      "normalEur": 31.99,
-      "url": "https://store.steampowered.com/app/244160/"
-    },
     "e_str18": {
       "title": "Against the Storm",
       "appId": 1336490,
@@ -361,14 +337,6 @@
       "priceEur": 9.99,
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/492720/"
-    },
-    "e_str27": {
-      "title": "Port Royale 2",
-      "appId": 12470,
-      "discountPct": 60,
-      "priceEur": 2.35,
-      "normalEur": 5.89,
-      "url": "https://store.steampowered.com/app/12470/"
     },
     "e_str29": {
       "title": "RollerCoaster Tycoon Deluxe",
@@ -434,6 +402,14 @@
       "normalEur": 49.99,
       "url": "https://store.steampowered.com/app/297000/"
     },
+    "e_str48": {
+      "title": "Jagged Alliance 2",
+      "appId": 1620,
+      "discountPct": 80,
+      "priceEur": 3.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/1620/"
+    },
     "e_str50": {
       "title": "Shadow Tactics: Blades of the Shogun",
       "appId": 418240,
@@ -497,14 +473,6 @@
       "priceEur": 5.99,
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/204100/"
-    },
-    "e_act7": {
-      "title": "Mafia: Definitive Edition",
-      "appId": 1030840,
-      "discountPct": 80,
-      "priceEur": 7.99,
-      "normalEur": 39.99,
-      "url": "https://store.steampowered.com/app/1030840/"
     },
     "e_act22": {
       "title": "Batman: Arkham Asylum",
@@ -706,13 +674,13 @@
       "normalEur": 9.99,
       "url": "https://store.steampowered.com/app/391540/"
     },
-    "e_rac14": {
-      "title": "SnowRunner",
-      "appId": 1465360,
-      "discountPct": 60,
-      "priceEur": 11.99,
-      "normalEur": 29.99,
-      "url": "https://store.steampowered.com/app/1465360/"
+    "e_rac10": {
+      "title": "FlatOut 2",
+      "appId": 2990,
+      "discountPct": 80,
+      "priceEur": 1.99,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/2990/"
     },
     "e_fig2": {
       "title": "Street Fighter 6",
@@ -1021,16 +989,6 @@
         "url": "https://store.steampowered.com/app/13520/"
       }
     },
-    "mafia the city of lost heaven": {
-      "steam": {
-        "title": "Mafia: The City of Lost Heaven",
-        "appId": 40990,
-        "discountPct": 67,
-        "priceEur": 3.29,
-        "normalEur": 9.99,
-        "url": "https://store.steampowered.com/app/40990/"
-      }
-    },
     "manor lords": {
       "steam": {
         "title": "Manor Lords",
@@ -1096,14 +1054,19 @@
         "url": "https://store.steampowered.com/app/632470/"
       }
     },
-    "rimworld": {
+    "dead cells": {
       "steam": {
-        "title": "RimWorld",
-        "appId": 294100,
-        "discountPct": 20,
-        "priceEur": 25.59,
-        "normalEur": 31.99,
-        "url": "https://store.steampowered.com/app/294100/"
+        "title": "Dead Cells",
+        "appId": 588650,
+        "discountPct": 50,
+        "priceEur": 12.49,
+        "normalEur": 24.99,
+        "url": "https://store.steampowered.com/app/588650/"
+      },
+      "psPlus": {
+        "title": "Dead Cells",
+        "tier": "Extra",
+        "note": "Dead Cells im PS Plus Extra Spielekatalog"
       }
     },
     "slay the spire": {
@@ -1114,16 +1077,6 @@
         "priceEur": 5.74,
         "normalEur": 22.99,
         "url": "https://store.steampowered.com/app/646570/"
-      }
-    },
-    "warhammer 40 000 space marine 2": {
-      "steam": {
-        "title": "Warhammer 40,000: Space Marine 2",
-        "appId": 2183900,
-        "discountPct": 75,
-        "priceEur": 14.99,
-        "normalEur": 59.99,
-        "url": "https://store.steampowered.com/app/2183900/"
       }
     },
     "dragon s dogma 2": {
@@ -1144,6 +1097,16 @@
         "priceEur": 35.99,
         "normalEur": 59.99,
         "url": "https://store.steampowered.com/app/1643320/"
+      }
+    },
+    "deep rock galactic": {
+      "steam": {
+        "title": "Deep Rock Galactic",
+        "appId": 548430,
+        "discountPct": 70,
+        "priceEur": 8.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/548430/"
       }
     },
     "clair obscur expedition 33": {
@@ -1191,8 +1154,8 @@
         "title": "Mafia: The Old Country",
         "appId": 1941540,
         "discountPct": 40,
-        "priceEur": 29.99,
-        "normalEur": 49.99,
+        "priceEur": 38.99,
+        "normalEur": 64.99,
         "url": "https://store.steampowered.com/app/1941540/"
       }
     },
@@ -1214,16 +1177,6 @@
         "priceEur": 2.99,
         "normalEur": 19.99,
         "url": "https://store.steampowered.com/app/20920/"
-      }
-    },
-    "pathfinder wrath of the righteous": {
-      "steam": {
-        "title": "Pathfinder: Wrath of the Righteous",
-        "appId": 1184370,
-        "discountPct": 80,
-        "priceEur": 9.99,
-        "normalEur": 49.99,
-        "url": "https://store.steampowered.com/app/1184370/"
       }
     },
     "dark souls remastered": {
@@ -1306,16 +1259,6 @@
         "url": "https://store.steampowered.com/app/15620/"
       }
     },
-    "homeworld remastered collection": {
-      "steam": {
-        "title": "Homeworld Remastered Collection",
-        "appId": 244160,
-        "discountPct": 85,
-        "priceEur": 4.79,
-        "normalEur": 31.99,
-        "url": "https://store.steampowered.com/app/244160/"
-      }
-    },
     "against the storm": {
       "steam": {
         "title": "Against the Storm",
@@ -1364,16 +1307,6 @@
         "priceEur": 9.99,
         "normalEur": 39.99,
         "url": "https://store.steampowered.com/app/492720/"
-      }
-    },
-    "port royale 2": {
-      "steam": {
-        "title": "Port Royale 2",
-        "appId": 12470,
-        "discountPct": 60,
-        "priceEur": 2.35,
-        "normalEur": 5.89,
-        "url": "https://store.steampowered.com/app/12470/"
       }
     },
     "rollercoaster tycoon deluxe": {
@@ -1456,6 +1389,16 @@
         "url": "https://store.steampowered.com/app/297000/"
       }
     },
+    "jagged alliance 2": {
+      "steam": {
+        "title": "Jagged Alliance 2",
+        "appId": 1620,
+        "discountPct": 80,
+        "priceEur": 3.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/1620/"
+      }
+    },
     "shadow tactics blades of the shogun": {
       "steam": {
         "title": "Shadow Tactics: Blades of the Shogun",
@@ -1534,16 +1477,6 @@
         "priceEur": 5.99,
         "normalEur": 19.99,
         "url": "https://store.steampowered.com/app/204100/"
-      }
-    },
-    "mafia": {
-      "steam": {
-        "title": "Mafia: Definitive Edition",
-        "appId": 1030840,
-        "discountPct": 80,
-        "priceEur": 7.99,
-        "normalEur": 39.99,
-        "url": "https://store.steampowered.com/app/1030840/"
       }
     },
     "batman arkham asylum": {
@@ -1806,14 +1739,14 @@
         "url": "https://store.steampowered.com/app/391540/"
       }
     },
-    "snowrunner": {
+    "flatout 2": {
       "steam": {
-        "title": "SnowRunner",
-        "appId": 1465360,
-        "discountPct": 60,
-        "priceEur": 11.99,
-        "normalEur": 29.99,
-        "url": "https://store.steampowered.com/app/1465360/"
+        "title": "FlatOut 2",
+        "appId": 2990,
+        "discountPct": 80,
+        "priceEur": 1.99,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/2990/"
       }
     },
     "street fighter 6": {
@@ -1980,13 +1913,6 @@
         "title": "Hollow Knight",
         "tier": "Extra",
         "note": "Hollow Knight: Voidheart Edition im PS Plus Extra Katalog"
-      }
-    },
-    "dead cells": {
-      "psPlus": {
-        "title": "Dead Cells",
-        "tier": "Extra",
-        "note": "Dead Cells im PS Plus Extra Spielekatalog"
       }
     },
     "dave the diver": {
