@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-05T06:58:59.194Z",
+  "updatedAt": "2026-12-06T06:58:44.116Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -194,14 +194,6 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/2246340/"
     },
-    "p6_22": {
-      "title": "Outer Wilds",
-      "appId": 753640,
-      "discountPct": 50,
-      "priceEur": 11.49,
-      "normalEur": 22.99,
-      "url": "https://store.steampowered.com/app/753640/"
-    },
     "p6_23": {
       "title": "Hogwarts Legacy",
       "appId": 990080,
@@ -297,14 +289,6 @@
       "priceEur": 8.99,
       "normalEur": 44.99,
       "url": "https://store.steampowered.com/app/15620/"
-    },
-    "e_str18": {
-      "title": "Against the Storm",
-      "appId": 1336490,
-      "discountPct": 80,
-      "priceEur": 5.99,
-      "normalEur": 29.99,
-      "url": "https://store.steampowered.com/app/1336490/"
     },
     "e_str21": {
       "title": "Workers & Resources: Soviet Republic",
@@ -626,14 +610,6 @@
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/959000/"
     },
-    "e_adv10": {
-      "title": "What Remains of Edith Finch",
-      "appId": 501300,
-      "discountPct": 75,
-      "priceEur": 4.62,
-      "normalEur": 18.49,
-      "url": "https://store.steampowered.com/app/501300/"
-    },
     "e_adv19": {
       "title": "Split Fiction",
       "appId": 2001120,
@@ -650,6 +626,14 @@
       "normalEur": 18.99,
       "url": "https://store.steampowered.com/app/504230/"
     },
+    "e_plt5": {
+      "title": "Blasphemous",
+      "appId": 774361,
+      "discountPct": 90,
+      "priceEur": 2.49,
+      "normalEur": 24.99,
+      "url": "https://store.steampowered.com/app/774361/"
+    },
     "e_plt6": {
       "title": "Blasphemous 2",
       "appId": 2114740,
@@ -662,8 +646,8 @@
       "title": "DREDGE",
       "appId": 1562430,
       "discountPct": 60,
-      "priceEur": 10.79,
-      "normalEur": 26.99,
+      "priceEur": 9.99,
+      "normalEur": 24.99,
       "url": "https://store.steampowered.com/app/1562430/"
     },
     "e_plt15": {
@@ -1129,16 +1113,6 @@
         "url": "https://store.steampowered.com/app/2246340/"
       }
     },
-    "outer wilds": {
-      "steam": {
-        "title": "Outer Wilds",
-        "appId": 753640,
-        "discountPct": 50,
-        "priceEur": 11.49,
-        "normalEur": 22.99,
-        "url": "https://store.steampowered.com/app/753640/"
-      }
-    },
     "hogwarts legacy": {
       "steam": {
         "title": "Hogwarts Legacy",
@@ -1257,16 +1231,6 @@
         "priceEur": 8.99,
         "normalEur": 44.99,
         "url": "https://store.steampowered.com/app/15620/"
-      }
-    },
-    "against the storm": {
-      "steam": {
-        "title": "Against the Storm",
-        "appId": 1336490,
-        "discountPct": 80,
-        "priceEur": 5.99,
-        "normalEur": 29.99,
-        "url": "https://store.steampowered.com/app/1336490/"
       }
     },
     "workers & resources soviet republic": {
@@ -1674,16 +1638,6 @@
         "url": "https://store.steampowered.com/app/959000/"
       }
     },
-    "what remains of edith finch": {
-      "steam": {
-        "title": "What Remains of Edith Finch",
-        "appId": 501300,
-        "discountPct": 75,
-        "priceEur": 4.62,
-        "normalEur": 18.49,
-        "url": "https://store.steampowered.com/app/501300/"
-      }
-    },
     "split fiction": {
       "steam": {
         "title": "Split Fiction",
@@ -1704,6 +1658,16 @@
         "url": "https://store.steampowered.com/app/504230/"
       }
     },
+    "blasphemous": {
+      "steam": {
+        "title": "Blasphemous",
+        "appId": 774361,
+        "discountPct": 90,
+        "priceEur": 2.49,
+        "normalEur": 24.99,
+        "url": "https://store.steampowered.com/app/774361/"
+      }
+    },
     "blasphemous 2": {
       "steam": {
         "title": "Blasphemous 2",
@@ -1719,8 +1683,8 @@
         "title": "DREDGE",
         "appId": 1562430,
         "discountPct": 60,
-        "priceEur": 10.79,
-        "normalEur": 26.99,
+        "priceEur": 9.99,
+        "normalEur": 24.99,
         "url": "https://store.steampowered.com/app/1562430/"
       },
       "psPlus": {
