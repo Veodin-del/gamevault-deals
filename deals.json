@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-06T06:58:44.116Z",
+  "updatedAt": "2026-12-07T07:23:42.129Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -417,14 +417,6 @@
       "priceEur": 3.39,
       "normalEur": 9.99,
       "url": "https://store.steampowered.com/app/212680/"
-    },
-    "e_str55": {
-      "title": "Darkest Dungeon",
-      "appId": 262060,
-      "discountPct": 85,
-      "priceEur": 3.44,
-      "normalEur": 22.99,
-      "url": "https://store.steampowered.com/app/262060/"
     },
     "e_act2": {
       "title": "L.A. Noire",
@@ -1391,16 +1383,6 @@
         "priceEur": 3.39,
         "normalEur": 9.99,
         "url": "https://store.steampowered.com/app/212680/"
-      }
-    },
-    "darkest dungeon": {
-      "steam": {
-        "title": "Darkest Dungeon",
-        "appId": 262060,
-        "discountPct": 85,
-        "priceEur": 3.44,
-        "normalEur": 22.99,
-        "url": "https://store.steampowered.com/app/262060/"
       }
     },
     "l a noire": {
