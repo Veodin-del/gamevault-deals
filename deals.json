@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-08T07:05:28.168Z",
+  "updatedAt": "2026-12-09T07:35:35.592Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -65,6 +65,14 @@
       "priceEur": 4.99,
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/304240/"
+    },
+    "p2_27": {
+      "title": "Kingdom Hearts II",
+      "appId": 2552430,
+      "discountPct": 40,
+      "priceEur": 23.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/2552430/"
     },
     "p3_22": {
       "title": "Red Dead Redemption",
@@ -201,6 +209,14 @@
       "priceEur": 14.62,
       "normalEur": 19.5,
       "url": "https://store.steampowered.com/app/1030300/"
+    },
+    "e_rpg16": {
+      "title": "Warhammer 40,000: Rogue Trader",
+      "appId": 2186680,
+      "discountPct": 75,
+      "priceEur": 12.49,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/2186680/"
     },
     "e_rpg34": {
       "title": "Drova: Forsaken Kin",
@@ -385,14 +401,6 @@
       "priceEur": 14.5,
       "normalEur": 57.99,
       "url": "https://store.steampowered.com/app/546560/"
-    },
-    "e_fps38": {
-      "title": "Hell Let Loose",
-      "appId": 686810,
-      "discountPct": 75,
-      "priceEur": 12.49,
-      "normalEur": 49.99,
-      "url": "https://store.steampowered.com/app/686810/"
     },
     "e_fps42": {
       "title": "System Shock (Remake)",
@@ -791,6 +799,16 @@
         "url": "https://store.steampowered.com/app/304240/"
       }
     },
+    "kingdom hearts 2": {
+      "steam": {
+        "title": "Kingdom Hearts II",
+        "appId": 2552430,
+        "discountPct": 40,
+        "priceEur": 23.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/2552430/"
+      }
+    },
     "red dead redemption": {
       "steam": {
         "title": "Red Dead Redemption",
@@ -974,6 +992,16 @@
         "priceEur": 14.62,
         "normalEur": 19.5,
         "url": "https://store.steampowered.com/app/1030300/"
+      }
+    },
+    "warhammer 40 000 rogue trader": {
+      "steam": {
+        "title": "Warhammer 40,000: Rogue Trader",
+        "appId": 2186680,
+        "discountPct": 75,
+        "priceEur": 12.49,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/2186680/"
       }
     },
     "drova forsaken kin": {
@@ -1209,16 +1237,6 @@
         "priceEur": 14.5,
         "normalEur": 57.99,
         "url": "https://store.steampowered.com/app/546560/"
-      }
-    },
-    "hell let loose": {
-      "steam": {
-        "title": "Hell Let Loose",
-        "appId": 686810,
-        "discountPct": 75,
-        "priceEur": 12.49,
-        "normalEur": 49.99,
-        "url": "https://store.steampowered.com/app/686810/"
       }
     },
     "system shock remake": {
