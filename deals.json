@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-09T07:35:35.592Z",
+  "updatedAt": "2026-12-10T07:43:00.297Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -81,14 +81,6 @@
       "priceEur": 19.99,
       "normalEur": 49.99,
       "url": "https://store.steampowered.com/app/2668510/"
-    },
-    "p3_23": {
-      "title": "Silent Hill 2 (Remake)",
-      "appId": 2124490,
-      "discountPct": 72,
-      "priceEur": 19.59,
-      "normalEur": 69.99,
-      "url": "https://store.steampowered.com/app/2124490/"
     },
     "p3_25": {
       "title": "Resident Evil Village",
@@ -330,14 +322,6 @@
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/1620/"
     },
-    "e_str50": {
-      "title": "Shadow Tactics: Blades of the Shogun",
-      "appId": 418240,
-      "discountPct": 90,
-      "priceEur": 3.99,
-      "normalEur": 39.99,
-      "url": "https://store.steampowered.com/app/418240/"
-    },
     "e_act2": {
       "title": "L.A. Noire",
       "appId": 110800,
@@ -354,6 +338,14 @@
       "normalEur": 9.99,
       "url": "https://store.steampowered.com/app/12200/"
     },
+    "e_act11": {
+      "title": "Dying Light 2 Stay Human",
+      "appId": 534380,
+      "discountPct": 90,
+      "priceEur": 5.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/534380/"
+    },
     "e_act33": {
       "title": "Prince of Persia: The Lost Crown",
       "appId": 2751000,
@@ -361,14 +353,6 @@
       "priceEur": 11.99,
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/2751000/"
-    },
-    "e_act34": {
-      "title": "Metal Gear Solid V: The Phantom Pain",
-      "appId": 287700,
-      "discountPct": 40,
-      "priceEur": 17.99,
-      "normalEur": 29.99,
-      "url": "https://store.steampowered.com/app/287700/"
     },
     "e_act35": {
       "title": "Hitman: World of Assassination (Hitman 3)",
@@ -386,6 +370,14 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/870780/"
     },
+    "e_act47": {
+      "title": "No Man's Sky",
+      "appId": 275850,
+      "discountPct": 60,
+      "priceEur": 23.59,
+      "normalEur": 58.99,
+      "url": "https://store.steampowered.com/app/275850/"
+    },
     "e_act51": {
       "title": "Palworld",
       "appId": 1623730,
@@ -394,13 +386,13 @@
       "normalEur": 28.99,
       "url": "https://store.steampowered.com/app/1623730/"
     },
-    "e_fps21": {
-      "title": "Half-Life: Alyx",
-      "appId": 546560,
-      "discountPct": 75,
-      "priceEur": 14.5,
-      "normalEur": 57.99,
-      "url": "https://store.steampowered.com/app/546560/"
+    "e_fps38": {
+      "title": "Hell Let Loose",
+      "appId": 686810,
+      "discountPct": 80,
+      "priceEur": 13.99,
+      "normalEur": 69.99,
+      "url": "https://store.steampowered.com/app/686810/"
     },
     "e_fps42": {
       "title": "System Shock (Remake)",
@@ -449,22 +441,6 @@
       "priceEur": 13.29,
       "normalEur": 18.99,
       "url": "https://store.steampowered.com/app/739630/"
-    },
-    "e_adv5": {
-      "title": "Deponia",
-      "appId": 214340,
-      "discountPct": 90,
-      "priceEur": 0.99,
-      "normalEur": 9.99,
-      "url": "https://store.steampowered.com/app/214340/"
-    },
-    "e_adv6": {
-      "title": "Edna Bricht Aus",
-      "appId": 959000,
-      "discountPct": 90,
-      "priceEur": 1.99,
-      "normalEur": 19.99,
-      "url": "https://store.steampowered.com/app/959000/"
     },
     "e_adv7": {
       "title": "Syberia",
@@ -522,6 +498,14 @@
       "normalEur": 24.99,
       "url": "https://store.steampowered.com/app/1562430/"
     },
+    "e_plt14": {
+      "title": "Inscryption",
+      "appId": 1092790,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/1092790/"
+    },
     "e_plt15": {
       "title": "Undertale",
       "appId": 391540,
@@ -545,14 +529,6 @@
       "priceEur": 19.99,
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/1364780/"
-    },
-    "u_23": {
-      "title": "Silent Hill f",
-      "appId": 2947440,
-      "discountPct": 72,
-      "priceEur": 19.59,
-      "normalEur": 69.99,
-      "url": "https://store.steampowered.com/app/2947440/"
     }
   },
   "psSales": {},
@@ -726,6 +702,11 @@
       "title": "Cities: Skylines",
       "tier": "Extra",
       "note": "Cities: Skylines im PS Plus Extra Spielekatalog"
+    },
+    "p3_13": {
+      "title": "Astro Bot",
+      "tier": "Extra",
+      "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
     }
   },
   "titleIndex": {
@@ -817,21 +798,6 @@
         "priceEur": 19.99,
         "normalEur": 49.99,
         "url": "https://store.steampowered.com/app/2668510/"
-      }
-    },
-    "silent hill 2 remake": {
-      "steam": {
-        "title": "Silent Hill 2 (Remake)",
-        "appId": 2124490,
-        "discountPct": 72,
-        "priceEur": 19.59,
-        "normalEur": 69.99,
-        "url": "https://store.steampowered.com/app/2124490/"
-      },
-      "psPlus": {
-        "title": "Silent Hill 2 (Remake)",
-        "tier": "Extra",
-        "note": "Silent Hill 2 Remake im PS Plus Extra Katalog"
       }
     },
     "resident evil village": {
@@ -1144,16 +1110,6 @@
         "url": "https://store.steampowered.com/app/1620/"
       }
     },
-    "shadow tactics blades of the shogun": {
-      "steam": {
-        "title": "Shadow Tactics: Blades of the Shogun",
-        "appId": 418240,
-        "discountPct": 90,
-        "priceEur": 3.99,
-        "normalEur": 39.99,
-        "url": "https://store.steampowered.com/app/418240/"
-      }
-    },
     "l a noire": {
       "steam": {
         "title": "L.A. Noire",
@@ -1174,6 +1130,16 @@
         "url": "https://store.steampowered.com/app/12200/"
       }
     },
+    "dying light 2 stay human": {
+      "steam": {
+        "title": "Dying Light 2 Stay Human",
+        "appId": 534380,
+        "discountPct": 90,
+        "priceEur": 5.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/534380/"
+      }
+    },
     "prince of persia the lost crown": {
       "steam": {
         "title": "Prince of Persia: The Lost Crown",
@@ -1182,16 +1148,6 @@
         "priceEur": 11.99,
         "normalEur": 29.99,
         "url": "https://store.steampowered.com/app/2751000/"
-      }
-    },
-    "metal gear solid 5 the phantom pain": {
-      "steam": {
-        "title": "Metal Gear Solid V: The Phantom Pain",
-        "appId": 287700,
-        "discountPct": 40,
-        "priceEur": 17.99,
-        "normalEur": 29.99,
-        "url": "https://store.steampowered.com/app/287700/"
       }
     },
     "hitman world of assassination hitman 3": {
@@ -1219,6 +1175,16 @@
         "note": "Control: Ultimate Edition im PS Plus Extra Katalog"
       }
     },
+    "no man s sky": {
+      "steam": {
+        "title": "No Man's Sky",
+        "appId": 275850,
+        "discountPct": 60,
+        "priceEur": 23.59,
+        "normalEur": 58.99,
+        "url": "https://store.steampowered.com/app/275850/"
+      }
+    },
     "palworld": {
       "steam": {
         "title": "Palworld",
@@ -1229,14 +1195,14 @@
         "url": "https://store.steampowered.com/app/1623730/"
       }
     },
-    "half life alyx": {
+    "hell let loose": {
       "steam": {
-        "title": "Half-Life: Alyx",
-        "appId": 546560,
-        "discountPct": 75,
-        "priceEur": 14.5,
-        "normalEur": 57.99,
-        "url": "https://store.steampowered.com/app/546560/"
+        "title": "Hell Let Loose",
+        "appId": 686810,
+        "discountPct": 80,
+        "priceEur": 13.99,
+        "normalEur": 69.99,
+        "url": "https://store.steampowered.com/app/686810/"
       }
     },
     "system shock remake": {
@@ -1297,26 +1263,6 @@
         "priceEur": 13.29,
         "normalEur": 18.99,
         "url": "https://store.steampowered.com/app/739630/"
-      }
-    },
-    "deponia": {
-      "steam": {
-        "title": "Deponia",
-        "appId": 214340,
-        "discountPct": 90,
-        "priceEur": 0.99,
-        "normalEur": 9.99,
-        "url": "https://store.steampowered.com/app/214340/"
-      }
-    },
-    "edna bricht aus": {
-      "steam": {
-        "title": "Edna Bricht Aus",
-        "appId": 959000,
-        "discountPct": 90,
-        "priceEur": 1.99,
-        "normalEur": 19.99,
-        "url": "https://store.steampowered.com/app/959000/"
       }
     },
     "syberia": {
@@ -1394,6 +1340,16 @@
         "note": "DREDGE im PS Plus Extra Spielekatalog"
       }
     },
+    "inscryption": {
+      "steam": {
+        "title": "Inscryption",
+        "appId": 1092790,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/1092790/"
+      }
+    },
     "undertale": {
       "steam": {
         "title": "Undertale",
@@ -1422,16 +1378,6 @@
         "priceEur": 19.99,
         "normalEur": 39.99,
         "url": "https://store.steampowered.com/app/1364780/"
-      }
-    },
-    "silent hill f": {
-      "steam": {
-        "title": "Silent Hill f",
-        "appId": 2947440,
-        "discountPct": 72,
-        "priceEur": 19.59,
-        "normalEur": 69.99,
-        "url": "https://store.steampowered.com/app/2947440/"
       }
     },
     "ghost of tsushima": {
@@ -1616,6 +1562,13 @@
         "note": "Dead Space Remake (PS5) im PS Plus / EA Play Angebot"
       }
     },
+    "silent hill 2 remake": {
+      "psPlus": {
+        "title": "Silent Hill 2 (Remake)",
+        "tier": "Extra",
+        "note": "Silent Hill 2 Remake im PS Plus Extra Katalog"
+      }
+    },
     "marvel s guardians of the galaxy": {
       "psPlus": {
         "title": "Marvel's Guardians of the Galaxy",
@@ -1635,6 +1588,13 @@
         "title": "Cities: Skylines",
         "tier": "Extra",
         "note": "Cities: Skylines im PS Plus Extra Spielekatalog"
+      }
+    },
+    "astro bot": {
+      "psPlus": {
+        "title": "Astro Bot",
+        "tier": "Extra",
+        "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
       }
     }
   }
