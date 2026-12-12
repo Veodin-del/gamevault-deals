@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-11T07:35:37.749Z",
+  "updatedAt": "2026-12-12T07:18:47.375Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -129,14 +129,6 @@
       "priceEur": 9.99,
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/1196590/"
-    },
-    "p5_3": {
-      "title": "Disco Elysium: The Final Cut",
-      "appId": 632470,
-      "discountPct": 75,
-      "priceEur": 9.49,
-      "normalEur": 37.99,
-      "url": "https://store.steampowered.com/app/632470/"
     },
     "p5_4": {
       "title": "Hollow Knight",
@@ -1098,16 +1090,6 @@
         "priceEur": 9.99,
         "normalEur": 39.99,
         "url": "https://store.steampowered.com/app/1196590/"
-      }
-    },
-    "disco elysium the final cut": {
-      "steam": {
-        "title": "Disco Elysium: The Final Cut",
-        "appId": 632470,
-        "discountPct": 75,
-        "priceEur": 9.49,
-        "normalEur": 37.99,
-        "url": "https://store.steampowered.com/app/632470/"
       }
     },
     "hollow knight": {
