@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-12T07:18:47.375Z",
+  "updatedAt": "2026-12-13T07:48:58.216Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -41,14 +41,6 @@
       "priceEur": 4,
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/7670/"
-    },
-    "p1_14": {
-      "title": "Stronghold Crusader",
-      "appId": 40970,
-      "discountPct": 80,
-      "priceEur": 1.59,
-      "normalEur": 7.99,
-      "url": "https://store.steampowered.com/app/40970/"
     },
     "p1_15": {
       "title": "Gothic 3",
@@ -401,14 +393,6 @@
       "priceEur": 11.24,
       "normalEur": 44.99,
       "url": "https://store.steampowered.com/app/703080/"
-    },
-    "e_str34": {
-      "title": "Stronghold HD",
-      "appId": 40950,
-      "discountPct": 80,
-      "priceEur": 0.79,
-      "normalEur": 3.99,
-      "url": "https://store.steampowered.com/app/40950/"
     },
     "e_str48": {
       "title": "Jagged Alliance 2",
@@ -982,16 +966,6 @@
         "url": "https://store.steampowered.com/app/7670/"
       }
     },
-    "stronghold crusader": {
-      "steam": {
-        "title": "Stronghold Crusader",
-        "appId": 40970,
-        "discountPct": 80,
-        "priceEur": 1.59,
-        "normalEur": 7.99,
-        "url": "https://store.steampowered.com/app/40970/"
-      }
-    },
     "gothic 3": {
       "steam": {
         "title": "Gothic 3",
@@ -1440,16 +1414,6 @@
         "priceEur": 11.24,
         "normalEur": 44.99,
         "url": "https://store.steampowered.com/app/703080/"
-      }
-    },
-    "stronghold hd": {
-      "steam": {
-        "title": "Stronghold HD",
-        "appId": 40950,
-        "discountPct": 80,
-        "priceEur": 0.79,
-        "normalEur": 3.99,
-        "url": "https://store.steampowered.com/app/40950/"
       }
     },
     "jagged alliance 2": {
