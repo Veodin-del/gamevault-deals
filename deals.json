@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-14T08:02:43.524Z",
+  "updatedAt": "2026-12-15T07:41:04.598Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -38,7 +38,7 @@
       "title": "BioShock",
       "appId": 7670,
       "discountPct": 80,
-      "priceEur": 4,
+      "priceEur": 3.99,
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/7670/"
     },
@@ -122,14 +122,6 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/1196590/"
     },
-    "p5_4": {
-      "title": "Hollow Knight",
-      "appId": 367520,
-      "discountPct": 50,
-      "priceEur": 7.39,
-      "normalEur": 14.79,
-      "url": "https://store.steampowered.com/app/367520/"
-    },
     "p5_12": {
       "title": "Dead Cells",
       "appId": 588650,
@@ -162,14 +154,6 @@
       "normalEur": 59.99,
       "url": "https://store.steampowered.com/app/1643320/"
     },
-    "p6_9": {
-      "title": "Project Zomboid",
-      "appId": 108600,
-      "discountPct": 40,
-      "priceEur": 15.29,
-      "normalEur": 25.49,
-      "url": "https://store.steampowered.com/app/108600/"
-    },
     "p6_12": {
       "title": "Deep Rock Galactic",
       "appId": 548430,
@@ -201,14 +185,6 @@
       "priceEur": 38.99,
       "normalEur": 64.99,
       "url": "https://store.steampowered.com/app/1941540/"
-    },
-    "p6_30": {
-      "title": "Hollow Knight: Silksong",
-      "appId": 1030300,
-      "discountPct": 25,
-      "priceEur": 14.62,
-      "normalEur": 19.5,
-      "url": "https://store.steampowered.com/app/1030300/"
     },
     "e_rpg16": {
       "title": "Warhammer 40,000: Rogue Trader",
@@ -338,6 +314,14 @@
       "normalEur": 44.99,
       "url": "https://store.steampowered.com/app/15620/"
     },
+    "e_str17": {
+      "title": "Frostpunk 2",
+      "appId": 1601580,
+      "discountPct": 55,
+      "priceEur": 20.24,
+      "normalEur": 44.99,
+      "url": "https://store.steampowered.com/app/1601580/"
+    },
     "e_str22": {
       "title": "Satisfactory",
       "appId": 526870,
@@ -353,14 +337,6 @@
       "priceEur": 13.43,
       "normalEur": 16.79,
       "url": "https://store.steampowered.com/app/1366540/"
-    },
-    "e_str24": {
-      "title": "Tropico 4",
-      "appId": 57690,
-      "discountPct": 70,
-      "priceEur": 4.49,
-      "normalEur": 14.99,
-      "url": "https://store.steampowered.com/app/57690/"
     },
     "e_str25": {
       "title": "Tropico 6",
@@ -550,7 +526,7 @@
       "title": "BioShock 2",
       "appId": 8850,
       "discountPct": 90,
-      "priceEur": 2,
+      "priceEur": 1.99,
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/8850/"
     },
@@ -618,22 +594,6 @@
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/860510/"
     },
-    "e_adv7": {
-      "title": "Syberia",
-      "appId": 46500,
-      "discountPct": 80,
-      "priceEur": 2.59,
-      "normalEur": 12.99,
-      "url": "https://store.steampowered.com/app/46500/"
-    },
-    "e_adv12": {
-      "title": "The Walking Dead: Season One (Telltale)",
-      "appId": 207610,
-      "discountPct": 90,
-      "priceEur": 1.47,
-      "normalEur": 14.79,
-      "url": "https://store.steampowered.com/app/207610/"
-    },
     "e_plt5": {
       "title": "Blasphemous",
       "appId": 774361,
@@ -649,22 +609,6 @@
       "priceEur": 9.49,
       "normalEur": 37.99,
       "url": "https://store.steampowered.com/app/2114740/"
-    },
-    "e_plt9": {
-      "title": "LIMBO",
-      "appId": 48000,
-      "discountPct": 90,
-      "priceEur": 1.14,
-      "normalEur": 11.49,
-      "url": "https://store.steampowered.com/app/48000/"
-    },
-    "e_plt10": {
-      "title": "INSIDE",
-      "appId": 304430,
-      "discountPct": 90,
-      "priceEur": 2.29,
-      "normalEur": 22.99,
-      "url": "https://store.steampowered.com/app/304430/"
     },
     "e_plt12": {
       "title": "DREDGE",
@@ -918,11 +862,6 @@
       "title": "Cities: Skylines",
       "tier": "Extra",
       "note": "Cities: Skylines im PS Plus Extra Spielekatalog"
-    },
-    "p3_13": {
-      "title": "Astro Bot",
-      "tier": "Extra",
-      "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
     }
   },
   "titleIndex": {
@@ -961,7 +900,7 @@
         "title": "BioShock",
         "appId": 7670,
         "discountPct": 80,
-        "priceEur": 4,
+        "priceEur": 3.99,
         "normalEur": 19.99,
         "url": "https://store.steampowered.com/app/7670/"
       }
@@ -1066,21 +1005,6 @@
         "url": "https://store.steampowered.com/app/1196590/"
       }
     },
-    "hollow knight": {
-      "steam": {
-        "title": "Hollow Knight",
-        "appId": 367520,
-        "discountPct": 50,
-        "priceEur": 7.39,
-        "normalEur": 14.79,
-        "url": "https://store.steampowered.com/app/367520/"
-      },
-      "psPlus": {
-        "title": "Hollow Knight",
-        "tier": "Extra",
-        "note": "Hollow Knight: Voidheart Edition im PS Plus Extra Katalog"
-      }
-    },
     "dead cells": {
       "steam": {
         "title": "Dead Cells",
@@ -1126,16 +1050,6 @@
         "url": "https://store.steampowered.com/app/1643320/"
       }
     },
-    "project zomboid": {
-      "steam": {
-        "title": "Project Zomboid",
-        "appId": 108600,
-        "discountPct": 40,
-        "priceEur": 15.29,
-        "normalEur": 25.49,
-        "url": "https://store.steampowered.com/app/108600/"
-      }
-    },
     "deep rock galactic": {
       "steam": {
         "title": "Deep Rock Galactic",
@@ -1174,16 +1088,6 @@
         "priceEur": 38.99,
         "normalEur": 64.99,
         "url": "https://store.steampowered.com/app/1941540/"
-      }
-    },
-    "hollow knight silksong": {
-      "steam": {
-        "title": "Hollow Knight: Silksong",
-        "appId": 1030300,
-        "discountPct": 25,
-        "priceEur": 14.62,
-        "normalEur": 19.5,
-        "url": "https://store.steampowered.com/app/1030300/"
       }
     },
     "warhammer 40 000 rogue trader": {
@@ -1346,6 +1250,16 @@
         "url": "https://store.steampowered.com/app/15620/"
       }
     },
+    "frostpunk 2": {
+      "steam": {
+        "title": "Frostpunk 2",
+        "appId": 1601580,
+        "discountPct": 55,
+        "priceEur": 20.24,
+        "normalEur": 44.99,
+        "url": "https://store.steampowered.com/app/1601580/"
+      }
+    },
     "satisfactory": {
       "steam": {
         "title": "Satisfactory",
@@ -1364,16 +1278,6 @@
         "priceEur": 13.43,
         "normalEur": 16.79,
         "url": "https://store.steampowered.com/app/1366540/"
-      }
-    },
-    "tropico 4": {
-      "steam": {
-        "title": "Tropico 4",
-        "appId": 57690,
-        "discountPct": 70,
-        "priceEur": 4.49,
-        "normalEur": 14.99,
-        "url": "https://store.steampowered.com/app/57690/"
       }
     },
     "tropico 6": {
@@ -1631,7 +1535,7 @@
         "title": "BioShock 2",
         "appId": 8850,
         "discountPct": 90,
-        "priceEur": 2,
+        "priceEur": 1.99,
         "normalEur": 19.99,
         "url": "https://store.steampowered.com/app/8850/"
       }
@@ -1716,26 +1620,6 @@
         "url": "https://store.steampowered.com/app/860510/"
       }
     },
-    "syberia": {
-      "steam": {
-        "title": "Syberia",
-        "appId": 46500,
-        "discountPct": 80,
-        "priceEur": 2.59,
-        "normalEur": 12.99,
-        "url": "https://store.steampowered.com/app/46500/"
-      }
-    },
-    "the walking dead season one telltale": {
-      "steam": {
-        "title": "The Walking Dead: Season One (Telltale)",
-        "appId": 207610,
-        "discountPct": 90,
-        "priceEur": 1.47,
-        "normalEur": 14.79,
-        "url": "https://store.steampowered.com/app/207610/"
-      }
-    },
     "blasphemous": {
       "steam": {
         "title": "Blasphemous",
@@ -1754,26 +1638,6 @@
         "priceEur": 9.49,
         "normalEur": 37.99,
         "url": "https://store.steampowered.com/app/2114740/"
-      }
-    },
-    "limbo": {
-      "steam": {
-        "title": "LIMBO",
-        "appId": 48000,
-        "discountPct": 90,
-        "priceEur": 1.14,
-        "normalEur": 11.49,
-        "url": "https://store.steampowered.com/app/48000/"
-      }
-    },
-    "inside": {
-      "steam": {
-        "title": "INSIDE",
-        "appId": 304430,
-        "discountPct": 90,
-        "priceEur": 2.29,
-        "normalEur": 22.99,
-        "url": "https://store.steampowered.com/app/304430/"
       }
     },
     "dredge": {
@@ -2000,6 +1864,13 @@
         "note": "Im PlayStation Plus Premium Klassikerkatalog"
       }
     },
+    "hollow knight": {
+      "psPlus": {
+        "title": "Hollow Knight",
+        "tier": "Extra",
+        "note": "Hollow Knight: Voidheart Edition im PS Plus Extra Katalog"
+      }
+    },
     "dave the diver": {
       "psPlus": {
         "title": "Dave the Diver",
@@ -2068,13 +1939,6 @@
         "title": "Cities: Skylines",
         "tier": "Extra",
         "note": "Cities: Skylines im PS Plus Extra Spielekatalog"
-      }
-    },
-    "astro bot": {
-      "psPlus": {
-        "title": "Astro Bot",
-        "tier": "Extra",
-        "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
       }
     }
   }
