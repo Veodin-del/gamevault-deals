@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-15T07:41:04.598Z",
+  "updatedAt": "2026-12-16T06:45:12.116Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -482,14 +482,6 @@
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/2751000/"
     },
-    "e_act35": {
-      "title": "Hitman: World of Assassination (Hitman 3)",
-      "appId": 1659040,
-      "discountPct": 90,
-      "priceEur": 2.99,
-      "normalEur": 29.99,
-      "url": "https://store.steampowered.com/app/1659040/"
-    },
     "e_act43": {
       "title": "Control: Ultimate Edition",
       "appId": 870780,
@@ -617,6 +609,14 @@
       "priceEur": 9.99,
       "normalEur": 24.99,
       "url": "https://store.steampowered.com/app/1562430/"
+    },
+    "e_plt13": {
+      "title": "Vampire Survivors",
+      "appId": 1794680,
+      "discountPct": 25,
+      "priceEur": 3.74,
+      "normalEur": 4.99,
+      "url": "https://store.steampowered.com/app/1794680/"
     },
     "e_plt14": {
       "title": "Inscryption",
@@ -862,6 +862,16 @@
       "title": "Cities: Skylines",
       "tier": "Extra",
       "note": "Cities: Skylines im PS Plus Extra Spielekatalog"
+    },
+    "p3_13": {
+      "title": "Astro Bot",
+      "tier": "Extra",
+      "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
+    },
+    "p6_3": {
+      "title": "Helldivers 2",
+      "tier": "Extra",
+      "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
     }
   },
   "titleIndex": {
@@ -1475,16 +1485,6 @@
         "url": "https://store.steampowered.com/app/2751000/"
       }
     },
-    "hitman world of assassination hitman 3": {
-      "steam": {
-        "title": "Hitman: World of Assassination (Hitman 3)",
-        "appId": 1659040,
-        "discountPct": 90,
-        "priceEur": 2.99,
-        "normalEur": 29.99,
-        "url": "https://store.steampowered.com/app/1659040/"
-      }
-    },
     "control": {
       "steam": {
         "title": "Control: Ultimate Edition",
@@ -1653,6 +1653,16 @@
         "title": "DREDGE",
         "tier": "Extra",
         "note": "DREDGE im PS Plus Extra Spielekatalog"
+      }
+    },
+    "vampire survivors": {
+      "steam": {
+        "title": "Vampire Survivors",
+        "appId": 1794680,
+        "discountPct": 25,
+        "priceEur": 3.74,
+        "normalEur": 4.99,
+        "url": "https://store.steampowered.com/app/1794680/"
       }
     },
     "inscryption": {
@@ -1939,6 +1949,20 @@
         "title": "Cities: Skylines",
         "tier": "Extra",
         "note": "Cities: Skylines im PS Plus Extra Spielekatalog"
+      }
+    },
+    "astro bot": {
+      "psPlus": {
+        "title": "Astro Bot",
+        "tier": "Extra",
+        "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
+      }
+    },
+    "helldivers 2": {
+      "psPlus": {
+        "title": "Helldivers 2",
+        "tier": "Extra",
+        "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
       }
     }
   }
