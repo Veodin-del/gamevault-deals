@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-16T06:45:12.116Z",
+  "updatedAt": "2026-12-17T06:45:30.602Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -490,14 +490,6 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/870780/"
     },
-    "e_act47": {
-      "title": "No Man's Sky",
-      "appId": 275850,
-      "discountPct": 60,
-      "priceEur": 23.59,
-      "normalEur": 58.99,
-      "url": "https://store.steampowered.com/app/275850/"
-    },
     "e_act51": {
       "title": "Palworld",
       "appId": 1623730,
@@ -553,30 +545,6 @@
       "priceEur": 4.99,
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/339340/"
-    },
-    "e_hor9": {
-      "title": "Amnesia: The Dark Descent",
-      "appId": 57300,
-      "discountPct": 80,
-      "priceEur": 3.9,
-      "normalEur": 19.5,
-      "url": "https://store.steampowered.com/app/57300/"
-    },
-    "e_hor10": {
-      "title": "SOMA",
-      "appId": 282140,
-      "discountPct": 80,
-      "priceEur": 5.79,
-      "normalEur": 28.99,
-      "url": "https://store.steampowered.com/app/282140/"
-    },
-    "e_hor15": {
-      "title": "Phasmophobia",
-      "appId": 739630,
-      "discountPct": 30,
-      "priceEur": 13.29,
-      "normalEur": 18.99,
-      "url": "https://store.steampowered.com/app/739630/"
     },
     "e_hor16": {
       "title": "Little Nightmares II",
@@ -1500,16 +1468,6 @@
         "note": "Control: Ultimate Edition im PS Plus Extra Katalog"
       }
     },
-    "no man s sky": {
-      "steam": {
-        "title": "No Man's Sky",
-        "appId": 275850,
-        "discountPct": 60,
-        "priceEur": 23.59,
-        "normalEur": 58.99,
-        "url": "https://store.steampowered.com/app/275850/"
-      }
-    },
     "palworld": {
       "steam": {
         "title": "Palworld",
@@ -1578,36 +1536,6 @@
         "priceEur": 4.99,
         "normalEur": 19.99,
         "url": "https://store.steampowered.com/app/339340/"
-      }
-    },
-    "amnesia the dark descent": {
-      "steam": {
-        "title": "Amnesia: The Dark Descent",
-        "appId": 57300,
-        "discountPct": 80,
-        "priceEur": 3.9,
-        "normalEur": 19.5,
-        "url": "https://store.steampowered.com/app/57300/"
-      }
-    },
-    "soma": {
-      "steam": {
-        "title": "SOMA",
-        "appId": 282140,
-        "discountPct": 80,
-        "priceEur": 5.79,
-        "normalEur": 28.99,
-        "url": "https://store.steampowered.com/app/282140/"
-      }
-    },
-    "phasmophobia": {
-      "steam": {
-        "title": "Phasmophobia",
-        "appId": 739630,
-        "discountPct": 30,
-        "priceEur": 13.29,
-        "normalEur": 18.99,
-        "url": "https://store.steampowered.com/app/739630/"
       }
     },
     "little nightmares 2": {
