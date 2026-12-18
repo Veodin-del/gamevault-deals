@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-17T06:45:30.602Z",
+  "updatedAt": "2026-12-18T06:44:22.476Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -10,6 +10,14 @@
     "psPlus": true
   },
   "steamSales": {
+    "g1": {
+      "title": "The Witcher 3: Wild Hunt",
+      "appId": 292030,
+      "discountPct": 60,
+      "priceEur": 19.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/292030/"
+    },
     "g2": {
       "title": "Gothic II: Die Nacht des Raben",
       "appId": 39510,
@@ -26,6 +34,118 @@
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/65540/"
     },
+    "g4": {
+      "title": "Red Dead Redemption 2",
+      "appId": 1174180,
+      "discountPct": 75,
+      "priceEur": 14.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1174180/"
+    },
+    "g5": {
+      "title": "Baldur's Gate 3",
+      "appId": 1086940,
+      "discountPct": 35,
+      "priceEur": 38.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    "g6": {
+      "title": "Elden Ring",
+      "appId": 1245620,
+      "discountPct": 35,
+      "priceEur": 38.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1245620/"
+    },
+    "g7": {
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "appId": 1091500,
+      "discountPct": 70,
+      "priceEur": 17.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    "g8": {
+      "title": "Kingdom Come: Deliverance II",
+      "appId": 1771300,
+      "discountPct": 70,
+      "priceEur": 17.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1771300/"
+    },
+    "g9": {
+      "title": "Kingdom Come: Deliverance",
+      "appId": 379430,
+      "discountPct": 85,
+      "priceEur": 4.49,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/379430/"
+    },
+    "g10": {
+      "title": "The Last of Us Part I",
+      "appId": 1888930,
+      "discountPct": 50,
+      "priceEur": 29.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1888930/"
+    },
+    "g11": {
+      "title": "God of War Ragnarök",
+      "appId": 2322010,
+      "discountPct": 40,
+      "priceEur": 35.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/2322010/"
+    },
+    "g12": {
+      "title": "God of War (2018)",
+      "appId": 1593500,
+      "discountPct": 60,
+      "priceEur": 19.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/1593500/"
+    },
+    "g15": {
+      "title": "Half-Life 2",
+      "appId": 220,
+      "discountPct": 80,
+      "priceEur": 1.93,
+      "normalEur": 9.69,
+      "url": "https://store.steampowered.com/app/220/"
+    },
+    "g16": {
+      "title": "Half-Life",
+      "appId": 70,
+      "discountPct": 80,
+      "priceEur": 1.93,
+      "normalEur": 9.69,
+      "url": "https://store.steampowered.com/app/70/"
+    },
+    "g17": {
+      "title": "The Elder Scrolls V: Skyrim",
+      "appId": 489830,
+      "discountPct": 80,
+      "priceEur": 7.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/489830/"
+    },
+    "g22": {
+      "title": "Age of Empires II: The Age of Kings",
+      "appId": 813780,
+      "discountPct": 33,
+      "priceEur": 22.1,
+      "normalEur": 32.99,
+      "url": "https://store.steampowered.com/app/813780/"
+    },
+    "g23": {
+      "title": "Anno 1800",
+      "appId": 916440,
+      "discountPct": 75,
+      "priceEur": 14.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/916440/"
+    },
     "g27": {
       "title": "Resident Evil 4 (Remake)",
       "appId": 2050650,
@@ -41,6 +161,70 @@
       "priceEur": 3.99,
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/7670/"
+    },
+    "g29": {
+      "title": "Portal 2",
+      "appId": 620,
+      "discountPct": 80,
+      "priceEur": 1.93,
+      "normalEur": 9.69,
+      "url": "https://store.steampowered.com/app/620/"
+    },
+    "p1_1": {
+      "title": "Victoria 3",
+      "appId": 529340,
+      "discountPct": 70,
+      "priceEur": 14.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/529340/"
+    },
+    "p1_2": {
+      "title": "Crusader Kings III",
+      "appId": 1158310,
+      "discountPct": 70,
+      "priceEur": 14.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/1158310/"
+    },
+    "p1_3": {
+      "title": "Stellaris",
+      "appId": 281990,
+      "discountPct": 90,
+      "priceEur": 4.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/281990/"
+    },
+    "p1_4": {
+      "title": "Europa Universalis IV",
+      "appId": 236850,
+      "discountPct": 80,
+      "priceEur": 11.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/236850/"
+    },
+    "p1_5": {
+      "title": "Hearts of Iron IV",
+      "appId": 394360,
+      "discountPct": 70,
+      "priceEur": 14.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/394360/"
+    },
+    "p1_8": {
+      "title": "Anno 1503",
+      "appId": 2065000,
+      "discountPct": 50,
+      "priceEur": 2.49,
+      "normalEur": 4.99,
+      "url": "https://store.steampowered.com/app/2065000/"
+    },
+    "p1_14": {
+      "title": "Stronghold Crusader",
+      "appId": 40970,
+      "discountPct": 80,
+      "priceEur": 1.59,
+      "normalEur": 7.99,
+      "url": "https://store.steampowered.com/app/40970/"
     },
     "p1_15": {
       "title": "Gothic 3",
@@ -66,6 +250,174 @@
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/411300/"
     },
+    "p1_19": {
+      "title": "The Secret of Monkey Island",
+      "appId": 32360,
+      "discountPct": 60,
+      "priceEur": 3.9,
+      "normalEur": 9.75,
+      "url": "https://store.steampowered.com/app/32360/"
+    },
+    "p1_20": {
+      "title": "Monkey Island 2: LeChuck's Revenge",
+      "appId": 32460,
+      "discountPct": 50,
+      "priceEur": 4.87,
+      "normalEur": 9.75,
+      "url": "https://store.steampowered.com/app/32460/"
+    },
+    "p1_21": {
+      "title": "Day of the Tentacle",
+      "appId": 388210,
+      "discountPct": 75,
+      "priceEur": 3.74,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/388210/"
+    },
+    "p1_22": {
+      "title": "Indiana Jones and the Fate of Atlantis",
+      "appId": 6010,
+      "discountPct": 65,
+      "priceEur": 2.06,
+      "normalEur": 5.89,
+      "url": "https://store.steampowered.com/app/6010/"
+    },
+    "p1_23": {
+      "title": "Deus Ex",
+      "appId": 6910,
+      "discountPct": 50,
+      "priceEur": 3.49,
+      "normalEur": 6.99,
+      "url": "https://store.steampowered.com/app/6910/"
+    },
+    "p1_25": {
+      "title": "Baldur's Gate II: Shadows of Amn",
+      "appId": 257350,
+      "discountPct": 80,
+      "priceEur": 3.9,
+      "normalEur": 19.5,
+      "url": "https://store.steampowered.com/app/257350/"
+    },
+    "p1_26": {
+      "title": "Star Wars: Knights of the Old Republic",
+      "appId": 32370,
+      "discountPct": 50,
+      "priceEur": 4.87,
+      "normalEur": 9.75,
+      "url": "https://store.steampowered.com/app/32370/"
+    },
+    "p1_27": {
+      "title": "The Elder Scrolls III: Morrowind",
+      "appId": 22320,
+      "discountPct": 75,
+      "priceEur": 3.74,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/22320/"
+    },
+    "p1_28": {
+      "title": "The Elder Scrolls IV: Oblivion",
+      "appId": 22330,
+      "discountPct": 80,
+      "priceEur": 2.99,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/22330/"
+    },
+    "p1_29": {
+      "title": "Fallout: New Vegas",
+      "appId": 22380,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/22380/"
+    },
+    "p1_30": {
+      "title": "Civilization IV",
+      "appId": 3900,
+      "discountPct": 80,
+      "priceEur": 3.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/3900/"
+    },
+    "p1_31": {
+      "title": "Civilization VI",
+      "appId": 289070,
+      "discountPct": 90,
+      "priceEur": 5.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/289070/"
+    },
+    "p1_33": {
+      "title": "Medieval II: Total War",
+      "appId": 4700,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/4700/"
+    },
+    "p1_34": {
+      "title": "SimCity 4",
+      "appId": 24780,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/24780/"
+    },
+    "p1_35": {
+      "title": "Cities: Skylines",
+      "appId": 255710,
+      "discountPct": 70,
+      "priceEur": 8.39,
+      "normalEur": 27.99,
+      "url": "https://store.steampowered.com/app/255710/"
+    },
+    "p1_36": {
+      "title": "Crysis",
+      "appId": 17300,
+      "discountPct": 75,
+      "priceEur": 7.49,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/17300/"
+    },
+    "p1_37": {
+      "title": "Far Cry",
+      "appId": 13520,
+      "discountPct": 70,
+      "priceEur": 2.99,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/13520/"
+    },
+    "p1_39": {
+      "title": "Mafia: The City of Lost Heaven",
+      "appId": 40990,
+      "discountPct": 67,
+      "priceEur": 3.29,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/40990/"
+    },
+    "p1_44": {
+      "title": "Manor Lords",
+      "appId": 1363080,
+      "discountPct": 35,
+      "priceEur": 25.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1363080/"
+    },
+    "p1_45": {
+      "title": "Anno 2070",
+      "appId": 48240,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/48240/"
+    },
+    "p1_46": {
+      "title": "Anno 117: Pax Romana",
+      "appId": 3274580,
+      "discountPct": 40,
+      "priceEur": 35.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/3274580/"
+    },
     "p1_48": {
       "title": "SpellForce: The Order of Dawn",
       "appId": 39540,
@@ -81,6 +433,46 @@
       "priceEur": 1.24,
       "normalEur": 4.99,
       "url": "https://store.steampowered.com/app/260730/"
+    },
+    "p1_50": {
+      "title": "Commandos 2: Men of Courage",
+      "appId": 6830,
+      "discountPct": 55,
+      "priceEur": 2.24,
+      "normalEur": 4.99,
+      "url": "https://store.steampowered.com/app/6830/"
+    },
+    "p2_7": {
+      "title": "Final Fantasy X",
+      "appId": 359870,
+      "discountPct": 60,
+      "priceEur": 9.99,
+      "normalEur": 24.99,
+      "url": "https://store.steampowered.com/app/359870/"
+    },
+    "p2_8": {
+      "title": "Final Fantasy VIII",
+      "appId": 39150,
+      "discountPct": 60,
+      "priceEur": 5.19,
+      "normalEur": 12.99,
+      "url": "https://store.steampowered.com/app/39150/"
+    },
+    "p2_9": {
+      "title": "Final Fantasy IX",
+      "appId": 377840,
+      "discountPct": 70,
+      "priceEur": 6.29,
+      "normalEur": 20.99,
+      "url": "https://store.steampowered.com/app/377840/"
+    },
+    "p2_12": {
+      "title": "Crash Bandicoot 3: Warped",
+      "appId": 731490,
+      "discountPct": 60,
+      "priceEur": 15.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/731490/"
     },
     "p2_14": {
       "title": "Spyro: Year of the Dragon",
@@ -98,6 +490,14 @@
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/304240/"
     },
+    "p2_26": {
+      "title": "Devil May Cry 3: Dante's Awakening",
+      "appId": 631510,
+      "discountPct": 67,
+      "priceEur": 9.89,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/631510/"
+    },
     "p2_27": {
       "title": "Kingdom Hearts II",
       "appId": 2552430,
@@ -105,6 +505,118 @@
       "priceEur": 23.99,
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/2552430/"
+    },
+    "p3_1": {
+      "title": "Star Wars Jedi: Survivor",
+      "appId": 1774580,
+      "discountPct": 85,
+      "priceEur": 10.49,
+      "normalEur": 69.99,
+      "url": "https://store.steampowered.com/app/1774580/"
+    },
+    "p3_2": {
+      "title": "Star Wars Jedi: Fallen Order",
+      "appId": 1172380,
+      "discountPct": 80,
+      "priceEur": 7.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1172380/"
+    },
+    "p3_3": {
+      "title": "Horizon Forbidden West",
+      "appId": 2420110,
+      "discountPct": 50,
+      "priceEur": 29.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/2420110/"
+    },
+    "p3_6": {
+      "title": "Ghost of Tsushima: Director's Cut",
+      "appId": 2215430,
+      "discountPct": 50,
+      "priceEur": 29.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/2215430/"
+    },
+    "p3_10": {
+      "title": "Uncharted 4: A Thief's End",
+      "appId": 1659420,
+      "discountPct": 67,
+      "priceEur": 16.49,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/1659420/"
+    },
+    "p3_11": {
+      "title": "The Last of Us Part II",
+      "appId": 2531310,
+      "discountPct": 33,
+      "priceEur": 33.49,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/2531310/"
+    },
+    "p3_12": {
+      "title": "Marvel's Spider-Man 2",
+      "appId": 2651280,
+      "discountPct": 33,
+      "priceEur": 40.19,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/2651280/"
+    },
+    "p3_15": {
+      "title": "Sekiro: Shadows Die Twice",
+      "appId": 814380,
+      "discountPct": 50,
+      "priceEur": 29.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/814380/"
+    },
+    "p3_16": {
+      "title": "Persona 5 Royal",
+      "appId": 1687950,
+      "discountPct": 70,
+      "priceEur": 17.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1687950/"
+    },
+    "p3_17": {
+      "title": "Final Fantasy VII Rebirth",
+      "appId": 2909400,
+      "discountPct": 85,
+      "priceEur": 7.49,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/2909400/"
+    },
+    "p3_18": {
+      "title": "Returnal",
+      "appId": 1649240,
+      "discountPct": 67,
+      "priceEur": 19.79,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1649240/"
+    },
+    "p3_19": {
+      "title": "Death Stranding",
+      "appId": 1850570,
+      "discountPct": 75,
+      "priceEur": 9.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1850570/"
+    },
+    "p3_20": {
+      "title": "Detroit: Become Human",
+      "appId": 1222140,
+      "discountPct": 90,
+      "priceEur": 3.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1222140/"
+    },
+    "p3_21": {
+      "title": "Batman: Arkham City",
+      "appId": 200260,
+      "discountPct": 80,
+      "priceEur": 3.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/200260/"
     },
     "p3_22": {
       "title": "Red Dead Redemption",
@@ -114,6 +626,14 @@
       "normalEur": 49.99,
       "url": "https://store.steampowered.com/app/2668510/"
     },
+    "p3_23": {
+      "title": "Silent Hill 2 (Remake)",
+      "appId": 2124490,
+      "discountPct": 72,
+      "priceEur": 19.59,
+      "normalEur": 69.99,
+      "url": "https://store.steampowered.com/app/2124490/"
+    },
     "p3_25": {
       "title": "Resident Evil Village",
       "appId": 1196590,
@@ -121,6 +641,110 @@
       "priceEur": 9.99,
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/1196590/"
+    },
+    "p4_8": {
+      "title": "Chrono Trigger",
+      "appId": 613830,
+      "discountPct": 50,
+      "priceEur": 7.49,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/613830/"
+    },
+    "p4_9": {
+      "title": "Secret of Mana",
+      "appId": 637670,
+      "discountPct": 65,
+      "priceEur": 13.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/637670/"
+    },
+    "p4_13": {
+      "title": "Halo: Combat Evolved",
+      "appId": 976730,
+      "discountPct": 75,
+      "priceEur": 9.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/976730/"
+    },
+    "p4_14": {
+      "title": "Halo 3",
+      "appId": 1064271,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/1064271/"
+    },
+    "p4_16": {
+      "title": "Forza Horizon 5",
+      "appId": 1551360,
+      "discountPct": 60,
+      "priceEur": 23.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1551360/"
+    },
+    "p5_3": {
+      "title": "Disco Elysium: The Final Cut",
+      "appId": 632470,
+      "discountPct": 90,
+      "priceEur": 3.79,
+      "normalEur": 37.99,
+      "url": "https://store.steampowered.com/app/632470/"
+    },
+    "p5_4": {
+      "title": "Hollow Knight",
+      "appId": 367520,
+      "discountPct": 50,
+      "priceEur": 7.39,
+      "normalEur": 14.79,
+      "url": "https://store.steampowered.com/app/367520/"
+    },
+    "p5_5": {
+      "title": "Hades",
+      "appId": 1145360,
+      "discountPct": 75,
+      "priceEur": 6.12,
+      "normalEur": 24.5,
+      "url": "https://store.steampowered.com/app/1145360/"
+    },
+    "p5_6": {
+      "title": "Hades II",
+      "appId": 1145350,
+      "discountPct": 40,
+      "priceEur": 17.39,
+      "normalEur": 28.99,
+      "url": "https://store.steampowered.com/app/1145350/"
+    },
+    "p5_7": {
+      "title": "Stardew Valley",
+      "appId": 413150,
+      "discountPct": 40,
+      "priceEur": 8.39,
+      "normalEur": 13.99,
+      "url": "https://store.steampowered.com/app/413150/"
+    },
+    "p5_8": {
+      "title": "Subnautica",
+      "appId": 264710,
+      "discountPct": 75,
+      "priceEur": 7.49,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/264710/"
+    },
+    "p5_9": {
+      "title": "XCOM 2: War of the Chosen",
+      "appId": 268500,
+      "discountPct": 85,
+      "priceEur": 2.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/268500/"
+    },
+    "p5_11": {
+      "title": "RimWorld",
+      "appId": 294100,
+      "discountPct": 20,
+      "priceEur": 25.59,
+      "normalEur": 31.99,
+      "url": "https://store.steampowered.com/app/294100/"
     },
     "p5_12": {
       "title": "Dead Cells",
@@ -130,6 +754,22 @@
       "normalEur": 24.99,
       "url": "https://store.steampowered.com/app/588650/"
     },
+    "p5_13": {
+      "title": "Ori and the Will of the Wisps",
+      "appId": 1057090,
+      "discountPct": 75,
+      "priceEur": 7.49,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/1057090/"
+    },
+    "p5_14": {
+      "title": "Balatro",
+      "appId": 2379780,
+      "discountPct": 20,
+      "priceEur": 11.19,
+      "normalEur": 13.99,
+      "url": "https://store.steampowered.com/app/2379780/"
+    },
     "p5_15": {
       "title": "Slay the Spire",
       "appId": 646570,
@@ -137,6 +777,30 @@
       "priceEur": 5.74,
       "normalEur": 22.99,
       "url": "https://store.steampowered.com/app/646570/"
+    },
+    "p6_2": {
+      "title": "Black Myth: Wukong",
+      "appId": 2358720,
+      "discountPct": 30,
+      "priceEur": 41.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/2358720/"
+    },
+    "p6_3": {
+      "title": "Helldivers 2",
+      "appId": 553850,
+      "discountPct": 25,
+      "priceEur": 29.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/553850/"
+    },
+    "p6_4": {
+      "title": "Warhammer 40,000: Space Marine 2",
+      "appId": 2183900,
+      "discountPct": 76,
+      "priceEur": 14.39,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/2183900/"
     },
     "p6_5": {
       "title": "Dragon's Dogma 2",
@@ -146,6 +810,14 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/2054970/"
     },
+    "p6_6": {
+      "title": "Metaphor: ReFantazio",
+      "appId": 2679460,
+      "discountPct": 20,
+      "priceEur": 31.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/2679460/"
+    },
     "p6_7": {
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "appId": 1643320,
@@ -153,6 +825,38 @@
       "priceEur": 35.99,
       "normalEur": 59.99,
       "url": "https://store.steampowered.com/app/1643320/"
+    },
+    "p6_8": {
+      "title": "Sons of the Forest",
+      "appId": 1326470,
+      "discountPct": 73,
+      "priceEur": 7.82,
+      "normalEur": 28.99,
+      "url": "https://store.steampowered.com/app/1326470/"
+    },
+    "p6_9": {
+      "title": "Project Zomboid",
+      "appId": 108600,
+      "discountPct": 33,
+      "priceEur": 17.07,
+      "normalEur": 25.49,
+      "url": "https://store.steampowered.com/app/108600/"
+    },
+    "p6_10": {
+      "title": "Valheim",
+      "appId": 892970,
+      "discountPct": 20,
+      "priceEur": 23.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/892970/"
+    },
+    "p6_11": {
+      "title": "Enshrouded",
+      "appId": 1203620,
+      "discountPct": 20,
+      "priceEur": 31.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1203620/"
     },
     "p6_12": {
       "title": "Deep Rock Galactic",
@@ -162,12 +866,44 @@
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/548430/"
     },
+    "p6_14": {
+      "title": "Borderlands 2",
+      "appId": 397540,
+      "discountPct": 90,
+      "priceEur": 5.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/397540/"
+    },
+    "p6_15": {
+      "title": "Sea of Thieves",
+      "appId": 1172620,
+      "discountPct": 75,
+      "priceEur": 9.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1172620/"
+    },
+    "p6_16": {
+      "title": "Microsoft Flight Simulator 2024",
+      "appId": 2537590,
+      "discountPct": 30,
+      "priceEur": 55.99,
+      "normalEur": 79.99,
+      "url": "https://store.steampowered.com/app/2537590/"
+    },
+    "p6_17": {
+      "title": "Indiana Jones und der Große Kreis",
+      "appId": 2677660,
+      "discountPct": 40,
+      "priceEur": 41.99,
+      "normalEur": 69.99,
+      "url": "https://store.steampowered.com/app/2677660/"
+    },
     "p6_18": {
       "title": "Clair Obscur: Expedition 33",
       "appId": 1903340,
-      "discountPct": 20,
-      "priceEur": 47.99,
-      "normalEur": 59.99,
+      "discountPct": 30,
+      "priceEur": 34.99,
+      "normalEur": 49.99,
       "url": "https://store.steampowered.com/app/1903340/"
     },
     "p6_19": {
@@ -178,13 +914,205 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/2246340/"
     },
+    "p6_20": {
+      "title": "DOOM: The Dark Ages",
+      "appId": 3017860,
+      "discountPct": 50,
+      "priceEur": 24.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/3017860/"
+    },
+    "p6_21": {
+      "title": "Ready or Not",
+      "appId": 1144200,
+      "discountPct": 60,
+      "priceEur": 19.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/1144200/"
+    },
+    "p6_22": {
+      "title": "Outer Wilds",
+      "appId": 753640,
+      "discountPct": 50,
+      "priceEur": 11.49,
+      "normalEur": 22.99,
+      "url": "https://store.steampowered.com/app/753640/"
+    },
+    "p6_23": {
+      "title": "Hogwarts Legacy",
+      "appId": 990080,
+      "discountPct": 90,
+      "priceEur": 5.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/990080/"
+    },
+    "p6_24": {
+      "title": "Marvel's Spider-Man Remastered",
+      "appId": 1817070,
+      "discountPct": 60,
+      "priceEur": 23.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1817070/"
+    },
     "p6_26": {
       "title": "Mafia: The Old Country",
       "appId": 1941540,
       "discountPct": 40,
-      "priceEur": 38.99,
-      "normalEur": 64.99,
+      "priceEur": 29.99,
+      "normalEur": 49.99,
       "url": "https://store.steampowered.com/app/1941540/"
+    },
+    "p6_27": {
+      "title": "The Witcher (Enhanced Edition)",
+      "appId": 20900,
+      "discountPct": 85,
+      "priceEur": 1.19,
+      "normalEur": 7.99,
+      "url": "https://store.steampowered.com/app/20900/"
+    },
+    "p6_28": {
+      "title": "The Witcher 2: Assassins of Kings",
+      "appId": 20920,
+      "discountPct": 85,
+      "priceEur": 2.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/20920/"
+    },
+    "p6_29": {
+      "title": "Dragon Age: Origins",
+      "appId": 47810,
+      "discountPct": 80,
+      "priceEur": 5.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/47810/"
+    },
+    "p6_30": {
+      "title": "Hollow Knight: Silksong",
+      "appId": 1030300,
+      "discountPct": 25,
+      "priceEur": 14.62,
+      "normalEur": 19.5,
+      "url": "https://store.steampowered.com/app/1030300/"
+    },
+    "e_rpg1": {
+      "title": "Divinity: Original Sin II",
+      "appId": 435150,
+      "discountPct": 75,
+      "priceEur": 11.24,
+      "normalEur": 44.99,
+      "url": "https://store.steampowered.com/app/435150/"
+    },
+    "e_rpg2": {
+      "title": "Divinity: Original Sin (Enhanced Edition)",
+      "appId": 373420,
+      "discountPct": 90,
+      "priceEur": 3.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/373420/"
+    },
+    "e_rpg3": {
+      "title": "Mass Effect",
+      "appId": 17460,
+      "discountPct": 80,
+      "priceEur": 5.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/17460/"
+    },
+    "e_rpg4": {
+      "title": "Mass Effect 3",
+      "appId": 1238020,
+      "discountPct": 80,
+      "priceEur": 5.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/1238020/"
+    },
+    "e_rpg5": {
+      "title": "Mass Effect Legendary Edition",
+      "appId": 1328670,
+      "discountPct": 90,
+      "priceEur": 5.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1328670/"
+    },
+    "e_rpg6": {
+      "title": "Dragon Age: Inquisition",
+      "appId": 1222690,
+      "discountPct": 80,
+      "priceEur": 7.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1222690/"
+    },
+    "e_rpg7": {
+      "title": "Dragon Age II",
+      "appId": 1238040,
+      "discountPct": 80,
+      "priceEur": 5.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/1238040/"
+    },
+    "e_rpg8": {
+      "title": "Star Wars: Knights of the Old Republic II",
+      "appId": 208580,
+      "discountPct": 50,
+      "priceEur": 4.87,
+      "normalEur": 9.75,
+      "url": "https://store.steampowered.com/app/208580/"
+    },
+    "e_rpg9": {
+      "title": "Planescape: Torment",
+      "appId": 466300,
+      "discountPct": 80,
+      "priceEur": 3.9,
+      "normalEur": 19.5,
+      "url": "https://store.steampowered.com/app/466300/"
+    },
+    "e_rpg10": {
+      "title": "Neverwinter Nights: Enhanced Edition",
+      "appId": 704450,
+      "discountPct": 80,
+      "priceEur": 3.9,
+      "normalEur": 19.5,
+      "url": "https://store.steampowered.com/app/704450/"
+    },
+    "e_rpg11": {
+      "title": "Icewind Dale: Enhanced Edition",
+      "appId": 321800,
+      "discountPct": 80,
+      "priceEur": 3.9,
+      "normalEur": 19.5,
+      "url": "https://store.steampowered.com/app/321800/"
+    },
+    "e_rpg12": {
+      "title": "Pillars of Eternity",
+      "appId": 291650,
+      "discountPct": 75,
+      "priceEur": 7.49,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/291650/"
+    },
+    "e_rpg13": {
+      "title": "Pillars of Eternity II: Deadfire",
+      "appId": 560130,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/560130/"
+    },
+    "e_rpg14": {
+      "title": "Pathfinder: Wrath of the Righteous",
+      "appId": 1184370,
+      "discountPct": 80,
+      "priceEur": 3.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/1184370/"
+    },
+    "e_rpg15": {
+      "title": "Pathfinder: Kingmaker",
+      "appId": 640820,
+      "discountPct": 82,
+      "priceEur": 3.59,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/640820/"
     },
     "e_rpg16": {
       "title": "Warhammer 40,000: Rogue Trader",
@@ -193,6 +1121,22 @@
       "priceEur": 12.49,
       "normalEur": 49.99,
       "url": "https://store.steampowered.com/app/2186680/"
+    },
+    "e_rpg19": {
+      "title": "Diablo IV",
+      "appId": 2344520,
+      "discountPct": 40,
+      "priceEur": 29.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/2344520/"
+    },
+    "e_rpg22": {
+      "title": "Grim Dawn",
+      "appId": 219990,
+      "discountPct": 90,
+      "priceEur": 2.59,
+      "normalEur": 25.99,
+      "url": "https://store.steampowered.com/app/219990/"
     },
     "e_rpg23": {
       "title": "Titan Quest Anniversary Edition",
@@ -209,6 +1153,46 @@
       "priceEur": 2.49,
       "normalEur": 9.99,
       "url": "https://store.steampowered.com/app/12320/"
+    },
+    "e_rpg25": {
+      "title": "Fallout (1997)",
+      "appId": 38400,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/38400/"
+    },
+    "e_rpg26": {
+      "title": "Fallout 2",
+      "appId": 38410,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/38410/"
+    },
+    "e_rpg27": {
+      "title": "Fallout 3",
+      "appId": 22370,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/22370/"
+    },
+    "e_rpg28": {
+      "title": "Fallout 4",
+      "appId": 377160,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/377160/"
+    },
+    "e_rpg30": {
+      "title": "Starfield",
+      "appId": 1716740,
+      "discountPct": 50,
+      "priceEur": 24.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/1716740/"
     },
     "e_rpg31": {
       "title": "Risen 2: Dark Waters",
@@ -250,6 +1234,78 @@
       "normalEur": 49.99,
       "url": "https://store.steampowered.com/app/1297900/"
     },
+    "e_rpg36": {
+      "title": "NieR: Automata",
+      "appId": 524220,
+      "discountPct": 60,
+      "priceEur": 15.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/524220/"
+    },
+    "e_rpg38": {
+      "title": "Like a Dragon: Infinite Wealth",
+      "appId": 2072450,
+      "discountPct": 80,
+      "priceEur": 13.99,
+      "normalEur": 69.99,
+      "url": "https://store.steampowered.com/app/2072450/"
+    },
+    "e_rpg39": {
+      "title": "Persona 3 Reload",
+      "appId": 2161700,
+      "discountPct": 70,
+      "priceEur": 17.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/2161700/"
+    },
+    "e_rpg40": {
+      "title": "Persona 4 Golden",
+      "appId": 1113000,
+      "discountPct": 50,
+      "priceEur": 9.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/1113000/"
+    },
+    "e_rpg41": {
+      "title": "Dragon Quest XI S: Streiter des Schicksals",
+      "appId": 1295510,
+      "discountPct": 50,
+      "priceEur": 19.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1295510/"
+    },
+    "e_rpg42": {
+      "title": "Final Fantasy XVI",
+      "appId": 2515020,
+      "discountPct": 60,
+      "priceEur": 19.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/2515020/"
+    },
+    "e_rpg43": {
+      "title": "Final Fantasy XV",
+      "appId": 637650,
+      "discountPct": 70,
+      "priceEur": 10.49,
+      "normalEur": 34.99,
+      "url": "https://store.steampowered.com/app/637650/"
+    },
+    "e_rpg44": {
+      "title": "Final Fantasy XII: The Zodiac Age",
+      "appId": 595520,
+      "discountPct": 70,
+      "priceEur": 14.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/595520/"
+    },
+    "e_rpg47": {
+      "title": "Lies of P",
+      "appId": 1627720,
+      "discountPct": 50,
+      "priceEur": 29.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1627720/"
+    },
     "e_rpg48": {
       "title": "Lords of the Fallen (2023)",
       "appId": 1501750,
@@ -257,6 +1313,14 @@
       "priceEur": 9.89,
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/1501750/"
+    },
+    "e_rpg49": {
+      "title": "Nioh 2 – The Complete Edition",
+      "appId": 1325200,
+      "discountPct": 60,
+      "priceEur": 23.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1325200/"
     },
     "e_rpg50": {
       "title": "Monster Hunter: World",
@@ -290,6 +1354,78 @@
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/48700/"
     },
+    "e_rpg55": {
+      "title": "Kenshi",
+      "appId": 233860,
+      "discountPct": 60,
+      "priceEur": 10.79,
+      "normalEur": 26.99,
+      "url": "https://store.steampowered.com/app/233860/"
+    },
+    "e_rpg56": {
+      "title": "Wasteland 3",
+      "appId": 719040,
+      "discountPct": 70,
+      "priceEur": 10.19,
+      "normalEur": 33.99,
+      "url": "https://store.steampowered.com/app/719040/"
+    },
+    "e_rpg57": {
+      "title": "Fable Anniversary",
+      "appId": 288470,
+      "discountPct": 70,
+      "priceEur": 9.59,
+      "normalEur": 31.99,
+      "url": "https://store.steampowered.com/app/288470/"
+    },
+    "e_rpg58": {
+      "title": "South Park: Der Stab der Wahrheit",
+      "appId": 213670,
+      "discountPct": 75,
+      "priceEur": 7.49,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/213670/"
+    },
+    "e_str1": {
+      "title": "Age of Empires: Definitive Edition",
+      "appId": 1017900,
+      "discountPct": 33,
+      "priceEur": 13.39,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/1017900/"
+    },
+    "e_str2": {
+      "title": "Age of Empires III: Definitive Edition",
+      "appId": 933110,
+      "discountPct": 20,
+      "priceEur": 27.99,
+      "normalEur": 34.99,
+      "url": "https://store.steampowered.com/app/933110/"
+    },
+    "e_str3": {
+      "title": "Age of Empires IV",
+      "appId": 1466860,
+      "discountPct": 65,
+      "priceEur": 13.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1466860/"
+    },
+    "e_str4": {
+      "title": "Age of Mythology: Retold",
+      "appId": 1934680,
+      "discountPct": 50,
+      "priceEur": 14.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/1934680/"
+    },
+    "e_str5": {
+      "title": "Rise of Nations: Extended Edition",
+      "appId": 287450,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/287450/"
+    },
     "e_str7": {
       "title": "Cossacks: European Wars",
       "appId": 4880,
@@ -297,6 +1433,30 @@
       "priceEur": 1.24,
       "normalEur": 4.99,
       "url": "https://store.steampowered.com/app/4880/"
+    },
+    "e_str9": {
+      "title": "Company of Heroes",
+      "appId": 228200,
+      "discountPct": 80,
+      "priceEur": 6.59,
+      "normalEur": 32.99,
+      "url": "https://store.steampowered.com/app/228200/"
+    },
+    "e_str10": {
+      "title": "Company of Heroes 2",
+      "appId": 231430,
+      "discountPct": 75,
+      "priceEur": 4.62,
+      "normalEur": 18.49,
+      "url": "https://store.steampowered.com/app/231430/"
+    },
+    "e_str11": {
+      "title": "Company of Heroes 3",
+      "appId": 1677280,
+      "discountPct": 67,
+      "priceEur": 18.14,
+      "normalEur": 54.99,
+      "url": "https://store.steampowered.com/app/1677280/"
     },
     "e_str12": {
       "title": "Warhammer 40,000: Dawn of War",
@@ -314,6 +1474,30 @@
       "normalEur": 44.99,
       "url": "https://store.steampowered.com/app/15620/"
     },
+    "e_str14": {
+      "title": "Supreme Commander: Forged Alliance",
+      "appId": 9420,
+      "discountPct": 80,
+      "priceEur": 1.99,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/9420/"
+    },
+    "e_str15": {
+      "title": "Homeworld Remastered Collection",
+      "appId": 244160,
+      "discountPct": 85,
+      "priceEur": 4.79,
+      "normalEur": 31.99,
+      "url": "https://store.steampowered.com/app/244160/"
+    },
+    "e_str16": {
+      "title": "Frostpunk",
+      "appId": 323190,
+      "discountPct": 90,
+      "priceEur": 2.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/323190/"
+    },
     "e_str17": {
       "title": "Frostpunk 2",
       "appId": 1601580,
@@ -321,6 +1505,38 @@
       "priceEur": 20.24,
       "normalEur": 44.99,
       "url": "https://store.steampowered.com/app/1601580/"
+    },
+    "e_str18": {
+      "title": "Against the Storm",
+      "appId": 1336490,
+      "discountPct": 90,
+      "priceEur": 2.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/1336490/"
+    },
+    "e_str19": {
+      "title": "They Are Billions",
+      "appId": 644930,
+      "discountPct": 25,
+      "priceEur": 22.49,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/644930/"
+    },
+    "e_str20": {
+      "title": "Banished",
+      "appId": 242920,
+      "discountPct": 66,
+      "priceEur": 6.45,
+      "normalEur": 18.99,
+      "url": "https://store.steampowered.com/app/242920/"
+    },
+    "e_str21": {
+      "title": "Workers & Resources: Soviet Republic",
+      "appId": 784150,
+      "discountPct": 75,
+      "priceEur": 9.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/784150/"
     },
     "e_str22": {
       "title": "Satisfactory",
@@ -338,6 +1554,14 @@
       "normalEur": 16.79,
       "url": "https://store.steampowered.com/app/1366540/"
     },
+    "e_str24": {
+      "title": "Tropico 4",
+      "appId": 57690,
+      "discountPct": 70,
+      "priceEur": 4.49,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/57690/"
+    },
     "e_str25": {
       "title": "Tropico 6",
       "appId": 492720,
@@ -346,6 +1570,22 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/492720/"
     },
+    "e_str26": {
+      "title": "Patrizier II: Gold",
+      "appId": 33570,
+      "discountPct": 50,
+      "priceEur": 2.49,
+      "normalEur": 4.99,
+      "url": "https://store.steampowered.com/app/33570/"
+    },
+    "e_str27": {
+      "title": "Port Royale 2",
+      "appId": 12470,
+      "discountPct": 60,
+      "priceEur": 2.35,
+      "normalEur": 5.89,
+      "url": "https://store.steampowered.com/app/12470/"
+    },
     "e_str28": {
       "title": "Die Gilde (Europa 1400: The Guild)",
       "appId": 39520,
@@ -353,6 +1593,22 @@
       "priceEur": 2.49,
       "normalEur": 9.99,
       "url": "https://store.steampowered.com/app/39520/"
+    },
+    "e_str29": {
+      "title": "RollerCoaster Tycoon Deluxe",
+      "appId": 285310,
+      "discountPct": 75,
+      "priceEur": 1.49,
+      "normalEur": 5.99,
+      "url": "https://store.steampowered.com/app/285310/"
+    },
+    "e_str30": {
+      "title": "RollerCoaster Tycoon 2",
+      "appId": 285330,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/285330/"
     },
     "e_str31": {
       "title": "Planet Coaster",
@@ -370,6 +1626,118 @@
       "normalEur": 44.99,
       "url": "https://store.steampowered.com/app/703080/"
     },
+    "e_str33": {
+      "title": "Transport Fever 2",
+      "appId": 1066780,
+      "discountPct": 80,
+      "priceEur": 7.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1066780/"
+    },
+    "e_str34": {
+      "title": "Stronghold HD",
+      "appId": 40950,
+      "discountPct": 80,
+      "priceEur": 0.79,
+      "normalEur": 3.99,
+      "url": "https://store.steampowered.com/app/40950/"
+    },
+    "e_str35": {
+      "title": "Total War: Shogun 2",
+      "appId": 201270,
+      "discountPct": 50,
+      "priceEur": 14.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/201270/"
+    },
+    "e_str36": {
+      "title": "Total War: Warhammer III",
+      "appId": 1142710,
+      "discountPct": 90,
+      "priceEur": 5.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1142710/"
+    },
+    "e_str37": {
+      "title": "Total War: Warhammer II",
+      "appId": 594570,
+      "discountPct": 75,
+      "priceEur": 14.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/594570/"
+    },
+    "e_str38": {
+      "title": "Total War: Three Kingdoms",
+      "appId": 779340,
+      "discountPct": 70,
+      "priceEur": 11.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/779340/"
+    },
+    "e_str39": {
+      "title": "Empire: Total War",
+      "appId": 10500,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/10500/"
+    },
+    "e_str41": {
+      "title": "Victoria II",
+      "appId": 42960,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/42960/"
+    },
+    "e_str42": {
+      "title": "Imperator: Rome",
+      "appId": 859580,
+      "discountPct": 75,
+      "priceEur": 9.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/859580/"
+    },
+    "e_str43": {
+      "title": "Sid Meier's Civilization V",
+      "appId": 8930,
+      "discountPct": 90,
+      "priceEur": 2.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/8930/"
+    },
+    "e_str44": {
+      "title": "Sid Meier's Civilization VII",
+      "appId": 1295660,
+      "discountPct": 50,
+      "priceEur": 34.99,
+      "normalEur": 69.99,
+      "url": "https://store.steampowered.com/app/1295660/"
+    },
+    "e_str45": {
+      "title": "Age of Wonders 4",
+      "appId": 1669000,
+      "discountPct": 60,
+      "priceEur": 19.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/1669000/"
+    },
+    "e_str46": {
+      "title": "Heroes of Might and Magic III",
+      "appId": 297000,
+      "discountPct": 75,
+      "priceEur": 3.74,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/297000/"
+    },
+    "e_str47": {
+      "title": "Heroes of Might and Magic V",
+      "appId": 15170,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/15170/"
+    },
     "e_str48": {
       "title": "Jagged Alliance 2",
       "appId": 1620,
@@ -386,6 +1754,14 @@
       "normalEur": 44.99,
       "url": "https://store.steampowered.com/app/1084160/"
     },
+    "e_str50": {
+      "title": "Shadow Tactics: Blades of the Shogun",
+      "appId": 418240,
+      "discountPct": 90,
+      "priceEur": 3.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/418240/"
+    },
     "e_str51": {
       "title": "Desperados III",
       "appId": 610370,
@@ -393,6 +1769,46 @@
       "priceEur": 9.99,
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/610370/"
+    },
+    "e_str52": {
+      "title": "XCOM: Enemy Unknown",
+      "appId": 200510,
+      "discountPct": 60,
+      "priceEur": 5.99,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/200510/"
+    },
+    "e_str53": {
+      "title": "Into the Breach",
+      "appId": 590380,
+      "discountPct": 69,
+      "priceEur": 4.64,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/590380/"
+    },
+    "e_str54": {
+      "title": "FTL: Faster Than Light",
+      "appId": 212680,
+      "discountPct": 69,
+      "priceEur": 3.09,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/212680/"
+    },
+    "e_str55": {
+      "title": "Darkest Dungeon",
+      "appId": 262060,
+      "discountPct": 85,
+      "priceEur": 3.44,
+      "normalEur": 22.99,
+      "url": "https://store.steampowered.com/app/262060/"
+    },
+    "e_act1": {
+      "title": "Grand Theft Auto IV",
+      "appId": 12210,
+      "discountPct": 70,
+      "priceEur": 5.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/12210/"
     },
     "e_act2": {
       "title": "L.A. Noire",
@@ -410,6 +1826,46 @@
       "normalEur": 9.99,
       "url": "https://store.steampowered.com/app/12200/"
     },
+    "e_act4": {
+      "title": "Max Payne 2: The Fall of Max Payne",
+      "appId": 12150,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/12150/"
+    },
+    "e_act5": {
+      "title": "Max Payne 3",
+      "appId": 204100,
+      "discountPct": 70,
+      "priceEur": 5.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/204100/"
+    },
+    "e_act6": {
+      "title": "Mafia II",
+      "appId": 50130,
+      "discountPct": 80,
+      "priceEur": 5.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/50130/"
+    },
+    "e_act7": {
+      "title": "Mafia: Definitive Edition",
+      "appId": 1030840,
+      "discountPct": 85,
+      "priceEur": 5.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1030840/"
+    },
+    "e_act9": {
+      "title": "Days Gone",
+      "appId": 1259420,
+      "discountPct": 67,
+      "priceEur": 13.19,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1259420/"
+    },
     "e_act11": {
       "title": "Dying Light 2 Stay Human",
       "appId": 534380,
@@ -417,6 +1873,30 @@
       "priceEur": 5.99,
       "normalEur": 59.99,
       "url": "https://store.steampowered.com/app/534380/"
+    },
+    "e_act12": {
+      "title": "Far Cry 3",
+      "appId": 220240,
+      "discountPct": 80,
+      "priceEur": 3.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/220240/"
+    },
+    "e_act13": {
+      "title": "Far Cry 4",
+      "appId": 298110,
+      "discountPct": 80,
+      "priceEur": 5.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/298110/"
+    },
+    "e_act14": {
+      "title": "Far Cry 5",
+      "appId": 552520,
+      "discountPct": 85,
+      "priceEur": 8.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/552520/"
     },
     "e_act15": {
       "title": "Assassin's Creed II",
@@ -466,6 +1946,54 @@
       "normalEur": 69.99,
       "url": "https://store.steampowered.com/app/3159330/"
     },
+    "e_act22": {
+      "title": "Batman: Arkham Asylum",
+      "appId": 35140,
+      "discountPct": 85,
+      "priceEur": 2.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/35140/"
+    },
+    "e_act23": {
+      "title": "Batman: Arkham Knight",
+      "appId": 208650,
+      "discountPct": 80,
+      "priceEur": 3.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/208650/"
+    },
+    "e_act24": {
+      "title": "Mittelerde: Mordors Schatten",
+      "appId": 241930,
+      "discountPct": 80,
+      "priceEur": 3.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/241930/"
+    },
+    "e_act25": {
+      "title": "Mittelerde: Schatten des Krieges",
+      "appId": 356190,
+      "discountPct": 90,
+      "priceEur": 3.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/356190/"
+    },
+    "e_act26": {
+      "title": "Marvel's Spider-Man: Miles Morales",
+      "appId": 1817190,
+      "discountPct": 60,
+      "priceEur": 19.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/1817190/"
+    },
+    "e_act27": {
+      "title": "Marvel's Guardians of the Galaxy",
+      "appId": 1088850,
+      "discountPct": 85,
+      "priceEur": 8.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1088850/"
+    },
     "e_act28": {
       "title": "Tomb Raider (1996)",
       "appId": 2478970,
@@ -474,21 +2002,165 @@
       "normalEur": 28.99,
       "url": "https://store.steampowered.com/app/2478970/"
     },
+    "e_act29": {
+      "title": "Tomb Raider (2013)",
+      "appId": 203160,
+      "discountPct": 90,
+      "priceEur": 1.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/203160/"
+    },
+    "e_act30": {
+      "title": "Rise of the Tomb Raider",
+      "appId": 391220,
+      "discountPct": 90,
+      "priceEur": 2.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/391220/"
+    },
+    "e_act32": {
+      "title": "Prince of Persia: The Sands of Time",
+      "appId": 13600,
+      "discountPct": 80,
+      "priceEur": 1.99,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/13600/"
+    },
     "e_act33": {
       "title": "Prince of Persia: The Lost Crown",
       "appId": 2751000,
-      "discountPct": 60,
-      "priceEur": 11.99,
+      "discountPct": 80,
+      "priceEur": 5.99,
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/2751000/"
+    },
+    "e_act34": {
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "appId": 287700,
+      "discountPct": 40,
+      "priceEur": 17.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/287700/"
+    },
+    "e_act35": {
+      "title": "Hitman: World of Assassination (Hitman 3)",
+      "appId": 1659040,
+      "discountPct": 90,
+      "priceEur": 2.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/1659040/"
+    },
+    "e_act36": {
+      "title": "Hitman: Blood Money",
+      "appId": 6860,
+      "discountPct": 90,
+      "priceEur": 0.97,
+      "normalEur": 9.75,
+      "url": "https://store.steampowered.com/app/6860/"
+    },
+    "e_act37": {
+      "title": "Tom Clancy's Splinter Cell: Chaos Theory",
+      "appId": 13570,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/13570/"
+    },
+    "e_act38": {
+      "title": "Dishonored: Die Maske des Zorns",
+      "appId": 205100,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/205100/"
+    },
+    "e_act39": {
+      "title": "Dishonored 2: Das Vermächtnis der Maske",
+      "appId": 403640,
+      "discountPct": 80,
+      "priceEur": 5.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/403640/"
+    },
+    "e_act40": {
+      "title": "Prey (2017)",
+      "appId": 480490,
+      "discountPct": 80,
+      "priceEur": 5.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/480490/"
+    },
+    "e_act41": {
+      "title": "Deus Ex: Human Revolution",
+      "appId": 238010,
+      "discountPct": 90,
+      "priceEur": 1.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/238010/"
+    },
+    "e_act42": {
+      "title": "Deus Ex: Mankind Divided",
+      "appId": 337000,
+      "discountPct": 90,
+      "priceEur": 2.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/337000/"
     },
     "e_act43": {
       "title": "Control: Ultimate Edition",
       "appId": 870780,
-      "discountPct": 85,
-      "priceEur": 5.99,
+      "discountPct": 90,
+      "priceEur": 3.99,
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/870780/"
+    },
+    "e_act44": {
+      "title": "Devil May Cry 5",
+      "appId": 601150,
+      "discountPct": 75,
+      "priceEur": 7.49,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/601150/"
+    },
+    "e_act45": {
+      "title": "Stellar Blade",
+      "appId": 3489700,
+      "discountPct": 33,
+      "priceEur": 46.89,
+      "normalEur": 69.99,
+      "url": "https://store.steampowered.com/app/3489700/"
+    },
+    "e_act46": {
+      "title": "Rise of the Ronin",
+      "appId": 1340990,
+      "discountPct": 50,
+      "priceEur": 24.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/1340990/"
+    },
+    "e_act47": {
+      "title": "No Man's Sky",
+      "appId": 275850,
+      "discountPct": 60,
+      "priceEur": 23.59,
+      "normalEur": 58.99,
+      "url": "https://store.steampowered.com/app/275850/"
+    },
+    "e_act48": {
+      "title": "Terraria",
+      "appId": 105600,
+      "discountPct": 50,
+      "priceEur": 4.87,
+      "normalEur": 9.75,
+      "url": "https://store.steampowered.com/app/105600/"
+    },
+    "e_act50": {
+      "title": "V Rising",
+      "appId": 1604030,
+      "discountPct": 60,
+      "priceEur": 13.99,
+      "normalEur": 34.99,
+      "url": "https://store.steampowered.com/app/1604030/"
     },
     "e_act51": {
       "title": "Palworld",
@@ -497,6 +2169,86 @@
       "priceEur": 20.29,
       "normalEur": 28.99,
       "url": "https://store.steampowered.com/app/1623730/"
+    },
+    "e_act52": {
+      "title": "Grounded",
+      "appId": 962130,
+      "discountPct": 60,
+      "priceEur": 15.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/962130/"
+    },
+    "e_fps1": {
+      "title": "DOOM (1993)",
+      "appId": 2280,
+      "discountPct": 60,
+      "priceEur": 3.99,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/2280/"
+    },
+    "e_fps2": {
+      "title": "DOOM (2016)",
+      "appId": 379720,
+      "discountPct": 80,
+      "priceEur": 3.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/379720/"
+    },
+    "e_fps3": {
+      "title": "DOOM Eternal",
+      "appId": 782330,
+      "discountPct": 67,
+      "priceEur": 9.89,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/782330/"
+    },
+    "e_fps4": {
+      "title": "DOOM 3",
+      "appId": 208200,
+      "discountPct": 60,
+      "priceEur": 3.99,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/208200/"
+    },
+    "e_fps5": {
+      "title": "Wolfenstein: The New Order",
+      "appId": 201810,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/201810/"
+    },
+    "e_fps6": {
+      "title": "Wolfenstein II: The New Colossus",
+      "appId": 612880,
+      "discountPct": 92,
+      "priceEur": 4.79,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/612880/"
+    },
+    "e_fps7": {
+      "title": "Return to Castle Wolfenstein",
+      "appId": 9010,
+      "discountPct": 60,
+      "priceEur": 1.99,
+      "normalEur": 4.99,
+      "url": "https://store.steampowered.com/app/9010/"
+    },
+    "e_fps8": {
+      "title": "Quake",
+      "appId": 2310,
+      "discountPct": 60,
+      "priceEur": 3.99,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/2310/"
+    },
+    "e_fps9": {
+      "title": "Quake II",
+      "appId": 2320,
+      "discountPct": 60,
+      "priceEur": 3.99,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/2320/"
     },
     "e_fps10": {
       "title": "BioShock Infinite",
@@ -514,13 +2266,173 @@
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/8850/"
     },
+    "e_fps12": {
+      "title": "Metro Exodus",
+      "appId": 412020,
+      "discountPct": 90,
+      "priceEur": 2.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/412020/"
+    },
+    "e_fps13": {
+      "title": "Metro 2033 Redux",
+      "appId": 286690,
+      "discountPct": 90,
+      "priceEur": 1.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/286690/"
+    },
+    "e_fps14": {
+      "title": "Metro: Last Light Redux",
+      "appId": 287390,
+      "discountPct": 90,
+      "priceEur": 1.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/287390/"
+    },
+    "e_fps17": {
+      "title": "Left 4 Dead 2",
+      "appId": 550,
+      "discountPct": 80,
+      "priceEur": 1.93,
+      "normalEur": 9.69,
+      "url": "https://store.steampowered.com/app/550/"
+    },
+    "e_fps18": {
+      "title": "Counter-Strike 1.6",
+      "appId": 10,
+      "discountPct": 80,
+      "priceEur": 1.93,
+      "normalEur": 9.69,
+      "url": "https://store.steampowered.com/app/10/"
+    },
+    "e_fps21": {
+      "title": "Half-Life: Alyx",
+      "appId": 546560,
+      "discountPct": 75,
+      "priceEur": 14.49,
+      "normalEur": 57.99,
+      "url": "https://store.steampowered.com/app/546560/"
+    },
+    "e_fps22": {
+      "title": "Black Mesa",
+      "appId": 362890,
+      "discountPct": 85,
+      "priceEur": 2.92,
+      "normalEur": 19.5,
+      "url": "https://store.steampowered.com/app/362890/"
+    },
+    "e_fps23": {
+      "title": "Titanfall 2",
+      "appId": 1237970,
+      "discountPct": 85,
+      "priceEur": 4.49,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/1237970/"
+    },
+    "e_fps24": {
+      "title": "Halo: Reach",
+      "appId": 1064220,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/1064220/"
+    },
+    "e_fps25": {
+      "title": "Halo 2",
+      "appId": 1064270,
+      "discountPct": 75,
+      "priceEur": 2.49,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/1064270/"
+    },
+    "e_fps30": {
+      "title": "Battlefield 3",
+      "appId": 1238820,
+      "discountPct": 95,
+      "priceEur": 1.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1238820/"
+    },
+    "e_fps31": {
+      "title": "Battlefield 1",
+      "appId": 1238840,
+      "discountPct": 95,
+      "priceEur": 1.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1238840/"
+    },
+    "e_fps32": {
+      "title": "Call of Duty 4: Modern Warfare (2007)",
+      "appId": 7940,
+      "discountPct": 50,
+      "priceEur": 9.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/7940/"
+    },
+    "e_fps33": {
+      "title": "Call of Duty: Modern Warfare 2 (2009)",
+      "appId": 10180,
+      "discountPct": 25,
+      "priceEur": 14.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/10180/"
+    },
+    "e_fps34": {
+      "title": "Call of Duty: Black Ops",
+      "appId": 42700,
+      "discountPct": 50,
+      "priceEur": 19.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/42700/"
+    },
+    "e_fps35": {
+      "title": "Call of Duty 2",
+      "appId": 2630,
+      "discountPct": 50,
+      "priceEur": 9.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/2630/"
+    },
+    "e_fps37": {
+      "title": "Hunt: Showdown 1896",
+      "appId": 594650,
+      "discountPct": 65,
+      "priceEur": 13.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/594650/"
+    },
     "e_fps38": {
       "title": "Hell Let Loose",
       "appId": 686810,
       "discountPct": 80,
-      "priceEur": 13.99,
-      "normalEur": 69.99,
+      "priceEur": 9.99,
+      "normalEur": 49.99,
       "url": "https://store.steampowered.com/app/686810/"
+    },
+    "e_fps39": {
+      "title": "Star Wars: Battlefront II (2005)",
+      "appId": 6060,
+      "discountPct": 55,
+      "priceEur": 4.38,
+      "normalEur": 9.75,
+      "url": "https://store.steampowered.com/app/6060/"
+    },
+    "e_fps40": {
+      "title": "Star Wars: Republic Commando",
+      "appId": 6000,
+      "discountPct": 70,
+      "priceEur": 2.92,
+      "normalEur": 9.75,
+      "url": "https://store.steampowered.com/app/6000/"
+    },
+    "e_fps41": {
+      "title": "ULTRAKILL",
+      "appId": 1229490,
+      "discountPct": 25,
+      "priceEur": 16.11,
+      "normalEur": 21.49,
+      "url": "https://store.steampowered.com/app/1229490/"
     },
     "e_fps42": {
       "title": "System Shock (Remake)",
@@ -546,6 +2458,94 @@
       "normalEur": 19.99,
       "url": "https://store.steampowered.com/app/339340/"
     },
+    "e_hor5": {
+      "title": "Dead Space (Remake)",
+      "appId": 1693980,
+      "discountPct": 90,
+      "priceEur": 5.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/1693980/"
+    },
+    "e_hor6": {
+      "title": "Dead Space 2",
+      "appId": 47780,
+      "discountPct": 80,
+      "priceEur": 3.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/47780/"
+    },
+    "e_hor7": {
+      "title": "Alien: Isolation",
+      "appId": 214490,
+      "discountPct": 70,
+      "priceEur": 11.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/214490/"
+    },
+    "e_hor8": {
+      "title": "Outlast",
+      "appId": 238320,
+      "discountPct": 90,
+      "priceEur": 1.47,
+      "normalEur": 14.79,
+      "url": "https://store.steampowered.com/app/238320/"
+    },
+    "e_hor9": {
+      "title": "Amnesia: The Dark Descent",
+      "appId": 57300,
+      "discountPct": 80,
+      "priceEur": 3.9,
+      "normalEur": 19.5,
+      "url": "https://store.steampowered.com/app/57300/"
+    },
+    "e_hor10": {
+      "title": "SOMA",
+      "appId": 282140,
+      "discountPct": 80,
+      "priceEur": 5.79,
+      "normalEur": 28.99,
+      "url": "https://store.steampowered.com/app/282140/"
+    },
+    "e_hor11": {
+      "title": "The Evil Within",
+      "appId": 268050,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/268050/"
+    },
+    "e_hor12": {
+      "title": "The Evil Within 2",
+      "appId": 601430,
+      "discountPct": 80,
+      "priceEur": 5.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/601430/"
+    },
+    "e_hor13": {
+      "title": "Until Dawn",
+      "appId": 2172010,
+      "discountPct": 50,
+      "priceEur": 34.99,
+      "normalEur": 69.99,
+      "url": "https://store.steampowered.com/app/2172010/"
+    },
+    "e_hor14": {
+      "title": "SIGNALIS",
+      "appId": 1262350,
+      "discountPct": 30,
+      "priceEur": 13.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/1262350/"
+    },
+    "e_hor15": {
+      "title": "Phasmophobia",
+      "appId": 739630,
+      "discountPct": 30,
+      "priceEur": 13.29,
+      "normalEur": 18.99,
+      "url": "https://store.steampowered.com/app/739630/"
+    },
     "e_hor16": {
       "title": "Little Nightmares II",
       "appId": 860510,
@@ -553,6 +2553,158 @@
       "priceEur": 9.89,
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/860510/"
+    },
+    "e_adv1": {
+      "title": "Grim Fandango Remastered",
+      "appId": 316790,
+      "discountPct": 75,
+      "priceEur": 3.74,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/316790/"
+    },
+    "e_adv2": {
+      "title": "Full Throttle Remastered (Vollgas)",
+      "appId": 228360,
+      "discountPct": 75,
+      "priceEur": 3.74,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/228360/"
+    },
+    "e_adv3": {
+      "title": "Sam & Max Hit the Road",
+      "appId": 355170,
+      "discountPct": 60,
+      "priceEur": 2.35,
+      "normalEur": 5.89,
+      "url": "https://store.steampowered.com/app/355170/"
+    },
+    "e_adv5": {
+      "title": "Deponia",
+      "appId": 214340,
+      "discountPct": 90,
+      "priceEur": 0.99,
+      "normalEur": 9.99,
+      "url": "https://store.steampowered.com/app/214340/"
+    },
+    "e_adv6": {
+      "title": "Edna Bricht Aus",
+      "appId": 959000,
+      "discountPct": 90,
+      "priceEur": 1.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/959000/"
+    },
+    "e_adv7": {
+      "title": "Syberia",
+      "appId": 46500,
+      "discountPct": 80,
+      "priceEur": 2.59,
+      "normalEur": 12.99,
+      "url": "https://store.steampowered.com/app/46500/"
+    },
+    "e_adv8": {
+      "title": "Return of the Obra Dinn",
+      "appId": 653530,
+      "discountPct": 33,
+      "priceEur": 13.06,
+      "normalEur": 19.5,
+      "url": "https://store.steampowered.com/app/653530/"
+    },
+    "e_adv10": {
+      "title": "What Remains of Edith Finch",
+      "appId": 501300,
+      "discountPct": 75,
+      "priceEur": 4.62,
+      "normalEur": 18.49,
+      "url": "https://store.steampowered.com/app/501300/"
+    },
+    "e_adv12": {
+      "title": "The Walking Dead: Season One (Telltale)",
+      "appId": 207610,
+      "discountPct": 90,
+      "priceEur": 1.47,
+      "normalEur": 14.79,
+      "url": "https://store.steampowered.com/app/207610/"
+    },
+    "e_adv14": {
+      "title": "Heavy Rain",
+      "appId": 960910,
+      "discountPct": 95,
+      "priceEur": 0.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/960910/"
+    },
+    "e_adv15": {
+      "title": "Pentiment",
+      "appId": 1205520,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/1205520/"
+    },
+    "e_adv16": {
+      "title": "Portal",
+      "appId": 400,
+      "discountPct": 80,
+      "priceEur": 1.93,
+      "normalEur": 9.69,
+      "url": "https://store.steampowered.com/app/400/"
+    },
+    "e_adv17": {
+      "title": "The Talos Principle 2",
+      "appId": 835960,
+      "discountPct": 75,
+      "priceEur": 9.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/835960/"
+    },
+    "e_adv18": {
+      "title": "It Takes Two",
+      "appId": 1426210,
+      "discountPct": 80,
+      "priceEur": 7.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/1426210/"
+    },
+    "e_adv19": {
+      "title": "Split Fiction",
+      "appId": 2001120,
+      "discountPct": 40,
+      "priceEur": 29.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/2001120/"
+    },
+    "e_adv20": {
+      "title": "A Way Out",
+      "appId": 1222700,
+      "discountPct": 90,
+      "priceEur": 2.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/1222700/"
+    },
+    "e_plt1": {
+      "title": "Cuphead",
+      "appId": 268910,
+      "discountPct": 30,
+      "priceEur": 13.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/268910/"
+    },
+    "e_plt2": {
+      "title": "Celeste",
+      "appId": 504230,
+      "discountPct": 75,
+      "priceEur": 4.74,
+      "normalEur": 18.99,
+      "url": "https://store.steampowered.com/app/504230/"
+    },
+    "e_plt4": {
+      "title": "Ori and the Blind Forest",
+      "appId": 387290,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/387290/"
     },
     "e_plt5": {
       "title": "Blasphemous",
@@ -566,9 +2718,49 @@
       "title": "Blasphemous 2",
       "appId": 2114740,
       "discountPct": 75,
-      "priceEur": 9.49,
-      "normalEur": 37.99,
+      "priceEur": 7.49,
+      "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/2114740/"
+    },
+    "e_plt7": {
+      "title": "Nine Sols",
+      "appId": 1809540,
+      "discountPct": 50,
+      "priceEur": 14.49,
+      "normalEur": 28.99,
+      "url": "https://store.steampowered.com/app/1809540/"
+    },
+    "e_plt8": {
+      "title": "Shovel Knight: Treasure Trove",
+      "appId": 250760,
+      "discountPct": 30,
+      "priceEur": 27.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/250760/"
+    },
+    "e_plt9": {
+      "title": "LIMBO",
+      "appId": 48000,
+      "discountPct": 90,
+      "priceEur": 1.14,
+      "normalEur": 11.49,
+      "url": "https://store.steampowered.com/app/48000/"
+    },
+    "e_plt10": {
+      "title": "INSIDE",
+      "appId": 304430,
+      "discountPct": 90,
+      "priceEur": 2.29,
+      "normalEur": 22.99,
+      "url": "https://store.steampowered.com/app/304430/"
+    },
+    "e_plt11": {
+      "title": "Dave the Diver",
+      "appId": 1868140,
+      "discountPct": 50,
+      "priceEur": 9.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/1868140/"
     },
     "e_plt12": {
       "title": "DREDGE",
@@ -602,6 +2794,62 @@
       "normalEur": 9.99,
       "url": "https://store.steampowered.com/app/391540/"
     },
+    "e_plt16": {
+      "title": "Hotline Miami",
+      "appId": 219150,
+      "discountPct": 80,
+      "priceEur": 1.95,
+      "normalEur": 9.75,
+      "url": "https://store.steampowered.com/app/219150/"
+    },
+    "e_plt17": {
+      "title": "Katana ZERO",
+      "appId": 460950,
+      "discountPct": 40,
+      "priceEur": 8.87,
+      "normalEur": 14.79,
+      "url": "https://store.steampowered.com/app/460950/"
+    },
+    "e_plt18": {
+      "title": "The Binding of Isaac: Rebirth",
+      "appId": 250900,
+      "discountPct": 67,
+      "priceEur": 4.94,
+      "normalEur": 14.99,
+      "url": "https://store.steampowered.com/app/250900/"
+    },
+    "e_rac4": {
+      "title": "Assetto Corsa",
+      "appId": 244210,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/244210/"
+    },
+    "e_rac5": {
+      "title": "Assetto Corsa Competizione",
+      "appId": 805550,
+      "discountPct": 80,
+      "priceEur": 7.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/805550/"
+    },
+    "e_rac6": {
+      "title": "DiRT Rally 2.0",
+      "appId": 690790,
+      "discountPct": 30,
+      "priceEur": 13.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/690790/"
+    },
+    "e_rac9": {
+      "title": "Need for Speed: Hot Pursuit Remastered",
+      "appId": 1328660,
+      "discountPct": 85,
+      "priceEur": 4.49,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/1328660/"
+    },
     "e_rac10": {
       "title": "FlatOut 2",
       "appId": 2990,
@@ -617,6 +2865,22 @@
       "priceEur": 7.49,
       "normalEur": 29.99,
       "url": "https://store.steampowered.com/app/228380/"
+    },
+    "e_rac13": {
+      "title": "Euro Truck Simulator 2",
+      "appId": 227300,
+      "discountPct": 75,
+      "priceEur": 4.99,
+      "normalEur": 19.99,
+      "url": "https://store.steampowered.com/app/227300/"
+    },
+    "e_rac14": {
+      "title": "SnowRunner",
+      "appId": 1465360,
+      "discountPct": 60,
+      "priceEur": 11.99,
+      "normalEur": 29.99,
+      "url": "https://store.steampowered.com/app/1465360/"
     },
     "e_fig2": {
       "title": "Street Fighter 6",
@@ -642,6 +2906,22 @@
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/389730/"
     },
+    "e_fig5": {
+      "title": "Mortal Kombat 11",
+      "appId": 976310,
+      "discountPct": 90,
+      "priceEur": 4.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/976310/"
+    },
+    "e_fig6": {
+      "title": "Mortal Kombat 1 (2023)",
+      "appId": 1971870,
+      "discountPct": 85,
+      "priceEur": 7.49,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/1971870/"
+    },
     "e_fig8": {
       "title": "Dragon Ball FighterZ",
       "appId": 678950,
@@ -650,6 +2930,14 @@
       "normalEur": 59.99,
       "url": "https://store.steampowered.com/app/678950/"
     },
+    "u_4": {
+      "title": "Heroes of Might and Magic: Olden Era",
+      "appId": 3105440,
+      "discountPct": 27,
+      "priceEur": 29.19,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/3105440/"
+    },
     "u_5": {
       "title": "Titan Quest II",
       "appId": 1154030,
@@ -657,6 +2945,46 @@
       "priceEur": 26.39,
       "normalEur": 39.99,
       "url": "https://store.steampowered.com/app/1154030/"
+    },
+    "u_7": {
+      "title": "Slay the Spire 2",
+      "appId": 2868840,
+      "discountPct": 20,
+      "priceEur": 18.39,
+      "normalEur": 22.99,
+      "url": "https://store.steampowered.com/app/2868840/"
+    },
+    "u_23": {
+      "title": "Silent Hill f",
+      "appId": 2947440,
+      "discountPct": 72,
+      "priceEur": 19.59,
+      "normalEur": 69.99,
+      "url": "https://store.steampowered.com/app/2947440/"
+    },
+    "u_24": {
+      "title": "Directive 8020",
+      "appId": 2255370,
+      "discountPct": 40,
+      "priceEur": 29.99,
+      "normalEur": 49.99,
+      "url": "https://store.steampowered.com/app/2255370/"
+    },
+    "u_28": {
+      "title": "Crimson Desert",
+      "appId": 3321460,
+      "discountPct": 20,
+      "priceEur": 55.99,
+      "normalEur": 69.99,
+      "url": "https://store.steampowered.com/app/3321460/"
+    },
+    "u_29": {
+      "title": "Vampire: The Masquerade – Bloodlines 2",
+      "appId": 532790,
+      "discountPct": 50,
+      "priceEur": 29.99,
+      "normalEur": 59.99,
+      "url": "https://store.steampowered.com/app/532790/"
     }
   },
   "psSales": {},
@@ -843,6 +3171,16 @@
     }
   },
   "titleIndex": {
+    "the witcher 3 wild hunt": {
+      "steam": {
+        "title": "The Witcher 3: Wild Hunt",
+        "appId": 292030,
+        "discountPct": 60,
+        "priceEur": 19.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/292030/"
+      }
+    },
     "gothic 2 die nacht des raben": {
       "steam": {
         "title": "Gothic II: Die Nacht des Raben",
@@ -863,6 +3201,171 @@
         "url": "https://store.steampowered.com/app/65540/"
       }
     },
+    "red dead redemption 2": {
+      "steam": {
+        "title": "Red Dead Redemption 2",
+        "appId": 1174180,
+        "discountPct": 75,
+        "priceEur": 14.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1174180/"
+      }
+    },
+    "baldur s gate 3": {
+      "steam": {
+        "title": "Baldur's Gate 3",
+        "appId": 1086940,
+        "discountPct": 35,
+        "priceEur": 38.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1086940/"
+      }
+    },
+    "elden ring": {
+      "steam": {
+        "title": "Elden Ring",
+        "appId": 1245620,
+        "discountPct": 35,
+        "priceEur": 38.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1245620/"
+      }
+    },
+    "cyberpunk 2077 phantom liberty": {
+      "steam": {
+        "title": "Cyberpunk 2077: Phantom Liberty",
+        "appId": 1091500,
+        "discountPct": 70,
+        "priceEur": 17.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1091500/"
+      }
+    },
+    "kingdom come deliverance 2": {
+      "steam": {
+        "title": "Kingdom Come: Deliverance II",
+        "appId": 1771300,
+        "discountPct": 70,
+        "priceEur": 17.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1771300/"
+      }
+    },
+    "kingdom come deliverance": {
+      "steam": {
+        "title": "Kingdom Come: Deliverance",
+        "appId": 379430,
+        "discountPct": 85,
+        "priceEur": 4.49,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/379430/"
+      }
+    },
+    "the last of us part i": {
+      "steam": {
+        "title": "The Last of Us Part I",
+        "appId": 1888930,
+        "discountPct": 50,
+        "priceEur": 29.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1888930/"
+      },
+      "psPlus": {
+        "title": "The Last of Us Part I",
+        "tier": "Extra",
+        "note": "The Last of Us Part I im PS Plus Extra Spielekatalog"
+      }
+    },
+    "god of war ragnarok": {
+      "steam": {
+        "title": "God of War Ragnarök",
+        "appId": 2322010,
+        "discountPct": 40,
+        "priceEur": 35.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/2322010/"
+      },
+      "psPlus": {
+        "title": "God of War Ragnarök",
+        "tier": "Extra",
+        "note": "God of War Ragnarök im PS Plus Extra Spielekatalog"
+      }
+    },
+    "god of war 2018": {
+      "steam": {
+        "title": "God of War (2018)",
+        "appId": 1593500,
+        "discountPct": 60,
+        "priceEur": 19.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/1593500/"
+      },
+      "psPlus": {
+        "title": "God of War (2018)",
+        "tier": "Extra",
+        "note": "God of War (2018) im PS Plus Extra Spielekatalog"
+      }
+    },
+    "half life 2": {
+      "steam": {
+        "title": "Half-Life 2",
+        "appId": 220,
+        "discountPct": 80,
+        "priceEur": 1.93,
+        "normalEur": 9.69,
+        "url": "https://store.steampowered.com/app/220/"
+      }
+    },
+    "half life": {
+      "steam": {
+        "title": "Half-Life",
+        "appId": 70,
+        "discountPct": 80,
+        "priceEur": 1.93,
+        "normalEur": 9.69,
+        "url": "https://store.steampowered.com/app/70/"
+      }
+    },
+    "the elder scrolls 5 skyrim": {
+      "steam": {
+        "title": "The Elder Scrolls V: Skyrim",
+        "appId": 489830,
+        "discountPct": 80,
+        "priceEur": 7.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/489830/"
+      },
+      "psPlus": {
+        "title": "The Elder Scrolls V: Skyrim",
+        "tier": "Extra",
+        "note": "Skyrim Special Edition im PS Plus Extra Spielekatalog"
+      }
+    },
+    "age of empires 2 the age of kings": {
+      "steam": {
+        "title": "Age of Empires II: The Age of Kings",
+        "appId": 813780,
+        "discountPct": 33,
+        "priceEur": 22.1,
+        "normalEur": 32.99,
+        "url": "https://store.steampowered.com/app/813780/"
+      }
+    },
+    "anno 1800": {
+      "steam": {
+        "title": "Anno 1800",
+        "appId": 916440,
+        "discountPct": 75,
+        "priceEur": 14.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/916440/"
+      },
+      "psPlus": {
+        "title": "Anno 1800",
+        "tier": "Extra",
+        "note": "Anno 1800 Console Edition im PS Plus Extra Spielekatalog"
+      }
+    },
     "resident evil 4 remake": {
       "steam": {
         "title": "Resident Evil 4 (Remake)",
@@ -881,6 +3384,86 @@
         "priceEur": 3.99,
         "normalEur": 19.99,
         "url": "https://store.steampowered.com/app/7670/"
+      }
+    },
+    "portal 2": {
+      "steam": {
+        "title": "Portal 2",
+        "appId": 620,
+        "discountPct": 80,
+        "priceEur": 1.93,
+        "normalEur": 9.69,
+        "url": "https://store.steampowered.com/app/620/"
+      }
+    },
+    "victoria 3": {
+      "steam": {
+        "title": "Victoria 3",
+        "appId": 529340,
+        "discountPct": 70,
+        "priceEur": 14.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/529340/"
+      }
+    },
+    "crusader kings 3": {
+      "steam": {
+        "title": "Crusader Kings III",
+        "appId": 1158310,
+        "discountPct": 70,
+        "priceEur": 14.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/1158310/"
+      }
+    },
+    "stellaris": {
+      "steam": {
+        "title": "Stellaris",
+        "appId": 281990,
+        "discountPct": 90,
+        "priceEur": 4.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/281990/"
+      }
+    },
+    "europa universalis 4": {
+      "steam": {
+        "title": "Europa Universalis IV",
+        "appId": 236850,
+        "discountPct": 80,
+        "priceEur": 11.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/236850/"
+      }
+    },
+    "hearts of iron 4": {
+      "steam": {
+        "title": "Hearts of Iron IV",
+        "appId": 394360,
+        "discountPct": 70,
+        "priceEur": 14.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/394360/"
+      }
+    },
+    "anno 1503": {
+      "steam": {
+        "title": "Anno 1503",
+        "appId": 2065000,
+        "discountPct": 50,
+        "priceEur": 2.49,
+        "normalEur": 4.99,
+        "url": "https://store.steampowered.com/app/2065000/"
+      }
+    },
+    "stronghold crusader": {
+      "steam": {
+        "title": "Stronghold Crusader",
+        "appId": 40970,
+        "discountPct": 80,
+        "priceEur": 1.59,
+        "normalEur": 7.99,
+        "url": "https://store.steampowered.com/app/40970/"
       }
     },
     "gothic 3": {
@@ -913,6 +3496,221 @@
         "url": "https://store.steampowered.com/app/411300/"
       }
     },
+    "the secret of monkey island": {
+      "steam": {
+        "title": "The Secret of Monkey Island",
+        "appId": 32360,
+        "discountPct": 60,
+        "priceEur": 3.9,
+        "normalEur": 9.75,
+        "url": "https://store.steampowered.com/app/32360/"
+      }
+    },
+    "monkey island 2 lechuck s revenge": {
+      "steam": {
+        "title": "Monkey Island 2: LeChuck's Revenge",
+        "appId": 32460,
+        "discountPct": 50,
+        "priceEur": 4.87,
+        "normalEur": 9.75,
+        "url": "https://store.steampowered.com/app/32460/"
+      }
+    },
+    "day of the tentacle": {
+      "steam": {
+        "title": "Day of the Tentacle",
+        "appId": 388210,
+        "discountPct": 75,
+        "priceEur": 3.74,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/388210/"
+      }
+    },
+    "indiana jones and the fate of atlantis": {
+      "steam": {
+        "title": "Indiana Jones and the Fate of Atlantis",
+        "appId": 6010,
+        "discountPct": 65,
+        "priceEur": 2.06,
+        "normalEur": 5.89,
+        "url": "https://store.steampowered.com/app/6010/"
+      }
+    },
+    "deus ex": {
+      "steam": {
+        "title": "Deus Ex",
+        "appId": 6910,
+        "discountPct": 50,
+        "priceEur": 3.49,
+        "normalEur": 6.99,
+        "url": "https://store.steampowered.com/app/6910/"
+      }
+    },
+    "baldur s gate 2 shadows of amn": {
+      "steam": {
+        "title": "Baldur's Gate II: Shadows of Amn",
+        "appId": 257350,
+        "discountPct": 80,
+        "priceEur": 3.9,
+        "normalEur": 19.5,
+        "url": "https://store.steampowered.com/app/257350/"
+      }
+    },
+    "star wars knights of the old republic": {
+      "steam": {
+        "title": "Star Wars: Knights of the Old Republic",
+        "appId": 32370,
+        "discountPct": 50,
+        "priceEur": 4.87,
+        "normalEur": 9.75,
+        "url": "https://store.steampowered.com/app/32370/"
+      }
+    },
+    "the elder scrolls 3 morrowind": {
+      "steam": {
+        "title": "The Elder Scrolls III: Morrowind",
+        "appId": 22320,
+        "discountPct": 75,
+        "priceEur": 3.74,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/22320/"
+      }
+    },
+    "the elder scrolls 4 oblivion": {
+      "steam": {
+        "title": "The Elder Scrolls IV: Oblivion",
+        "appId": 22330,
+        "discountPct": 80,
+        "priceEur": 2.99,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/22330/"
+      }
+    },
+    "fallout new vegas": {
+      "steam": {
+        "title": "Fallout: New Vegas",
+        "appId": 22380,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/22380/"
+      }
+    },
+    "civilization 4": {
+      "steam": {
+        "title": "Civilization IV",
+        "appId": 3900,
+        "discountPct": 80,
+        "priceEur": 3.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/3900/"
+      }
+    },
+    "civilization 6": {
+      "steam": {
+        "title": "Civilization VI",
+        "appId": 289070,
+        "discountPct": 90,
+        "priceEur": 5.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/289070/"
+      }
+    },
+    "medieval 2 total war": {
+      "steam": {
+        "title": "Medieval II: Total War",
+        "appId": 4700,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/4700/"
+      }
+    },
+    "simcity 4": {
+      "steam": {
+        "title": "SimCity 4",
+        "appId": 24780,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/24780/"
+      }
+    },
+    "cities skylines": {
+      "steam": {
+        "title": "Cities: Skylines",
+        "appId": 255710,
+        "discountPct": 70,
+        "priceEur": 8.39,
+        "normalEur": 27.99,
+        "url": "https://store.steampowered.com/app/255710/"
+      },
+      "psPlus": {
+        "title": "Cities: Skylines",
+        "tier": "Extra",
+        "note": "Cities: Skylines im PS Plus Extra Spielekatalog"
+      }
+    },
+    "crysis": {
+      "steam": {
+        "title": "Crysis",
+        "appId": 17300,
+        "discountPct": 75,
+        "priceEur": 7.49,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/17300/"
+      }
+    },
+    "far cry": {
+      "steam": {
+        "title": "Far Cry",
+        "appId": 13520,
+        "discountPct": 70,
+        "priceEur": 2.99,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/13520/"
+      }
+    },
+    "mafia the city of lost heaven": {
+      "steam": {
+        "title": "Mafia: The City of Lost Heaven",
+        "appId": 40990,
+        "discountPct": 67,
+        "priceEur": 3.29,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/40990/"
+      }
+    },
+    "manor lords": {
+      "steam": {
+        "title": "Manor Lords",
+        "appId": 1363080,
+        "discountPct": 35,
+        "priceEur": 25.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1363080/"
+      }
+    },
+    "anno 2070": {
+      "steam": {
+        "title": "Anno 2070",
+        "appId": 48240,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/48240/"
+      }
+    },
+    "anno 117 pax romana": {
+      "steam": {
+        "title": "Anno 117: Pax Romana",
+        "appId": 3274580,
+        "discountPct": 40,
+        "priceEur": 35.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/3274580/"
+      }
+    },
     "spellforce the order of dawn": {
       "steam": {
         "title": "SpellForce: The Order of Dawn",
@@ -931,6 +3729,56 @@
         "priceEur": 1.24,
         "normalEur": 4.99,
         "url": "https://store.steampowered.com/app/260730/"
+      }
+    },
+    "commandos 2 men of courage": {
+      "steam": {
+        "title": "Commandos 2: Men of Courage",
+        "appId": 6830,
+        "discountPct": 55,
+        "priceEur": 2.24,
+        "normalEur": 4.99,
+        "url": "https://store.steampowered.com/app/6830/"
+      }
+    },
+    "final fantasy 10": {
+      "steam": {
+        "title": "Final Fantasy X",
+        "appId": 359870,
+        "discountPct": 60,
+        "priceEur": 9.99,
+        "normalEur": 24.99,
+        "url": "https://store.steampowered.com/app/359870/"
+      }
+    },
+    "final fantasy 8": {
+      "steam": {
+        "title": "Final Fantasy VIII",
+        "appId": 39150,
+        "discountPct": 60,
+        "priceEur": 5.19,
+        "normalEur": 12.99,
+        "url": "https://store.steampowered.com/app/39150/"
+      }
+    },
+    "final fantasy 9": {
+      "steam": {
+        "title": "Final Fantasy IX",
+        "appId": 377840,
+        "discountPct": 70,
+        "priceEur": 6.29,
+        "normalEur": 20.99,
+        "url": "https://store.steampowered.com/app/377840/"
+      }
+    },
+    "crash bandicoot 3 warped": {
+      "steam": {
+        "title": "Crash Bandicoot 3: Warped",
+        "appId": 731490,
+        "discountPct": 60,
+        "priceEur": 15.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/731490/"
       }
     },
     "spyro year of the dragon": {
@@ -953,6 +3801,16 @@
         "url": "https://store.steampowered.com/app/304240/"
       }
     },
+    "devil may cry 3 dante s awakening": {
+      "steam": {
+        "title": "Devil May Cry 3: Dante's Awakening",
+        "appId": 631510,
+        "discountPct": 67,
+        "priceEur": 9.89,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/631510/"
+      }
+    },
     "kingdom hearts 2": {
       "steam": {
         "title": "Kingdom Hearts II",
@@ -961,6 +3819,181 @@
         "priceEur": 23.99,
         "normalEur": 39.99,
         "url": "https://store.steampowered.com/app/2552430/"
+      }
+    },
+    "star wars jedi survivor": {
+      "steam": {
+        "title": "Star Wars Jedi: Survivor",
+        "appId": 1774580,
+        "discountPct": 85,
+        "priceEur": 10.49,
+        "normalEur": 69.99,
+        "url": "https://store.steampowered.com/app/1774580/"
+      },
+      "psPlus": {
+        "title": "Star Wars Jedi: Survivor",
+        "tier": "Extra",
+        "note": "Star Wars Jedi: Survivor im PS Plus Extra Spielekatalog"
+      }
+    },
+    "star wars jedi fallen order": {
+      "steam": {
+        "title": "Star Wars Jedi: Fallen Order",
+        "appId": 1172380,
+        "discountPct": 80,
+        "priceEur": 7.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1172380/"
+      }
+    },
+    "horizon forbidden west": {
+      "steam": {
+        "title": "Horizon Forbidden West",
+        "appId": 2420110,
+        "discountPct": 50,
+        "priceEur": 29.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/2420110/"
+      }
+    },
+    "ghost of tsushima": {
+      "steam": {
+        "title": "Ghost of Tsushima: Director's Cut",
+        "appId": 2215430,
+        "discountPct": 50,
+        "priceEur": 29.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/2215430/"
+      },
+      "psPlus": {
+        "title": "Ghost of Tsushima: Director's Cut",
+        "tier": "Extra",
+        "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
+      }
+    },
+    "uncharted 4 a thief s end": {
+      "steam": {
+        "title": "Uncharted 4: A Thief's End",
+        "appId": 1659420,
+        "discountPct": 67,
+        "priceEur": 16.49,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/1659420/"
+      },
+      "psPlus": {
+        "title": "Uncharted 4: A Thief's End",
+        "tier": "Extra",
+        "note": "Uncharted: Legacy of Thieves im PS Plus Extra Katalog"
+      }
+    },
+    "the last of us part 2": {
+      "steam": {
+        "title": "The Last of Us Part II",
+        "appId": 2531310,
+        "discountPct": 33,
+        "priceEur": 33.49,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/2531310/"
+      },
+      "psPlus": {
+        "title": "The Last of Us Part II",
+        "tier": "Extra",
+        "note": "The Last of Us Part II Remastered im PS Plus Extra Katalog"
+      }
+    },
+    "marvel s spider man 2": {
+      "steam": {
+        "title": "Marvel's Spider-Man 2",
+        "appId": 2651280,
+        "discountPct": 33,
+        "priceEur": 40.19,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/2651280/"
+      }
+    },
+    "sekiro shadows die twice": {
+      "steam": {
+        "title": "Sekiro: Shadows Die Twice",
+        "appId": 814380,
+        "discountPct": 50,
+        "priceEur": 29.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/814380/"
+      }
+    },
+    "persona 5 royal": {
+      "steam": {
+        "title": "Persona 5 Royal",
+        "appId": 1687950,
+        "discountPct": 70,
+        "priceEur": 17.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1687950/"
+      }
+    },
+    "final fantasy 7 rebirth": {
+      "steam": {
+        "title": "Final Fantasy VII Rebirth",
+        "appId": 2909400,
+        "discountPct": 85,
+        "priceEur": 7.49,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/2909400/"
+      }
+    },
+    "returnal": {
+      "steam": {
+        "title": "Returnal",
+        "appId": 1649240,
+        "discountPct": 67,
+        "priceEur": 19.79,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1649240/"
+      },
+      "psPlus": {
+        "title": "Returnal",
+        "tier": "Extra",
+        "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
+      }
+    },
+    "death stranding": {
+      "steam": {
+        "title": "Death Stranding",
+        "appId": 1850570,
+        "discountPct": 75,
+        "priceEur": 9.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1850570/"
+      },
+      "psPlus": {
+        "title": "Death Stranding",
+        "tier": "Extra",
+        "note": "Death Stranding Director's Cut im PS Plus Extra Katalog"
+      }
+    },
+    "detroit become human": {
+      "steam": {
+        "title": "Detroit: Become Human",
+        "appId": 1222140,
+        "discountPct": 90,
+        "priceEur": 3.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1222140/"
+      },
+      "psPlus": {
+        "title": "Detroit: Become Human",
+        "tier": "Extra",
+        "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
+      }
+    },
+    "batman arkham city": {
+      "steam": {
+        "title": "Batman: Arkham City",
+        "appId": 200260,
+        "discountPct": 80,
+        "priceEur": 3.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/200260/"
       }
     },
     "red dead redemption": {
@@ -973,6 +4006,21 @@
         "url": "https://store.steampowered.com/app/2668510/"
       }
     },
+    "silent hill 2 remake": {
+      "steam": {
+        "title": "Silent Hill 2 (Remake)",
+        "appId": 2124490,
+        "discountPct": 72,
+        "priceEur": 19.59,
+        "normalEur": 69.99,
+        "url": "https://store.steampowered.com/app/2124490/"
+      },
+      "psPlus": {
+        "title": "Silent Hill 2 (Remake)",
+        "tier": "Extra",
+        "note": "Silent Hill 2 Remake im PS Plus Extra Katalog"
+      }
+    },
     "resident evil village": {
       "steam": {
         "title": "Resident Evil Village",
@@ -981,6 +4029,141 @@
         "priceEur": 9.99,
         "normalEur": 39.99,
         "url": "https://store.steampowered.com/app/1196590/"
+      }
+    },
+    "chrono trigger": {
+      "steam": {
+        "title": "Chrono Trigger",
+        "appId": 613830,
+        "discountPct": 50,
+        "priceEur": 7.49,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/613830/"
+      }
+    },
+    "secret of mana": {
+      "steam": {
+        "title": "Secret of Mana",
+        "appId": 637670,
+        "discountPct": 65,
+        "priceEur": 13.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/637670/"
+      }
+    },
+    "halo combat evolved": {
+      "steam": {
+        "title": "Halo: Combat Evolved",
+        "appId": 976730,
+        "discountPct": 75,
+        "priceEur": 9.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/976730/"
+      }
+    },
+    "halo 3": {
+      "steam": {
+        "title": "Halo 3",
+        "appId": 1064271,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/1064271/"
+      }
+    },
+    "forza horizon 5": {
+      "steam": {
+        "title": "Forza Horizon 5",
+        "appId": 1551360,
+        "discountPct": 60,
+        "priceEur": 23.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1551360/"
+      }
+    },
+    "disco elysium the final cut": {
+      "steam": {
+        "title": "Disco Elysium: The Final Cut",
+        "appId": 632470,
+        "discountPct": 90,
+        "priceEur": 3.79,
+        "normalEur": 37.99,
+        "url": "https://store.steampowered.com/app/632470/"
+      }
+    },
+    "hollow knight": {
+      "steam": {
+        "title": "Hollow Knight",
+        "appId": 367520,
+        "discountPct": 50,
+        "priceEur": 7.39,
+        "normalEur": 14.79,
+        "url": "https://store.steampowered.com/app/367520/"
+      },
+      "psPlus": {
+        "title": "Hollow Knight",
+        "tier": "Extra",
+        "note": "Hollow Knight: Voidheart Edition im PS Plus Extra Katalog"
+      }
+    },
+    "hades": {
+      "steam": {
+        "title": "Hades",
+        "appId": 1145360,
+        "discountPct": 75,
+        "priceEur": 6.12,
+        "normalEur": 24.5,
+        "url": "https://store.steampowered.com/app/1145360/"
+      }
+    },
+    "hades 2": {
+      "steam": {
+        "title": "Hades II",
+        "appId": 1145350,
+        "discountPct": 40,
+        "priceEur": 17.39,
+        "normalEur": 28.99,
+        "url": "https://store.steampowered.com/app/1145350/"
+      }
+    },
+    "stardew valley": {
+      "steam": {
+        "title": "Stardew Valley",
+        "appId": 413150,
+        "discountPct": 40,
+        "priceEur": 8.39,
+        "normalEur": 13.99,
+        "url": "https://store.steampowered.com/app/413150/"
+      }
+    },
+    "subnautica": {
+      "steam": {
+        "title": "Subnautica",
+        "appId": 264710,
+        "discountPct": 75,
+        "priceEur": 7.49,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/264710/"
+      }
+    },
+    "xcom 2 war of the chosen": {
+      "steam": {
+        "title": "XCOM 2: War of the Chosen",
+        "appId": 268500,
+        "discountPct": 85,
+        "priceEur": 2.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/268500/"
+      }
+    },
+    "rimworld": {
+      "steam": {
+        "title": "RimWorld",
+        "appId": 294100,
+        "discountPct": 20,
+        "priceEur": 25.59,
+        "normalEur": 31.99,
+        "url": "https://store.steampowered.com/app/294100/"
       }
     },
     "dead cells": {
@@ -998,6 +4181,26 @@
         "note": "Dead Cells im PS Plus Extra Spielekatalog"
       }
     },
+    "ori and the will of the wisps": {
+      "steam": {
+        "title": "Ori and the Will of the Wisps",
+        "appId": 1057090,
+        "discountPct": 75,
+        "priceEur": 7.49,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/1057090/"
+      }
+    },
+    "balatro": {
+      "steam": {
+        "title": "Balatro",
+        "appId": 2379780,
+        "discountPct": 20,
+        "priceEur": 11.19,
+        "normalEur": 13.99,
+        "url": "https://store.steampowered.com/app/2379780/"
+      }
+    },
     "slay the spire": {
       "steam": {
         "title": "Slay the Spire",
@@ -1006,6 +4209,41 @@
         "priceEur": 5.74,
         "normalEur": 22.99,
         "url": "https://store.steampowered.com/app/646570/"
+      }
+    },
+    "black myth wukong": {
+      "steam": {
+        "title": "Black Myth: Wukong",
+        "appId": 2358720,
+        "discountPct": 30,
+        "priceEur": 41.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/2358720/"
+      }
+    },
+    "helldivers 2": {
+      "steam": {
+        "title": "Helldivers 2",
+        "appId": 553850,
+        "discountPct": 25,
+        "priceEur": 29.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/553850/"
+      },
+      "psPlus": {
+        "title": "Helldivers 2",
+        "tier": "Extra",
+        "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
+      }
+    },
+    "warhammer 40 000 space marine 2": {
+      "steam": {
+        "title": "Warhammer 40,000: Space Marine 2",
+        "appId": 2183900,
+        "discountPct": 76,
+        "priceEur": 14.39,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/2183900/"
       }
     },
     "dragon s dogma 2": {
@@ -1018,6 +4256,16 @@
         "url": "https://store.steampowered.com/app/2054970/"
       }
     },
+    "metaphor refantazio": {
+      "steam": {
+        "title": "Metaphor: ReFantazio",
+        "appId": 2679460,
+        "discountPct": 20,
+        "priceEur": 31.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/2679460/"
+      }
+    },
     "s t a l k e r 2 heart of chornobyl": {
       "steam": {
         "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
@@ -1026,6 +4274,46 @@
         "priceEur": 35.99,
         "normalEur": 59.99,
         "url": "https://store.steampowered.com/app/1643320/"
+      }
+    },
+    "sons of the forest": {
+      "steam": {
+        "title": "Sons of the Forest",
+        "appId": 1326470,
+        "discountPct": 73,
+        "priceEur": 7.82,
+        "normalEur": 28.99,
+        "url": "https://store.steampowered.com/app/1326470/"
+      }
+    },
+    "project zomboid": {
+      "steam": {
+        "title": "Project Zomboid",
+        "appId": 108600,
+        "discountPct": 33,
+        "priceEur": 17.07,
+        "normalEur": 25.49,
+        "url": "https://store.steampowered.com/app/108600/"
+      }
+    },
+    "valheim": {
+      "steam": {
+        "title": "Valheim",
+        "appId": 892970,
+        "discountPct": 20,
+        "priceEur": 23.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/892970/"
+      }
+    },
+    "enshrouded": {
+      "steam": {
+        "title": "Enshrouded",
+        "appId": 1203620,
+        "discountPct": 20,
+        "priceEur": 31.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1203620/"
       }
     },
     "deep rock galactic": {
@@ -1038,13 +4326,53 @@
         "url": "https://store.steampowered.com/app/548430/"
       }
     },
+    "borderlands 2": {
+      "steam": {
+        "title": "Borderlands 2",
+        "appId": 397540,
+        "discountPct": 90,
+        "priceEur": 5.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/397540/"
+      }
+    },
+    "sea of thieves": {
+      "steam": {
+        "title": "Sea of Thieves",
+        "appId": 1172620,
+        "discountPct": 75,
+        "priceEur": 9.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1172620/"
+      }
+    },
+    "microsoft flight simulator 2024": {
+      "steam": {
+        "title": "Microsoft Flight Simulator 2024",
+        "appId": 2537590,
+        "discountPct": 30,
+        "priceEur": 55.99,
+        "normalEur": 79.99,
+        "url": "https://store.steampowered.com/app/2537590/"
+      }
+    },
+    "indiana jones und der grosse kreis": {
+      "steam": {
+        "title": "Indiana Jones und der Große Kreis",
+        "appId": 2677660,
+        "discountPct": 40,
+        "priceEur": 41.99,
+        "normalEur": 69.99,
+        "url": "https://store.steampowered.com/app/2677660/"
+      }
+    },
     "clair obscur expedition 33": {
       "steam": {
         "title": "Clair Obscur: Expedition 33",
         "appId": 1903340,
-        "discountPct": 20,
-        "priceEur": 47.99,
-        "normalEur": 59.99,
+        "discountPct": 30,
+        "priceEur": 34.99,
+        "normalEur": 49.99,
         "url": "https://store.steampowered.com/app/1903340/"
       }
     },
@@ -1058,14 +4386,259 @@
         "url": "https://store.steampowered.com/app/2246340/"
       }
     },
+    "doom the dark ages": {
+      "steam": {
+        "title": "DOOM: The Dark Ages",
+        "appId": 3017860,
+        "discountPct": 50,
+        "priceEur": 24.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/3017860/"
+      }
+    },
+    "ready or not": {
+      "steam": {
+        "title": "Ready or Not",
+        "appId": 1144200,
+        "discountPct": 60,
+        "priceEur": 19.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/1144200/"
+      }
+    },
+    "outer wilds": {
+      "steam": {
+        "title": "Outer Wilds",
+        "appId": 753640,
+        "discountPct": 50,
+        "priceEur": 11.49,
+        "normalEur": 22.99,
+        "url": "https://store.steampowered.com/app/753640/"
+      }
+    },
+    "hogwarts legacy": {
+      "steam": {
+        "title": "Hogwarts Legacy",
+        "appId": 990080,
+        "discountPct": 90,
+        "priceEur": 5.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/990080/"
+      }
+    },
+    "marvel s spider man remastered": {
+      "steam": {
+        "title": "Marvel's Spider-Man Remastered",
+        "appId": 1817070,
+        "discountPct": 60,
+        "priceEur": 23.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1817070/"
+      },
+      "psPlus": {
+        "title": "Marvel's Spider-Man Remastered",
+        "tier": "Extra",
+        "note": "Marvel's Spider-Man im PS Plus Extra Spielekatalog"
+      }
+    },
     "mafia the old country": {
       "steam": {
         "title": "Mafia: The Old Country",
         "appId": 1941540,
         "discountPct": 40,
-        "priceEur": 38.99,
-        "normalEur": 64.99,
+        "priceEur": 29.99,
+        "normalEur": 49.99,
         "url": "https://store.steampowered.com/app/1941540/"
+      }
+    },
+    "the witcher": {
+      "steam": {
+        "title": "The Witcher (Enhanced Edition)",
+        "appId": 20900,
+        "discountPct": 85,
+        "priceEur": 1.19,
+        "normalEur": 7.99,
+        "url": "https://store.steampowered.com/app/20900/"
+      }
+    },
+    "the witcher 2 assassins of kings": {
+      "steam": {
+        "title": "The Witcher 2: Assassins of Kings",
+        "appId": 20920,
+        "discountPct": 85,
+        "priceEur": 2.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/20920/"
+      }
+    },
+    "dragon age origins": {
+      "steam": {
+        "title": "Dragon Age: Origins",
+        "appId": 47810,
+        "discountPct": 80,
+        "priceEur": 5.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/47810/"
+      }
+    },
+    "hollow knight silksong": {
+      "steam": {
+        "title": "Hollow Knight: Silksong",
+        "appId": 1030300,
+        "discountPct": 25,
+        "priceEur": 14.62,
+        "normalEur": 19.5,
+        "url": "https://store.steampowered.com/app/1030300/"
+      }
+    },
+    "divinity original sin 2": {
+      "steam": {
+        "title": "Divinity: Original Sin II",
+        "appId": 435150,
+        "discountPct": 75,
+        "priceEur": 11.24,
+        "normalEur": 44.99,
+        "url": "https://store.steampowered.com/app/435150/"
+      }
+    },
+    "divinity original sin": {
+      "steam": {
+        "title": "Divinity: Original Sin (Enhanced Edition)",
+        "appId": 373420,
+        "discountPct": 90,
+        "priceEur": 3.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/373420/"
+      }
+    },
+    "mass effect": {
+      "steam": {
+        "title": "Mass Effect",
+        "appId": 17460,
+        "discountPct": 80,
+        "priceEur": 5.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/17460/"
+      }
+    },
+    "mass effect 3": {
+      "steam": {
+        "title": "Mass Effect 3",
+        "appId": 1238020,
+        "discountPct": 80,
+        "priceEur": 5.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/1238020/"
+      }
+    },
+    "mass effect legendary edition": {
+      "steam": {
+        "title": "Mass Effect Legendary Edition",
+        "appId": 1328670,
+        "discountPct": 90,
+        "priceEur": 5.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1328670/"
+      }
+    },
+    "dragon age inquisition": {
+      "steam": {
+        "title": "Dragon Age: Inquisition",
+        "appId": 1222690,
+        "discountPct": 80,
+        "priceEur": 7.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1222690/"
+      }
+    },
+    "dragon age 2": {
+      "steam": {
+        "title": "Dragon Age II",
+        "appId": 1238040,
+        "discountPct": 80,
+        "priceEur": 5.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/1238040/"
+      }
+    },
+    "star wars knights of the old republic 2": {
+      "steam": {
+        "title": "Star Wars: Knights of the Old Republic II",
+        "appId": 208580,
+        "discountPct": 50,
+        "priceEur": 4.87,
+        "normalEur": 9.75,
+        "url": "https://store.steampowered.com/app/208580/"
+      }
+    },
+    "planescape torment": {
+      "steam": {
+        "title": "Planescape: Torment",
+        "appId": 466300,
+        "discountPct": 80,
+        "priceEur": 3.9,
+        "normalEur": 19.5,
+        "url": "https://store.steampowered.com/app/466300/"
+      }
+    },
+    "neverwinter nights": {
+      "steam": {
+        "title": "Neverwinter Nights: Enhanced Edition",
+        "appId": 704450,
+        "discountPct": 80,
+        "priceEur": 3.9,
+        "normalEur": 19.5,
+        "url": "https://store.steampowered.com/app/704450/"
+      }
+    },
+    "icewind dale": {
+      "steam": {
+        "title": "Icewind Dale: Enhanced Edition",
+        "appId": 321800,
+        "discountPct": 80,
+        "priceEur": 3.9,
+        "normalEur": 19.5,
+        "url": "https://store.steampowered.com/app/321800/"
+      }
+    },
+    "pillars of eternity": {
+      "steam": {
+        "title": "Pillars of Eternity",
+        "appId": 291650,
+        "discountPct": 75,
+        "priceEur": 7.49,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/291650/"
+      }
+    },
+    "pillars of eternity 2 deadfire": {
+      "steam": {
+        "title": "Pillars of Eternity II: Deadfire",
+        "appId": 560130,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/560130/"
+      }
+    },
+    "pathfinder wrath of the righteous": {
+      "steam": {
+        "title": "Pathfinder: Wrath of the Righteous",
+        "appId": 1184370,
+        "discountPct": 80,
+        "priceEur": 3.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/1184370/"
+      }
+    },
+    "pathfinder kingmaker": {
+      "steam": {
+        "title": "Pathfinder: Kingmaker",
+        "appId": 640820,
+        "discountPct": 82,
+        "priceEur": 3.59,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/640820/"
       }
     },
     "warhammer 40 000 rogue trader": {
@@ -1076,6 +4649,26 @@
         "priceEur": 12.49,
         "normalEur": 49.99,
         "url": "https://store.steampowered.com/app/2186680/"
+      }
+    },
+    "diablo 4": {
+      "steam": {
+        "title": "Diablo IV",
+        "appId": 2344520,
+        "discountPct": 40,
+        "priceEur": 29.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/2344520/"
+      }
+    },
+    "grim dawn": {
+      "steam": {
+        "title": "Grim Dawn",
+        "appId": 219990,
+        "discountPct": 90,
+        "priceEur": 2.59,
+        "normalEur": 25.99,
+        "url": "https://store.steampowered.com/app/219990/"
       }
     },
     "titan quest": {
@@ -1096,6 +4689,61 @@
         "priceEur": 2.49,
         "normalEur": 9.99,
         "url": "https://store.steampowered.com/app/12320/"
+      }
+    },
+    "fallout 1997 original": {
+      "steam": {
+        "title": "Fallout (1997)",
+        "appId": 38400,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/38400/"
+      }
+    },
+    "fallout 2": {
+      "steam": {
+        "title": "Fallout 2",
+        "appId": 38410,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/38410/"
+      }
+    },
+    "fallout 3": {
+      "steam": {
+        "title": "Fallout 3",
+        "appId": 22370,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/22370/"
+      }
+    },
+    "fallout 4": {
+      "steam": {
+        "title": "Fallout 4",
+        "appId": 377160,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/377160/"
+      },
+      "psPlus": {
+        "title": "Fallout 4",
+        "tier": "Extra",
+        "note": "Fallout 4 im PS Plus Extra Spielekatalog"
+      }
+    },
+    "starfield": {
+      "steam": {
+        "title": "Starfield",
+        "appId": 1716740,
+        "discountPct": 50,
+        "priceEur": 24.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/1716740/"
       }
     },
     "risen 2 dark waters": {
@@ -1148,6 +4796,96 @@
         "url": "https://store.steampowered.com/app/1297900/"
       }
     },
+    "nier automata": {
+      "steam": {
+        "title": "NieR: Automata",
+        "appId": 524220,
+        "discountPct": 60,
+        "priceEur": 15.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/524220/"
+      }
+    },
+    "like a dragon infinite wealth": {
+      "steam": {
+        "title": "Like a Dragon: Infinite Wealth",
+        "appId": 2072450,
+        "discountPct": 80,
+        "priceEur": 13.99,
+        "normalEur": 69.99,
+        "url": "https://store.steampowered.com/app/2072450/"
+      }
+    },
+    "persona 3 reload": {
+      "steam": {
+        "title": "Persona 3 Reload",
+        "appId": 2161700,
+        "discountPct": 70,
+        "priceEur": 17.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/2161700/"
+      }
+    },
+    "persona 4 golden": {
+      "steam": {
+        "title": "Persona 4 Golden",
+        "appId": 1113000,
+        "discountPct": 50,
+        "priceEur": 9.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/1113000/"
+      }
+    },
+    "dragon quest 11 s streiter des schicksals": {
+      "steam": {
+        "title": "Dragon Quest XI S: Streiter des Schicksals",
+        "appId": 1295510,
+        "discountPct": 50,
+        "priceEur": 19.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1295510/"
+      }
+    },
+    "final fantasy 16": {
+      "steam": {
+        "title": "Final Fantasy XVI",
+        "appId": 2515020,
+        "discountPct": 60,
+        "priceEur": 19.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/2515020/"
+      }
+    },
+    "final fantasy 15": {
+      "steam": {
+        "title": "Final Fantasy XV",
+        "appId": 637650,
+        "discountPct": 70,
+        "priceEur": 10.49,
+        "normalEur": 34.99,
+        "url": "https://store.steampowered.com/app/637650/"
+      }
+    },
+    "final fantasy 12 the zodiac age": {
+      "steam": {
+        "title": "Final Fantasy XII: The Zodiac Age",
+        "appId": 595520,
+        "discountPct": 70,
+        "priceEur": 14.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/595520/"
+      }
+    },
+    "lies of p": {
+      "steam": {
+        "title": "Lies of P",
+        "appId": 1627720,
+        "discountPct": 50,
+        "priceEur": 29.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1627720/"
+      }
+    },
     "lords of the fallen 2023": {
       "steam": {
         "title": "Lords of the Fallen (2023)",
@@ -1156,6 +4894,16 @@
         "priceEur": 9.89,
         "normalEur": 29.99,
         "url": "https://store.steampowered.com/app/1501750/"
+      }
+    },
+    "nioh 2 the": {
+      "steam": {
+        "title": "Nioh 2 – The Complete Edition",
+        "appId": 1325200,
+        "discountPct": 60,
+        "priceEur": 23.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1325200/"
       }
     },
     "monster hunter world": {
@@ -1198,6 +4946,96 @@
         "url": "https://store.steampowered.com/app/48700/"
       }
     },
+    "kenshi": {
+      "steam": {
+        "title": "Kenshi",
+        "appId": 233860,
+        "discountPct": 60,
+        "priceEur": 10.79,
+        "normalEur": 26.99,
+        "url": "https://store.steampowered.com/app/233860/"
+      }
+    },
+    "wasteland 3": {
+      "steam": {
+        "title": "Wasteland 3",
+        "appId": 719040,
+        "discountPct": 70,
+        "priceEur": 10.19,
+        "normalEur": 33.99,
+        "url": "https://store.steampowered.com/app/719040/"
+      }
+    },
+    "fable anniversary": {
+      "steam": {
+        "title": "Fable Anniversary",
+        "appId": 288470,
+        "discountPct": 70,
+        "priceEur": 9.59,
+        "normalEur": 31.99,
+        "url": "https://store.steampowered.com/app/288470/"
+      }
+    },
+    "south park der stab der wahrheit": {
+      "steam": {
+        "title": "South Park: Der Stab der Wahrheit",
+        "appId": 213670,
+        "discountPct": 75,
+        "priceEur": 7.49,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/213670/"
+      }
+    },
+    "age of empires": {
+      "steam": {
+        "title": "Age of Empires: Definitive Edition",
+        "appId": 1017900,
+        "discountPct": 33,
+        "priceEur": 13.39,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/1017900/"
+      }
+    },
+    "age of empires 3": {
+      "steam": {
+        "title": "Age of Empires III: Definitive Edition",
+        "appId": 933110,
+        "discountPct": 20,
+        "priceEur": 27.99,
+        "normalEur": 34.99,
+        "url": "https://store.steampowered.com/app/933110/"
+      }
+    },
+    "age of empires 4": {
+      "steam": {
+        "title": "Age of Empires IV",
+        "appId": 1466860,
+        "discountPct": 65,
+        "priceEur": 13.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1466860/"
+      }
+    },
+    "age of mythology retold": {
+      "steam": {
+        "title": "Age of Mythology: Retold",
+        "appId": 1934680,
+        "discountPct": 50,
+        "priceEur": 14.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/1934680/"
+      }
+    },
+    "rise of nations": {
+      "steam": {
+        "title": "Rise of Nations: Extended Edition",
+        "appId": 287450,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/287450/"
+      }
+    },
     "cossacks european wars": {
       "steam": {
         "title": "Cossacks: European Wars",
@@ -1206,6 +5044,36 @@
         "priceEur": 1.24,
         "normalEur": 4.99,
         "url": "https://store.steampowered.com/app/4880/"
+      }
+    },
+    "company of heroes": {
+      "steam": {
+        "title": "Company of Heroes",
+        "appId": 228200,
+        "discountPct": 80,
+        "priceEur": 6.59,
+        "normalEur": 32.99,
+        "url": "https://store.steampowered.com/app/228200/"
+      }
+    },
+    "company of heroes 2": {
+      "steam": {
+        "title": "Company of Heroes 2",
+        "appId": 231430,
+        "discountPct": 75,
+        "priceEur": 4.62,
+        "normalEur": 18.49,
+        "url": "https://store.steampowered.com/app/231430/"
+      }
+    },
+    "company of heroes 3": {
+      "steam": {
+        "title": "Company of Heroes 3",
+        "appId": 1677280,
+        "discountPct": 67,
+        "priceEur": 18.14,
+        "normalEur": 54.99,
+        "url": "https://store.steampowered.com/app/1677280/"
       }
     },
     "warhammer 40 000 dawn of war": {
@@ -1228,6 +5096,36 @@
         "url": "https://store.steampowered.com/app/15620/"
       }
     },
+    "supreme commander forged alliance": {
+      "steam": {
+        "title": "Supreme Commander: Forged Alliance",
+        "appId": 9420,
+        "discountPct": 80,
+        "priceEur": 1.99,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/9420/"
+      }
+    },
+    "homeworld remastered collection": {
+      "steam": {
+        "title": "Homeworld Remastered Collection",
+        "appId": 244160,
+        "discountPct": 85,
+        "priceEur": 4.79,
+        "normalEur": 31.99,
+        "url": "https://store.steampowered.com/app/244160/"
+      }
+    },
+    "frostpunk": {
+      "steam": {
+        "title": "Frostpunk",
+        "appId": 323190,
+        "discountPct": 90,
+        "priceEur": 2.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/323190/"
+      }
+    },
     "frostpunk 2": {
       "steam": {
         "title": "Frostpunk 2",
@@ -1236,6 +5134,46 @@
         "priceEur": 20.24,
         "normalEur": 44.99,
         "url": "https://store.steampowered.com/app/1601580/"
+      }
+    },
+    "against the storm": {
+      "steam": {
+        "title": "Against the Storm",
+        "appId": 1336490,
+        "discountPct": 90,
+        "priceEur": 2.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/1336490/"
+      }
+    },
+    "they are billions": {
+      "steam": {
+        "title": "They Are Billions",
+        "appId": 644930,
+        "discountPct": 25,
+        "priceEur": 22.49,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/644930/"
+      }
+    },
+    "banished": {
+      "steam": {
+        "title": "Banished",
+        "appId": 242920,
+        "discountPct": 66,
+        "priceEur": 6.45,
+        "normalEur": 18.99,
+        "url": "https://store.steampowered.com/app/242920/"
+      }
+    },
+    "workers & resources soviet republic": {
+      "steam": {
+        "title": "Workers & Resources: Soviet Republic",
+        "appId": 784150,
+        "discountPct": 75,
+        "priceEur": 9.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/784150/"
       }
     },
     "satisfactory": {
@@ -1258,6 +5196,16 @@
         "url": "https://store.steampowered.com/app/1366540/"
       }
     },
+    "tropico 4": {
+      "steam": {
+        "title": "Tropico 4",
+        "appId": 57690,
+        "discountPct": 70,
+        "priceEur": 4.49,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/57690/"
+      }
+    },
     "tropico 6": {
       "steam": {
         "title": "Tropico 6",
@@ -1268,6 +5216,26 @@
         "url": "https://store.steampowered.com/app/492720/"
       }
     },
+    "patrizier 2 gold": {
+      "steam": {
+        "title": "Patrizier II: Gold",
+        "appId": 33570,
+        "discountPct": 50,
+        "priceEur": 2.49,
+        "normalEur": 4.99,
+        "url": "https://store.steampowered.com/app/33570/"
+      }
+    },
+    "port royale 2": {
+      "steam": {
+        "title": "Port Royale 2",
+        "appId": 12470,
+        "discountPct": 60,
+        "priceEur": 2.35,
+        "normalEur": 5.89,
+        "url": "https://store.steampowered.com/app/12470/"
+      }
+    },
     "die gilde europa 1400 the guild": {
       "steam": {
         "title": "Die Gilde (Europa 1400: The Guild)",
@@ -1276,6 +5244,26 @@
         "priceEur": 2.49,
         "normalEur": 9.99,
         "url": "https://store.steampowered.com/app/39520/"
+      }
+    },
+    "rollercoaster tycoon deluxe": {
+      "steam": {
+        "title": "RollerCoaster Tycoon Deluxe",
+        "appId": 285310,
+        "discountPct": 75,
+        "priceEur": 1.49,
+        "normalEur": 5.99,
+        "url": "https://store.steampowered.com/app/285310/"
+      }
+    },
+    "rollercoaster tycoon 2": {
+      "steam": {
+        "title": "RollerCoaster Tycoon 2",
+        "appId": 285330,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/285330/"
       }
     },
     "planet coaster": {
@@ -1298,6 +5286,146 @@
         "url": "https://store.steampowered.com/app/703080/"
       }
     },
+    "transport fever 2": {
+      "steam": {
+        "title": "Transport Fever 2",
+        "appId": 1066780,
+        "discountPct": 80,
+        "priceEur": 7.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1066780/"
+      }
+    },
+    "stronghold hd": {
+      "steam": {
+        "title": "Stronghold HD",
+        "appId": 40950,
+        "discountPct": 80,
+        "priceEur": 0.79,
+        "normalEur": 3.99,
+        "url": "https://store.steampowered.com/app/40950/"
+      }
+    },
+    "total war shogun 2": {
+      "steam": {
+        "title": "Total War: Shogun 2",
+        "appId": 201270,
+        "discountPct": 50,
+        "priceEur": 14.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/201270/"
+      }
+    },
+    "total war warhammer 3": {
+      "steam": {
+        "title": "Total War: Warhammer III",
+        "appId": 1142710,
+        "discountPct": 90,
+        "priceEur": 5.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1142710/"
+      }
+    },
+    "total war warhammer 2": {
+      "steam": {
+        "title": "Total War: Warhammer II",
+        "appId": 594570,
+        "discountPct": 75,
+        "priceEur": 14.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/594570/"
+      }
+    },
+    "total war three kingdoms": {
+      "steam": {
+        "title": "Total War: Three Kingdoms",
+        "appId": 779340,
+        "discountPct": 70,
+        "priceEur": 11.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/779340/"
+      }
+    },
+    "empire total war": {
+      "steam": {
+        "title": "Empire: Total War",
+        "appId": 10500,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/10500/"
+      }
+    },
+    "victoria 2": {
+      "steam": {
+        "title": "Victoria II",
+        "appId": 42960,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/42960/"
+      }
+    },
+    "imperator rome": {
+      "steam": {
+        "title": "Imperator: Rome",
+        "appId": 859580,
+        "discountPct": 75,
+        "priceEur": 9.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/859580/"
+      }
+    },
+    "sid meier s civilization 5": {
+      "steam": {
+        "title": "Sid Meier's Civilization V",
+        "appId": 8930,
+        "discountPct": 90,
+        "priceEur": 2.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/8930/"
+      }
+    },
+    "sid meier s civilization 7": {
+      "steam": {
+        "title": "Sid Meier's Civilization VII",
+        "appId": 1295660,
+        "discountPct": 50,
+        "priceEur": 34.99,
+        "normalEur": 69.99,
+        "url": "https://store.steampowered.com/app/1295660/"
+      }
+    },
+    "age of wonders 4": {
+      "steam": {
+        "title": "Age of Wonders 4",
+        "appId": 1669000,
+        "discountPct": 60,
+        "priceEur": 19.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/1669000/"
+      }
+    },
+    "heroes of might and magic 3": {
+      "steam": {
+        "title": "Heroes of Might and Magic III",
+        "appId": 297000,
+        "discountPct": 75,
+        "priceEur": 3.74,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/297000/"
+      }
+    },
+    "heroes of might and magic 5": {
+      "steam": {
+        "title": "Heroes of Might and Magic V",
+        "appId": 15170,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/15170/"
+      }
+    },
     "jagged alliance 2": {
       "steam": {
         "title": "Jagged Alliance 2",
@@ -1318,6 +5446,16 @@
         "url": "https://store.steampowered.com/app/1084160/"
       }
     },
+    "shadow tactics blades of the shogun": {
+      "steam": {
+        "title": "Shadow Tactics: Blades of the Shogun",
+        "appId": 418240,
+        "discountPct": 90,
+        "priceEur": 3.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/418240/"
+      }
+    },
     "desperados 3": {
       "steam": {
         "title": "Desperados III",
@@ -1326,6 +5464,56 @@
         "priceEur": 9.99,
         "normalEur": 39.99,
         "url": "https://store.steampowered.com/app/610370/"
+      }
+    },
+    "xcom enemy unknown": {
+      "steam": {
+        "title": "XCOM: Enemy Unknown",
+        "appId": 200510,
+        "discountPct": 60,
+        "priceEur": 5.99,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/200510/"
+      }
+    },
+    "into the breach": {
+      "steam": {
+        "title": "Into the Breach",
+        "appId": 590380,
+        "discountPct": 69,
+        "priceEur": 4.64,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/590380/"
+      }
+    },
+    "ftl faster than light": {
+      "steam": {
+        "title": "FTL: Faster Than Light",
+        "appId": 212680,
+        "discountPct": 69,
+        "priceEur": 3.09,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/212680/"
+      }
+    },
+    "darkest dungeon": {
+      "steam": {
+        "title": "Darkest Dungeon",
+        "appId": 262060,
+        "discountPct": 85,
+        "priceEur": 3.44,
+        "normalEur": 22.99,
+        "url": "https://store.steampowered.com/app/262060/"
+      }
+    },
+    "grand theft auto 4": {
+      "steam": {
+        "title": "Grand Theft Auto IV",
+        "appId": 12210,
+        "discountPct": 70,
+        "priceEur": 5.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/12210/"
       }
     },
     "l a noire": {
@@ -1348,6 +5536,61 @@
         "url": "https://store.steampowered.com/app/12200/"
       }
     },
+    "max payne 2 the fall of max payne": {
+      "steam": {
+        "title": "Max Payne 2: The Fall of Max Payne",
+        "appId": 12150,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/12150/"
+      }
+    },
+    "max payne 3": {
+      "steam": {
+        "title": "Max Payne 3",
+        "appId": 204100,
+        "discountPct": 70,
+        "priceEur": 5.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/204100/"
+      }
+    },
+    "mafia 2": {
+      "steam": {
+        "title": "Mafia II",
+        "appId": 50130,
+        "discountPct": 80,
+        "priceEur": 5.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/50130/"
+      }
+    },
+    "mafia": {
+      "steam": {
+        "title": "Mafia: Definitive Edition",
+        "appId": 1030840,
+        "discountPct": 85,
+        "priceEur": 5.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1030840/"
+      }
+    },
+    "days gone": {
+      "steam": {
+        "title": "Days Gone",
+        "appId": 1259420,
+        "discountPct": 67,
+        "priceEur": 13.19,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1259420/"
+      },
+      "psPlus": {
+        "title": "Days Gone",
+        "tier": "Extra",
+        "note": "Days Gone im PS Plus Extra Spielekatalog"
+      }
+    },
     "dying light 2 stay human": {
       "steam": {
         "title": "Dying Light 2 Stay Human",
@@ -1356,6 +5599,36 @@
         "priceEur": 5.99,
         "normalEur": 59.99,
         "url": "https://store.steampowered.com/app/534380/"
+      }
+    },
+    "far cry 3": {
+      "steam": {
+        "title": "Far Cry 3",
+        "appId": 220240,
+        "discountPct": 80,
+        "priceEur": 3.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/220240/"
+      }
+    },
+    "far cry 4": {
+      "steam": {
+        "title": "Far Cry 4",
+        "appId": 298110,
+        "discountPct": 80,
+        "priceEur": 5.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/298110/"
+      }
+    },
+    "far cry 5": {
+      "steam": {
+        "title": "Far Cry 5",
+        "appId": 552520,
+        "discountPct": 85,
+        "priceEur": 8.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/552520/"
       }
     },
     "assassin s creed 2": {
@@ -1433,6 +5706,76 @@
         "url": "https://store.steampowered.com/app/3159330/"
       }
     },
+    "batman arkham asylum": {
+      "steam": {
+        "title": "Batman: Arkham Asylum",
+        "appId": 35140,
+        "discountPct": 85,
+        "priceEur": 2.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/35140/"
+      }
+    },
+    "batman arkham knight": {
+      "steam": {
+        "title": "Batman: Arkham Knight",
+        "appId": 208650,
+        "discountPct": 80,
+        "priceEur": 3.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/208650/"
+      }
+    },
+    "mittelerde mordors schatten": {
+      "steam": {
+        "title": "Mittelerde: Mordors Schatten",
+        "appId": 241930,
+        "discountPct": 80,
+        "priceEur": 3.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/241930/"
+      }
+    },
+    "mittelerde schatten des krieges": {
+      "steam": {
+        "title": "Mittelerde: Schatten des Krieges",
+        "appId": 356190,
+        "discountPct": 90,
+        "priceEur": 3.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/356190/"
+      }
+    },
+    "marvel s spider man miles morales": {
+      "steam": {
+        "title": "Marvel's Spider-Man: Miles Morales",
+        "appId": 1817190,
+        "discountPct": 60,
+        "priceEur": 19.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/1817190/"
+      },
+      "psPlus": {
+        "title": "Marvel's Spider-Man: Miles Morales",
+        "tier": "Extra",
+        "note": "Marvel's Spider-Man: Miles Morales im PS Plus Extra Katalog"
+      }
+    },
+    "marvel s guardians of the galaxy": {
+      "steam": {
+        "title": "Marvel's Guardians of the Galaxy",
+        "appId": 1088850,
+        "discountPct": 85,
+        "priceEur": 8.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1088850/"
+      },
+      "psPlus": {
+        "title": "Marvel's Guardians of the Galaxy",
+        "tier": "Extra",
+        "note": "Marvel's Guardians of the Galaxy im PS Plus Extra Katalog"
+      }
+    },
     "tomb raider 1996 original": {
       "steam": {
         "title": "Tomb Raider (1996)",
@@ -1443,22 +5786,142 @@
         "url": "https://store.steampowered.com/app/2478970/"
       }
     },
+    "tomb raider 2013": {
+      "steam": {
+        "title": "Tomb Raider (2013)",
+        "appId": 203160,
+        "discountPct": 90,
+        "priceEur": 1.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/203160/"
+      }
+    },
+    "rise of the tomb raider": {
+      "steam": {
+        "title": "Rise of the Tomb Raider",
+        "appId": 391220,
+        "discountPct": 90,
+        "priceEur": 2.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/391220/"
+      }
+    },
+    "prince of persia the sands of time": {
+      "steam": {
+        "title": "Prince of Persia: The Sands of Time",
+        "appId": 13600,
+        "discountPct": 80,
+        "priceEur": 1.99,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/13600/"
+      }
+    },
     "prince of persia the lost crown": {
       "steam": {
         "title": "Prince of Persia: The Lost Crown",
         "appId": 2751000,
-        "discountPct": 60,
-        "priceEur": 11.99,
+        "discountPct": 80,
+        "priceEur": 5.99,
         "normalEur": 29.99,
         "url": "https://store.steampowered.com/app/2751000/"
+      }
+    },
+    "metal gear solid 5 the phantom pain": {
+      "steam": {
+        "title": "Metal Gear Solid V: The Phantom Pain",
+        "appId": 287700,
+        "discountPct": 40,
+        "priceEur": 17.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/287700/"
+      }
+    },
+    "hitman world of assassination hitman 3": {
+      "steam": {
+        "title": "Hitman: World of Assassination (Hitman 3)",
+        "appId": 1659040,
+        "discountPct": 90,
+        "priceEur": 2.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/1659040/"
+      }
+    },
+    "hitman blood money": {
+      "steam": {
+        "title": "Hitman: Blood Money",
+        "appId": 6860,
+        "discountPct": 90,
+        "priceEur": 0.97,
+        "normalEur": 9.75,
+        "url": "https://store.steampowered.com/app/6860/"
+      }
+    },
+    "tom clancy s splinter cell chaos theory": {
+      "steam": {
+        "title": "Tom Clancy's Splinter Cell: Chaos Theory",
+        "appId": 13570,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/13570/"
+      }
+    },
+    "dishonored die maske des zorns": {
+      "steam": {
+        "title": "Dishonored: Die Maske des Zorns",
+        "appId": 205100,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/205100/"
+      }
+    },
+    "dishonored 2 das vermachtnis der maske": {
+      "steam": {
+        "title": "Dishonored 2: Das Vermächtnis der Maske",
+        "appId": 403640,
+        "discountPct": 80,
+        "priceEur": 5.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/403640/"
+      }
+    },
+    "prey 2017": {
+      "steam": {
+        "title": "Prey (2017)",
+        "appId": 480490,
+        "discountPct": 80,
+        "priceEur": 5.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/480490/"
+      }
+    },
+    "deus ex human revolution": {
+      "steam": {
+        "title": "Deus Ex: Human Revolution",
+        "appId": 238010,
+        "discountPct": 90,
+        "priceEur": 1.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/238010/"
+      }
+    },
+    "deus ex mankind divided": {
+      "steam": {
+        "title": "Deus Ex: Mankind Divided",
+        "appId": 337000,
+        "discountPct": 90,
+        "priceEur": 2.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/337000/"
       }
     },
     "control": {
       "steam": {
         "title": "Control: Ultimate Edition",
         "appId": 870780,
-        "discountPct": 85,
-        "priceEur": 5.99,
+        "discountPct": 90,
+        "priceEur": 3.99,
         "normalEur": 39.99,
         "url": "https://store.steampowered.com/app/870780/"
       },
@@ -1466,6 +5929,66 @@
         "title": "Control: Ultimate Edition",
         "tier": "Extra",
         "note": "Control: Ultimate Edition im PS Plus Extra Katalog"
+      }
+    },
+    "devil may cry 5": {
+      "steam": {
+        "title": "Devil May Cry 5",
+        "appId": 601150,
+        "discountPct": 75,
+        "priceEur": 7.49,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/601150/"
+      }
+    },
+    "stellar blade": {
+      "steam": {
+        "title": "Stellar Blade",
+        "appId": 3489700,
+        "discountPct": 33,
+        "priceEur": 46.89,
+        "normalEur": 69.99,
+        "url": "https://store.steampowered.com/app/3489700/"
+      }
+    },
+    "rise of the ronin": {
+      "steam": {
+        "title": "Rise of the Ronin",
+        "appId": 1340990,
+        "discountPct": 50,
+        "priceEur": 24.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/1340990/"
+      }
+    },
+    "no man s sky": {
+      "steam": {
+        "title": "No Man's Sky",
+        "appId": 275850,
+        "discountPct": 60,
+        "priceEur": 23.59,
+        "normalEur": 58.99,
+        "url": "https://store.steampowered.com/app/275850/"
+      }
+    },
+    "terraria": {
+      "steam": {
+        "title": "Terraria",
+        "appId": 105600,
+        "discountPct": 50,
+        "priceEur": 4.87,
+        "normalEur": 9.75,
+        "url": "https://store.steampowered.com/app/105600/"
+      }
+    },
+    "5 rising": {
+      "steam": {
+        "title": "V Rising",
+        "appId": 1604030,
+        "discountPct": 60,
+        "priceEur": 13.99,
+        "normalEur": 34.99,
+        "url": "https://store.steampowered.com/app/1604030/"
       }
     },
     "palworld": {
@@ -1476,6 +5999,116 @@
         "priceEur": 20.29,
         "normalEur": 28.99,
         "url": "https://store.steampowered.com/app/1623730/"
+      }
+    },
+    "grounded": {
+      "steam": {
+        "title": "Grounded",
+        "appId": 962130,
+        "discountPct": 60,
+        "priceEur": 15.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/962130/"
+      }
+    },
+    "doom 1993 original": {
+      "steam": {
+        "title": "DOOM (1993)",
+        "appId": 2280,
+        "discountPct": 60,
+        "priceEur": 3.99,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/2280/"
+      }
+    },
+    "doom 2016": {
+      "steam": {
+        "title": "DOOM (2016)",
+        "appId": 379720,
+        "discountPct": 80,
+        "priceEur": 3.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/379720/"
+      },
+      "psPlus": {
+        "title": "DOOM (2016)",
+        "tier": "Extra",
+        "note": "DOOM (2016) im PS Plus Extra Spielekatalog"
+      }
+    },
+    "doom eternal": {
+      "steam": {
+        "title": "DOOM Eternal",
+        "appId": 782330,
+        "discountPct": 67,
+        "priceEur": 9.89,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/782330/"
+      },
+      "psPlus": {
+        "title": "DOOM Eternal",
+        "tier": "Extra",
+        "note": "DOOM Eternal im PS Plus Extra Spielekatalog"
+      }
+    },
+    "doom 3": {
+      "steam": {
+        "title": "DOOM 3",
+        "appId": 208200,
+        "discountPct": 60,
+        "priceEur": 3.99,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/208200/"
+      }
+    },
+    "wolfenstein the new order": {
+      "steam": {
+        "title": "Wolfenstein: The New Order",
+        "appId": 201810,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/201810/"
+      }
+    },
+    "wolfenstein 2 the new colossus": {
+      "steam": {
+        "title": "Wolfenstein II: The New Colossus",
+        "appId": 612880,
+        "discountPct": 92,
+        "priceEur": 4.79,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/612880/"
+      }
+    },
+    "return to castle wolfenstein": {
+      "steam": {
+        "title": "Return to Castle Wolfenstein",
+        "appId": 9010,
+        "discountPct": 60,
+        "priceEur": 1.99,
+        "normalEur": 4.99,
+        "url": "https://store.steampowered.com/app/9010/"
+      }
+    },
+    "quake": {
+      "steam": {
+        "title": "Quake",
+        "appId": 2310,
+        "discountPct": 60,
+        "priceEur": 3.99,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/2310/"
+      }
+    },
+    "quake 2": {
+      "steam": {
+        "title": "Quake II",
+        "appId": 2320,
+        "discountPct": 60,
+        "priceEur": 3.99,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/2320/"
       }
     },
     "bioshock infinite": {
@@ -1498,14 +6131,214 @@
         "url": "https://store.steampowered.com/app/8850/"
       }
     },
+    "metro exodus": {
+      "steam": {
+        "title": "Metro Exodus",
+        "appId": 412020,
+        "discountPct": 90,
+        "priceEur": 2.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/412020/"
+      }
+    },
+    "metro 2033 redux": {
+      "steam": {
+        "title": "Metro 2033 Redux",
+        "appId": 286690,
+        "discountPct": 90,
+        "priceEur": 1.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/286690/"
+      }
+    },
+    "metro last light redux": {
+      "steam": {
+        "title": "Metro: Last Light Redux",
+        "appId": 287390,
+        "discountPct": 90,
+        "priceEur": 1.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/287390/"
+      }
+    },
+    "left 4 dead 2": {
+      "steam": {
+        "title": "Left 4 Dead 2",
+        "appId": 550,
+        "discountPct": 80,
+        "priceEur": 1.93,
+        "normalEur": 9.69,
+        "url": "https://store.steampowered.com/app/550/"
+      }
+    },
+    "counter strike 1 6": {
+      "steam": {
+        "title": "Counter-Strike 1.6",
+        "appId": 10,
+        "discountPct": 80,
+        "priceEur": 1.93,
+        "normalEur": 9.69,
+        "url": "https://store.steampowered.com/app/10/"
+      }
+    },
+    "half life alyx": {
+      "steam": {
+        "title": "Half-Life: Alyx",
+        "appId": 546560,
+        "discountPct": 75,
+        "priceEur": 14.49,
+        "normalEur": 57.99,
+        "url": "https://store.steampowered.com/app/546560/"
+      }
+    },
+    "black mesa": {
+      "steam": {
+        "title": "Black Mesa",
+        "appId": 362890,
+        "discountPct": 85,
+        "priceEur": 2.92,
+        "normalEur": 19.5,
+        "url": "https://store.steampowered.com/app/362890/"
+      }
+    },
+    "titanfall 2": {
+      "steam": {
+        "title": "Titanfall 2",
+        "appId": 1237970,
+        "discountPct": 85,
+        "priceEur": 4.49,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/1237970/"
+      }
+    },
+    "halo reach": {
+      "steam": {
+        "title": "Halo: Reach",
+        "appId": 1064220,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/1064220/"
+      }
+    },
+    "halo 2": {
+      "steam": {
+        "title": "Halo 2",
+        "appId": 1064270,
+        "discountPct": 75,
+        "priceEur": 2.49,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/1064270/"
+      }
+    },
+    "battlefield 3": {
+      "steam": {
+        "title": "Battlefield 3",
+        "appId": 1238820,
+        "discountPct": 95,
+        "priceEur": 1.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1238820/"
+      }
+    },
+    "battlefield 1": {
+      "steam": {
+        "title": "Battlefield 1",
+        "appId": 1238840,
+        "discountPct": 95,
+        "priceEur": 1.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1238840/"
+      }
+    },
+    "call of duty 4 modern warfare 2007": {
+      "steam": {
+        "title": "Call of Duty 4: Modern Warfare (2007)",
+        "appId": 7940,
+        "discountPct": 50,
+        "priceEur": 9.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/7940/"
+      }
+    },
+    "call of duty modern warfare 2 2009": {
+      "steam": {
+        "title": "Call of Duty: Modern Warfare 2 (2009)",
+        "appId": 10180,
+        "discountPct": 25,
+        "priceEur": 14.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/10180/"
+      }
+    },
+    "call of duty black ops": {
+      "steam": {
+        "title": "Call of Duty: Black Ops",
+        "appId": 42700,
+        "discountPct": 50,
+        "priceEur": 19.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/42700/"
+      }
+    },
+    "call of duty 2": {
+      "steam": {
+        "title": "Call of Duty 2",
+        "appId": 2630,
+        "discountPct": 50,
+        "priceEur": 9.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/2630/"
+      }
+    },
+    "hunt showdown 1896": {
+      "steam": {
+        "title": "Hunt: Showdown 1896",
+        "appId": 594650,
+        "discountPct": 65,
+        "priceEur": 13.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/594650/"
+      }
+    },
     "hell let loose": {
       "steam": {
         "title": "Hell Let Loose",
         "appId": 686810,
         "discountPct": 80,
-        "priceEur": 13.99,
-        "normalEur": 69.99,
+        "priceEur": 9.99,
+        "normalEur": 49.99,
         "url": "https://store.steampowered.com/app/686810/"
+      }
+    },
+    "star wars battlefront 2 2005 original": {
+      "steam": {
+        "title": "Star Wars: Battlefront II (2005)",
+        "appId": 6060,
+        "discountPct": 55,
+        "priceEur": 4.38,
+        "normalEur": 9.75,
+        "url": "https://store.steampowered.com/app/6060/"
+      }
+    },
+    "star wars republic commando": {
+      "steam": {
+        "title": "Star Wars: Republic Commando",
+        "appId": 6000,
+        "discountPct": 70,
+        "priceEur": 2.92,
+        "normalEur": 9.75,
+        "url": "https://store.steampowered.com/app/6000/"
+      }
+    },
+    "ultrakill": {
+      "steam": {
+        "title": "ULTRAKILL",
+        "appId": 1229490,
+        "discountPct": 25,
+        "priceEur": 16.11,
+        "normalEur": 21.49,
+        "url": "https://store.steampowered.com/app/1229490/"
       }
     },
     "system shock remake": {
@@ -1538,6 +6371,121 @@
         "url": "https://store.steampowered.com/app/339340/"
       }
     },
+    "dead space remake": {
+      "steam": {
+        "title": "Dead Space (Remake)",
+        "appId": 1693980,
+        "discountPct": 90,
+        "priceEur": 5.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/1693980/"
+      },
+      "psPlus": {
+        "title": "Dead Space (Remake)",
+        "tier": "Extra",
+        "note": "Dead Space Remake (PS5) im PS Plus / EA Play Angebot"
+      }
+    },
+    "dead space 2": {
+      "steam": {
+        "title": "Dead Space 2",
+        "appId": 47780,
+        "discountPct": 80,
+        "priceEur": 3.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/47780/"
+      }
+    },
+    "alien isolation": {
+      "steam": {
+        "title": "Alien: Isolation",
+        "appId": 214490,
+        "discountPct": 70,
+        "priceEur": 11.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/214490/"
+      }
+    },
+    "outlast": {
+      "steam": {
+        "title": "Outlast",
+        "appId": 238320,
+        "discountPct": 90,
+        "priceEur": 1.47,
+        "normalEur": 14.79,
+        "url": "https://store.steampowered.com/app/238320/"
+      }
+    },
+    "amnesia the dark descent": {
+      "steam": {
+        "title": "Amnesia: The Dark Descent",
+        "appId": 57300,
+        "discountPct": 80,
+        "priceEur": 3.9,
+        "normalEur": 19.5,
+        "url": "https://store.steampowered.com/app/57300/"
+      }
+    },
+    "soma": {
+      "steam": {
+        "title": "SOMA",
+        "appId": 282140,
+        "discountPct": 80,
+        "priceEur": 5.79,
+        "normalEur": 28.99,
+        "url": "https://store.steampowered.com/app/282140/"
+      }
+    },
+    "the evil within": {
+      "steam": {
+        "title": "The Evil Within",
+        "appId": 268050,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/268050/"
+      }
+    },
+    "the evil within 2": {
+      "steam": {
+        "title": "The Evil Within 2",
+        "appId": 601430,
+        "discountPct": 80,
+        "priceEur": 5.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/601430/"
+      }
+    },
+    "until dawn": {
+      "steam": {
+        "title": "Until Dawn",
+        "appId": 2172010,
+        "discountPct": 50,
+        "priceEur": 34.99,
+        "normalEur": 69.99,
+        "url": "https://store.steampowered.com/app/2172010/"
+      }
+    },
+    "signalis": {
+      "steam": {
+        "title": "SIGNALIS",
+        "appId": 1262350,
+        "discountPct": 30,
+        "priceEur": 13.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/1262350/"
+      }
+    },
+    "phasmophobia": {
+      "steam": {
+        "title": "Phasmophobia",
+        "appId": 739630,
+        "discountPct": 30,
+        "priceEur": 13.29,
+        "normalEur": 18.99,
+        "url": "https://store.steampowered.com/app/739630/"
+      }
+    },
     "little nightmares 2": {
       "steam": {
         "title": "Little Nightmares II",
@@ -1546,6 +6494,196 @@
         "priceEur": 9.89,
         "normalEur": 29.99,
         "url": "https://store.steampowered.com/app/860510/"
+      }
+    },
+    "grim fandango remastered": {
+      "steam": {
+        "title": "Grim Fandango Remastered",
+        "appId": 316790,
+        "discountPct": 75,
+        "priceEur": 3.74,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/316790/"
+      }
+    },
+    "full throttle remastered vollgas": {
+      "steam": {
+        "title": "Full Throttle Remastered (Vollgas)",
+        "appId": 228360,
+        "discountPct": 75,
+        "priceEur": 3.74,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/228360/"
+      }
+    },
+    "sam & max hit the road": {
+      "steam": {
+        "title": "Sam & Max Hit the Road",
+        "appId": 355170,
+        "discountPct": 60,
+        "priceEur": 2.35,
+        "normalEur": 5.89,
+        "url": "https://store.steampowered.com/app/355170/"
+      }
+    },
+    "deponia": {
+      "steam": {
+        "title": "Deponia",
+        "appId": 214340,
+        "discountPct": 90,
+        "priceEur": 0.99,
+        "normalEur": 9.99,
+        "url": "https://store.steampowered.com/app/214340/"
+      }
+    },
+    "edna bricht aus": {
+      "steam": {
+        "title": "Edna Bricht Aus",
+        "appId": 959000,
+        "discountPct": 90,
+        "priceEur": 1.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/959000/"
+      }
+    },
+    "syberia": {
+      "steam": {
+        "title": "Syberia",
+        "appId": 46500,
+        "discountPct": 80,
+        "priceEur": 2.59,
+        "normalEur": 12.99,
+        "url": "https://store.steampowered.com/app/46500/"
+      }
+    },
+    "return of the obra dinn": {
+      "steam": {
+        "title": "Return of the Obra Dinn",
+        "appId": 653530,
+        "discountPct": 33,
+        "priceEur": 13.06,
+        "normalEur": 19.5,
+        "url": "https://store.steampowered.com/app/653530/"
+      }
+    },
+    "what remains of edith finch": {
+      "steam": {
+        "title": "What Remains of Edith Finch",
+        "appId": 501300,
+        "discountPct": 75,
+        "priceEur": 4.62,
+        "normalEur": 18.49,
+        "url": "https://store.steampowered.com/app/501300/"
+      }
+    },
+    "the walking dead season one telltale": {
+      "steam": {
+        "title": "The Walking Dead: Season One (Telltale)",
+        "appId": 207610,
+        "discountPct": 90,
+        "priceEur": 1.47,
+        "normalEur": 14.79,
+        "url": "https://store.steampowered.com/app/207610/"
+      }
+    },
+    "heavy rain": {
+      "steam": {
+        "title": "Heavy Rain",
+        "appId": 960910,
+        "discountPct": 95,
+        "priceEur": 0.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/960910/"
+      }
+    },
+    "pentiment": {
+      "steam": {
+        "title": "Pentiment",
+        "appId": 1205520,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/1205520/"
+      }
+    },
+    "portal": {
+      "steam": {
+        "title": "Portal",
+        "appId": 400,
+        "discountPct": 80,
+        "priceEur": 1.93,
+        "normalEur": 9.69,
+        "url": "https://store.steampowered.com/app/400/"
+      }
+    },
+    "the talos principle 2": {
+      "steam": {
+        "title": "The Talos Principle 2",
+        "appId": 835960,
+        "discountPct": 75,
+        "priceEur": 9.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/835960/"
+      }
+    },
+    "it takes two": {
+      "steam": {
+        "title": "It Takes Two",
+        "appId": 1426210,
+        "discountPct": 80,
+        "priceEur": 7.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/1426210/"
+      }
+    },
+    "split fiction": {
+      "steam": {
+        "title": "Split Fiction",
+        "appId": 2001120,
+        "discountPct": 40,
+        "priceEur": 29.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/2001120/"
+      }
+    },
+    "a way out": {
+      "steam": {
+        "title": "A Way Out",
+        "appId": 1222700,
+        "discountPct": 90,
+        "priceEur": 2.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/1222700/"
+      }
+    },
+    "cuphead": {
+      "steam": {
+        "title": "Cuphead",
+        "appId": 268910,
+        "discountPct": 30,
+        "priceEur": 13.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/268910/"
+      }
+    },
+    "celeste": {
+      "steam": {
+        "title": "Celeste",
+        "appId": 504230,
+        "discountPct": 75,
+        "priceEur": 4.74,
+        "normalEur": 18.99,
+        "url": "https://store.steampowered.com/app/504230/"
+      }
+    },
+    "ori and the blind forest": {
+      "steam": {
+        "title": "Ori and the Blind Forest",
+        "appId": 387290,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/387290/"
       }
     },
     "blasphemous": {
@@ -1563,9 +6701,64 @@
         "title": "Blasphemous 2",
         "appId": 2114740,
         "discountPct": 75,
-        "priceEur": 9.49,
-        "normalEur": 37.99,
+        "priceEur": 7.49,
+        "normalEur": 29.99,
         "url": "https://store.steampowered.com/app/2114740/"
+      }
+    },
+    "nine sols": {
+      "steam": {
+        "title": "Nine Sols",
+        "appId": 1809540,
+        "discountPct": 50,
+        "priceEur": 14.49,
+        "normalEur": 28.99,
+        "url": "https://store.steampowered.com/app/1809540/"
+      }
+    },
+    "shovel knight treasure trove": {
+      "steam": {
+        "title": "Shovel Knight: Treasure Trove",
+        "appId": 250760,
+        "discountPct": 30,
+        "priceEur": 27.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/250760/"
+      }
+    },
+    "limbo": {
+      "steam": {
+        "title": "LIMBO",
+        "appId": 48000,
+        "discountPct": 90,
+        "priceEur": 1.14,
+        "normalEur": 11.49,
+        "url": "https://store.steampowered.com/app/48000/"
+      }
+    },
+    "inside": {
+      "steam": {
+        "title": "INSIDE",
+        "appId": 304430,
+        "discountPct": 90,
+        "priceEur": 2.29,
+        "normalEur": 22.99,
+        "url": "https://store.steampowered.com/app/304430/"
+      }
+    },
+    "dave the diver": {
+      "steam": {
+        "title": "Dave the Diver",
+        "appId": 1868140,
+        "discountPct": 50,
+        "priceEur": 9.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/1868140/"
+      },
+      "psPlus": {
+        "title": "Dave the Diver",
+        "tier": "Extra",
+        "note": "Dave the Diver im PS Plus Extra Spielekatalog"
       }
     },
     "dredge": {
@@ -1613,6 +6806,76 @@
         "url": "https://store.steampowered.com/app/391540/"
       }
     },
+    "hotline miami": {
+      "steam": {
+        "title": "Hotline Miami",
+        "appId": 219150,
+        "discountPct": 80,
+        "priceEur": 1.95,
+        "normalEur": 9.75,
+        "url": "https://store.steampowered.com/app/219150/"
+      }
+    },
+    "katana zero": {
+      "steam": {
+        "title": "Katana ZERO",
+        "appId": 460950,
+        "discountPct": 40,
+        "priceEur": 8.87,
+        "normalEur": 14.79,
+        "url": "https://store.steampowered.com/app/460950/"
+      }
+    },
+    "the binding of isaac rebirth": {
+      "steam": {
+        "title": "The Binding of Isaac: Rebirth",
+        "appId": 250900,
+        "discountPct": 67,
+        "priceEur": 4.94,
+        "normalEur": 14.99,
+        "url": "https://store.steampowered.com/app/250900/"
+      }
+    },
+    "assetto corsa": {
+      "steam": {
+        "title": "Assetto Corsa",
+        "appId": 244210,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/244210/"
+      }
+    },
+    "assetto corsa competizione": {
+      "steam": {
+        "title": "Assetto Corsa Competizione",
+        "appId": 805550,
+        "discountPct": 80,
+        "priceEur": 7.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/805550/"
+      }
+    },
+    "dirt rally 2 0": {
+      "steam": {
+        "title": "DiRT Rally 2.0",
+        "appId": 690790,
+        "discountPct": 30,
+        "priceEur": 13.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/690790/"
+      }
+    },
+    "need for speed hot pursuit remastered": {
+      "steam": {
+        "title": "Need for Speed: Hot Pursuit Remastered",
+        "appId": 1328660,
+        "discountPct": 85,
+        "priceEur": 4.49,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/1328660/"
+      }
+    },
     "flatout 2": {
       "steam": {
         "title": "FlatOut 2",
@@ -1631,6 +6894,26 @@
         "priceEur": 7.49,
         "normalEur": 29.99,
         "url": "https://store.steampowered.com/app/228380/"
+      }
+    },
+    "euro truck simulator 2": {
+      "steam": {
+        "title": "Euro Truck Simulator 2",
+        "appId": 227300,
+        "discountPct": 75,
+        "priceEur": 4.99,
+        "normalEur": 19.99,
+        "url": "https://store.steampowered.com/app/227300/"
+      }
+    },
+    "snowrunner": {
+      "steam": {
+        "title": "SnowRunner",
+        "appId": 1465360,
+        "discountPct": 60,
+        "priceEur": 11.99,
+        "normalEur": 29.99,
+        "url": "https://store.steampowered.com/app/1465360/"
       }
     },
     "street fighter 6": {
@@ -1663,6 +6946,26 @@
         "url": "https://store.steampowered.com/app/389730/"
       }
     },
+    "mortal kombat 11": {
+      "steam": {
+        "title": "Mortal Kombat 11",
+        "appId": 976310,
+        "discountPct": 90,
+        "priceEur": 4.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/976310/"
+      }
+    },
+    "mortal kombat 1 2023": {
+      "steam": {
+        "title": "Mortal Kombat 1 (2023)",
+        "appId": 1971870,
+        "discountPct": 85,
+        "priceEur": 7.49,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/1971870/"
+      }
+    },
     "dragon ball fighterz": {
       "steam": {
         "title": "Dragon Ball FighterZ",
@@ -1671,6 +6974,16 @@
         "priceEur": 9.59,
         "normalEur": 59.99,
         "url": "https://store.steampowered.com/app/678950/"
+      }
+    },
+    "heroes of might and magic olden era": {
+      "steam": {
+        "title": "Heroes of Might and Magic: Olden Era",
+        "appId": 3105440,
+        "discountPct": 27,
+        "priceEur": 29.19,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/3105440/"
       }
     },
     "titan quest 2": {
@@ -1683,18 +6996,54 @@
         "url": "https://store.steampowered.com/app/1154030/"
       }
     },
-    "ghost of tsushima": {
-      "psPlus": {
-        "title": "Ghost of Tsushima: Director's Cut",
-        "tier": "Extra",
-        "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
+    "slay the spire 2": {
+      "steam": {
+        "title": "Slay the Spire 2",
+        "appId": 2868840,
+        "discountPct": 20,
+        "priceEur": 18.39,
+        "normalEur": 22.99,
+        "url": "https://store.steampowered.com/app/2868840/"
       }
     },
-    "returnal": {
-      "psPlus": {
-        "title": "Returnal",
-        "tier": "Extra",
-        "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
+    "silent hill f": {
+      "steam": {
+        "title": "Silent Hill f",
+        "appId": 2947440,
+        "discountPct": 72,
+        "priceEur": 19.59,
+        "normalEur": 69.99,
+        "url": "https://store.steampowered.com/app/2947440/"
+      }
+    },
+    "directive 8020": {
+      "steam": {
+        "title": "Directive 8020",
+        "appId": 2255370,
+        "discountPct": 40,
+        "priceEur": 29.99,
+        "normalEur": 49.99,
+        "url": "https://store.steampowered.com/app/2255370/"
+      }
+    },
+    "crimson desert": {
+      "steam": {
+        "title": "Crimson Desert",
+        "appId": 3321460,
+        "discountPct": 20,
+        "priceEur": 55.99,
+        "normalEur": 69.99,
+        "url": "https://store.steampowered.com/app/3321460/"
+      }
+    },
+    "vampire the masquerade bloodlines 2": {
+      "steam": {
+        "title": "Vampire: The Masquerade – Bloodlines 2",
+        "appId": 532790,
+        "discountPct": 50,
+        "priceEur": 29.99,
+        "normalEur": 59.99,
+        "url": "https://store.steampowered.com/app/532790/"
       }
     },
     "bloodborne": {
@@ -1711,83 +7060,6 @@
         "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
       }
     },
-    "death stranding": {
-      "psPlus": {
-        "title": "Death Stranding",
-        "tier": "Extra",
-        "note": "Death Stranding Director's Cut im PS Plus Extra Katalog"
-      }
-    },
-    "detroit become human": {
-      "psPlus": {
-        "title": "Detroit: Become Human",
-        "tier": "Extra",
-        "note": "Im PlayStation Plus Extra Spielekatalog enthalten"
-      }
-    },
-    "uncharted 4 a thief s end": {
-      "psPlus": {
-        "title": "Uncharted 4: A Thief's End",
-        "tier": "Extra",
-        "note": "Uncharted: Legacy of Thieves im PS Plus Extra Katalog"
-      }
-    },
-    "god of war 2018": {
-      "psPlus": {
-        "title": "God of War (2018)",
-        "tier": "Extra",
-        "note": "God of War (2018) im PS Plus Extra Spielekatalog"
-      }
-    },
-    "god of war ragnarok": {
-      "psPlus": {
-        "title": "God of War Ragnarök",
-        "tier": "Extra",
-        "note": "God of War Ragnarök im PS Plus Extra Spielekatalog"
-      }
-    },
-    "the last of us part i": {
-      "psPlus": {
-        "title": "The Last of Us Part I",
-        "tier": "Extra",
-        "note": "The Last of Us Part I im PS Plus Extra Spielekatalog"
-      }
-    },
-    "the last of us part 2": {
-      "psPlus": {
-        "title": "The Last of Us Part II",
-        "tier": "Extra",
-        "note": "The Last of Us Part II Remastered im PS Plus Extra Katalog"
-      }
-    },
-    "star wars jedi survivor": {
-      "psPlus": {
-        "title": "Star Wars Jedi: Survivor",
-        "tier": "Extra",
-        "note": "Star Wars Jedi: Survivor im PS Plus Extra Spielekatalog"
-      }
-    },
-    "marvel s spider man remastered": {
-      "psPlus": {
-        "title": "Marvel's Spider-Man Remastered",
-        "tier": "Extra",
-        "note": "Marvel's Spider-Man im PS Plus Extra Spielekatalog"
-      }
-    },
-    "marvel s spider man miles morales": {
-      "psPlus": {
-        "title": "Marvel's Spider-Man: Miles Morales",
-        "tier": "Extra",
-        "note": "Marvel's Spider-Man: Miles Morales im PS Plus Extra Katalog"
-      }
-    },
-    "days gone": {
-      "psPlus": {
-        "title": "Days Gone",
-        "tier": "Extra",
-        "note": "Days Gone im PS Plus Extra Spielekatalog"
-      }
-    },
     "shadow of the colossus": {
       "psPlus": {
         "title": "Shadow of the Colossus",
@@ -1802,93 +7074,9 @@
         "note": "Im PlayStation Plus Premium Klassikerkatalog"
       }
     },
-    "hollow knight": {
-      "psPlus": {
-        "title": "Hollow Knight",
-        "tier": "Extra",
-        "note": "Hollow Knight: Voidheart Edition im PS Plus Extra Katalog"
-      }
-    },
-    "dave the diver": {
-      "psPlus": {
-        "title": "Dave the Diver",
-        "tier": "Extra",
-        "note": "Dave the Diver im PS Plus Extra Spielekatalog"
-      }
-    },
-    "doom 2016": {
-      "psPlus": {
-        "title": "DOOM (2016)",
-        "tier": "Extra",
-        "note": "DOOM (2016) im PS Plus Extra Spielekatalog"
-      }
-    },
-    "doom eternal": {
-      "psPlus": {
-        "title": "DOOM Eternal",
-        "tier": "Extra",
-        "note": "DOOM Eternal im PS Plus Extra Spielekatalog"
-      }
-    },
-    "the elder scrolls 5 skyrim": {
-      "psPlus": {
-        "title": "The Elder Scrolls V: Skyrim",
-        "tier": "Extra",
-        "note": "Skyrim Special Edition im PS Plus Extra Spielekatalog"
-      }
-    },
-    "fallout 4": {
-      "psPlus": {
-        "title": "Fallout 4",
-        "tier": "Extra",
-        "note": "Fallout 4 im PS Plus Extra Spielekatalog"
-      }
-    },
-    "dead space remake": {
-      "psPlus": {
-        "title": "Dead Space (Remake)",
-        "tier": "Extra",
-        "note": "Dead Space Remake (PS5) im PS Plus / EA Play Angebot"
-      }
-    },
-    "silent hill 2 remake": {
-      "psPlus": {
-        "title": "Silent Hill 2 (Remake)",
-        "tier": "Extra",
-        "note": "Silent Hill 2 Remake im PS Plus Extra Katalog"
-      }
-    },
-    "marvel s guardians of the galaxy": {
-      "psPlus": {
-        "title": "Marvel's Guardians of the Galaxy",
-        "tier": "Extra",
-        "note": "Marvel's Guardians of the Galaxy im PS Plus Extra Katalog"
-      }
-    },
-    "anno 1800": {
-      "psPlus": {
-        "title": "Anno 1800",
-        "tier": "Extra",
-        "note": "Anno 1800 Console Edition im PS Plus Extra Spielekatalog"
-      }
-    },
-    "cities skylines": {
-      "psPlus": {
-        "title": "Cities: Skylines",
-        "tier": "Extra",
-        "note": "Cities: Skylines im PS Plus Extra Spielekatalog"
-      }
-    },
     "astro bot": {
       "psPlus": {
         "title": "Astro Bot",
-        "tier": "Extra",
-        "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
-      }
-    },
-    "helldivers 2": {
-      "psPlus": {
-        "title": "Helldivers 2",
         "tier": "Extra",
         "note": "Neu im PlayStation Plus Extra Katalog (PS Blog DE)"
       }
