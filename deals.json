@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-18T06:44:22.476Z",
+  "updatedAt": "2026-12-19T06:37:37.034Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -2985,6 +2985,14 @@
       "priceEur": 29.99,
       "normalEur": 59.99,
       "url": "https://store.steampowered.com/app/532790/"
+    },
+    "u_34": {
+      "title": "Assetto Corsa EVO (1.0 Vollversion)",
+      "appId": 3058630,
+      "discountPct": 20,
+      "priceEur": 31.99,
+      "normalEur": 39.99,
+      "url": "https://store.steampowered.com/app/3058630/"
     }
   },
   "psSales": {},
@@ -7044,6 +7052,16 @@
         "priceEur": 29.99,
         "normalEur": 59.99,
         "url": "https://store.steampowered.com/app/532790/"
+      }
+    },
+    "assetto corsa evo": {
+      "steam": {
+        "title": "Assetto Corsa EVO (1.0 Vollversion)",
+        "appId": 3058630,
+        "discountPct": 20,
+        "priceEur": 31.99,
+        "normalEur": 39.99,
+        "url": "https://store.steampowered.com/app/3058630/"
       }
     },
     "bloodborne": {
