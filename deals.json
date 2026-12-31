@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schemaVersion": 3,
-  "updatedAt": "2026-12-30T13:45:24.358Z",
+  "updatedAt": "2026-12-31T13:58:09.337Z",
   "region": "DE",
   "currency": "EUR",
   "sources": {
@@ -3166,6 +3166,11 @@
       "title": "Cities: Skylines",
       "tier": "Extra",
       "note": "Cities: Skylines im PS Plus Extra Spielekatalog"
+    },
+    "g_yotei": {
+      "title": "Ghost of Yōtei (Ghost of Yotei)",
+      "tier": "Essential",
+      "note": "Neu im PlayStation Plus Essential Katalog (PS Blog DE)"
     }
   },
   "titleIndex": {
@@ -7075,6 +7080,13 @@
         "title": "Jak and Daxter: The Precursor Legacy",
         "tier": "Classics",
         "note": "Im PlayStation Plus Premium Klassikerkatalog"
+      }
+    },
+    "ghost of yotei ghost of yotei": {
+      "psPlus": {
+        "title": "Ghost of Yōtei (Ghost of Yotei)",
+        "tier": "Essential",
+        "note": "Neu im PlayStation Plus Essential Katalog (PS Blog DE)"
       }
     }
   }
